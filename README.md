@@ -24,7 +24,7 @@ Each language/locale edition is generated cleanly into its own subfolder (`outpu
 
 | Pack Size | Total Rows | Format | Availability |
 | :--- | :--- | :--- | :--- |
-| **Free 100K Sample (`sample`)** | **99,550 rows** | Parquet (ZSTD) + `ground_truth.json` + `csv_preview_1000/` | [Hugging Face](https://huggingface.co/datasets/MohammadTaisir/hospital-triage-er-claims-sample) / Kaggle |
+| **Free 100K Sample (`sample`)** | **99,550 rows** | Parquet (ZSTD) + `ground_truth.json` + `csv_preview_1000/` | [Hugging Face](https://huggingface.co/datasets/MohammadTaisir/hospital-triage-er-claims-sample) / [Kaggle](https://www.kaggle.com/datasets/mtmnq2025/hospital-triage-er-flow-and-claims-twin-100k-sample) |
 | **Full Commercial Pack (`full`)** | **18,274,000 rows** | Parquet (ZSTD) + `ground_truth.json` + `sha256sums.txt` | **Polar.sh ($49 / $99)** — links below |
 | **Custom Schema Twin** | Custom (10M–100M+) | Parquet / CSV / SQL | Custom B2B Order |
 
