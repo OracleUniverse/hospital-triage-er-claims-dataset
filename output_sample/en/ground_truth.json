@@ -1,0 +1,63 @@
+{
+  "mode": "sample",
+  "locale": "en",
+  "seed": 20261210,
+  "tables": {
+    "hospitals": {
+      "rows": 50
+    },
+    "patients": {
+      "rows": 5000,
+      "high_chronic_ge5": 918
+    },
+    "staff_shifts": {
+      "rows": 4500,
+      "avg_bed_occupancy_pct": 77.2996
+    },
+    "er_encounters": {
+      "rows": 25000,
+      "avg_wait_time_min": 63.565,
+      "null_heart_rate_count": 252,
+      "esi_counts": {
+        "1": 769,
+        "2": 3667,
+        "3": 9336,
+        "4": 7869,
+        "5": 3359
+      },
+      "disposition_counts": {
+        "Discharged": 18498,
+        "Admitted to Ward": 3209,
+        "Admitted to ICU": 1878,
+        "Transferred": 540,
+        "Left Without Being Seen": 875
+      }
+    },
+    "lab_med_events": {
+      "rows": 20000,
+      "critical_events": 891
+    },
+    "claims_billing": {
+      "rows": 45000,
+      "billed_amount_usd_sum": 34677351.81,
+      "allowed_amount_usd_sum": 24123331.57,
+      "injected_anomaly_count": 2861,
+      "claim_status_counts": {
+        "Paid": 37545,
+        "Denied - Coding Error": 2124,
+        "Denied - Duplicate": 1098,
+        "Pending Review": 4233
+      }
+    }
+  },
+  "total_rows": 99550,
+  "sha256": {
+    "claims_billing.parquet": "cc309e4303c55592c773bd287713be7662788bd9775bc8a4ac82893c0fb2a5e7",
+    "er_encounters.parquet": "416345d4b7512af6778ecc0f327b1db9cd897548987e97794949c991bf0df4ef",
+    "hospitals.parquet": "568d6f3902ad387b7ad7ce92448e2a721400257ca3ed8c65627732fe1ade2c5c",
+    "lab_med_events.parquet": "81fe6f2165262cea267de6104a88931450bdf9ca08d0af9cca1c7e86e7293a6a",
+    "patients.parquet": "fb6d708960f41c2cac2d6cb34b982fd33b7080c44b4bad3a51568c9fd6f5fded",
+    "staff_shifts.parquet": "04c9968fea19fd151f805bc2b76c74c57274d6169f968ea5c6a78b4236aae667"
+  },
+  "generation_seconds": 2.42
+}

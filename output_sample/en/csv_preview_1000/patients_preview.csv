@@ -1,0 +1,1001 @@
+﻿patient_id,home_hospital_id,birth_year,sex,blood_group,chronic_score,insurance_tier
+1,36,1979,M,O-,5,Private Insurance
+2,15,1952,M,A-,1,National Senior Plan
+3,26,2006,M,O-,0,Public Insurance
+4,37,1945,M,O-,5,National Senior Plan
+5,6,1971,M,O+,2,Private Insurance
+6,20,1985,M,A-,1,Self-Pay
+7,24,1947,F,A+,2,National Senior Plan
+8,36,1986,M,B+,4,Public Insurance
+9,43,2004,F,A+,1,Public Insurance
+10,21,1936,M,O+,1,Private Insurance
+11,37,1995,F,AB-,2,Public Insurance
+12,10,1995,F,O+,0,Private Insurance
+13,49,1969,F,O+,1,Public Insurance
+14,30,1991,M,A-,1,Public Insurance
+15,1,1957,M,A+,5,Private Insurance
+16,10,1957,M,O+,1,Public Insurance
+17,12,1942,F,A+,4,National Senior Plan
+18,30,1988,F,A+,1,Public Insurance
+19,35,1973,M,A-,2,Public Insurance
+20,44,2001,F,O+,0,Private Insurance
+21,2,2003,F,O+,0,Private Insurance
+22,27,1964,F,O+,5,Public Insurance
+23,5,1980,M,O+,0,Public Insurance
+24,7,1972,F,B+,2,Private Insurance
+25,49,1957,M,O+,3,National Senior Plan
+26,32,1999,M,O+,0,Private Insurance
+27,34,1939,M,O+,3,National Senior Plan
+28,27,1987,F,O+,1,Private Insurance
+29,19,1957,F,O+,5,Public Insurance
+30,6,1947,M,O+,3,Private Insurance
+31,35,1933,F,O+,2,National Senior Plan
+32,47,1986,F,B+,1,Private Insurance
+33,19,1943,F,O+,2,National Senior Plan
+34,21,1938,F,O+,4,National Senior Plan
+35,17,1993,F,O+,3,Public Insurance
+36,15,2001,F,A+,0,Private Insurance
+37,41,1960,M,A+,2,Public Insurance
+38,22,1952,M,B+,5,Private Insurance
+39,47,1954,M,A+,6,Public Insurance
+40,16,1953,F,B+,3,National Senior Plan
+41,5,2004,F,A+,0,Private Insurance
+42,8,2005,M,O+,0,Self-Pay
+43,20,1977,M,A+,3,Private Insurance
+44,4,1990,F,B+,0,Private Insurance
+45,35,1955,F,A+,2,Private Insurance
+46,24,1966,M,O+,3,Self-Pay
+47,21,1974,F,B-,5,Public Insurance
+48,10,1991,F,O-,1,Private Insurance
+49,3,1948,M,A+,7,National Senior Plan
+50,18,1942,F,O-,4,National Senior Plan
+51,41,1934,M,A-,4,National Senior Plan
+52,25,1981,F,O+,0,Public Insurance
+53,28,1965,M,A+,3,Public Insurance
+54,41,2001,F,O+,0,Public Insurance
+55,14,2007,M,AB+,0,Public Insurance
+56,20,1994,F,B+,1,Private Insurance
+57,19,1952,F,O+,3,National Senior Plan
+58,48,1985,M,A+,2,Private Insurance
+59,17,1975,M,A+,2,Public Insurance
+60,41,2003,F,A+,0,Private Insurance
+61,3,1936,F,O-,4,National Senior Plan
+62,41,1938,F,O+,7,National Senior Plan
+63,16,1960,F,AB+,2,National Senior Plan
+64,24,1958,M,A-,4,Public Insurance
+65,22,1992,M,O+,1,Public Insurance
+66,24,1997,F,A+,0,Private Insurance
+67,5,1960,F,O+,2,National Senior Plan
+68,3,1960,M,O+,4,National Senior Plan
+69,48,1996,F,A+,4,Public Insurance
+70,45,1998,F,AB+,1,Private Insurance
+71,10,1995,F,A+,1,Public Insurance
+72,42,1997,F,A+,1,Private Insurance
+73,23,1980,F,B-,2,Private Insurance
+74,39,1957,M,A-,8,Public Insurance
+75,30,1983,U,O+,1,Public Insurance
+76,14,1960,M,B+,5,Public Insurance
+77,34,1974,F,A+,1,Private Insurance
+78,49,1997,M,O+,0,Public Insurance
+79,22,1960,F,O+,2,Private Insurance
+80,15,1952,F,A+,2,Public Insurance
+81,28,1948,M,B+,8,Public Insurance
+82,14,1959,F,B+,2,Public Insurance
+83,27,2001,M,O+,0,Private Insurance
+84,41,1956,F,A+,2,National Senior Plan
+85,42,1979,F,O+,1,Public Insurance
+86,22,1986,M,O+,1,Public Insurance
+87,14,1971,M,A+,5,Private Insurance
+88,36,1980,M,A+,3,Public Insurance
+89,9,2001,F,O+,0,Public Insurance
+90,46,1998,M,B-,0,Private Insurance
+91,15,1934,F,A+,6,Private Insurance
+92,39,1959,M,B+,4,National Senior Plan
+93,32,1948,F,A-,5,National Senior Plan
+94,1,1955,M,O+,1,Self-Pay
+95,14,2005,F,O+,0,Public Insurance
+96,31,1939,F,A+,6,National Senior Plan
+97,5,1969,M,O+,0,Private Insurance
+98,29,1964,F,A-,2,Public Insurance
+99,42,1979,F,O+,0,Private Insurance
+100,36,1950,M,O+,2,Public Insurance
+101,50,1973,F,O+,5,Private Insurance
+102,13,1936,M,AB+,4,Public Insurance
+103,23,1978,M,B+,1,Private Insurance
+104,48,1942,F,A+,3,National Senior Plan
+105,14,1940,F,A-,7,National Senior Plan
+106,23,1979,M,O+,1,Public Insurance
+107,46,1974,F,O+,1,Private Insurance
+108,11,1945,M,B+,4,Private Insurance
+109,40,1952,M,O+,2,National Senior Plan
+110,47,1968,F,O+,5,Public Insurance
+111,47,2003,M,O+,0,Private Insurance
+112,17,1966,F,B+,7,Public Insurance
+113,46,1975,F,A-,1,Public Insurance
+114,43,1987,F,O+,1,Public Insurance
+115,18,2006,F,A+,0,Private Insurance
+116,12,1991,F,A+,0,Private Insurance
+117,29,1961,F,A+,4,Self-Pay
+118,43,1982,F,A+,2,Private Insurance
+119,2,1960,M,O+,2,National Senior Plan
+120,6,1967,M,A-,2,Self-Pay
+121,25,1977,M,A+,4,Public Insurance
+122,36,1953,M,O+,4,Public Insurance
+123,49,1946,M,A+,3,National Senior Plan
+124,12,1992,M,O+,3,Private Insurance
+125,14,1984,M,O-,1,Public Insurance
+126,2,1938,F,O+,8,National Senior Plan
+127,10,1995,M,A+,0,Public Insurance
+128,29,1966,F,O+,4,Private Insurance
+129,41,1996,F,O+,4,Public Insurance
+130,12,1989,F,A+,3,Self-Pay
+131,9,1934,M,O+,7,Private Insurance
+132,20,1988,M,AB-,0,Public Insurance
+133,30,1982,F,A-,3,Self-Pay
+134,49,1969,M,O+,1,Private Insurance
+135,19,1993,M,O+,2,Public Insurance
+136,33,1974,F,A+,3,Private Insurance
+137,28,1952,F,O-,1,Private Insurance
+138,33,1967,M,B+,1,Public Insurance
+139,47,1966,F,O+,3,Private Insurance
+140,45,1979,F,A+,2,Private Insurance
+141,7,1981,M,O-,2,Self-Pay
+142,41,1951,M,B-,4,National Senior Plan
+143,37,1964,M,A+,0,Private Insurance
+144,45,1964,F,O+,4,Private Insurance
+145,13,1957,M,O-,0,Private Insurance
+146,2,1945,M,B-,3,Public Insurance
+147,48,1983,M,O+,3,Private Insurance
+148,30,1990,F,A+,3,Public Insurance
+149,2,1996,F,O+,1,Self-Pay
+150,33,1991,F,A+,0,Private Insurance
+151,46,1959,M,A+,8,National Senior Plan
+152,9,1972,F,B+,3,Private Insurance
+153,27,1935,M,O+,9,National Senior Plan
+154,3,1997,F,A-,0,Self-Pay
+155,14,2005,M,A+,0,Self-Pay
+156,10,1953,F,O+,4,Self-Pay
+157,24,2003,M,B+,0,Public Insurance
+158,8,1959,M,O-,5,Public Insurance
+159,30,1989,F,O+,3,Private Insurance
+160,11,1942,M,B+,0,National Senior Plan
+161,30,1990,M,A+,2,Private Insurance
+162,36,2000,F,A+,0,Private Insurance
+163,48,1958,F,A+,6,National Senior Plan
+164,7,1968,F,B+,5,Public Insurance
+165,47,1973,F,O+,0,Private Insurance
+166,46,1988,M,O-,1,Private Insurance
+167,2,1942,F,A+,4,National Senior Plan
+168,3,1952,M,O+,3,Public Insurance
+169,5,1949,M,A+,0,National Senior Plan
+170,19,1947,M,O+,5,Private Insurance
+171,33,1971,M,A+,3,Private Insurance
+172,41,1938,M,O+,8,Private Insurance
+173,12,1975,F,O-,2,Private Insurance
+174,50,1958,M,O+,3,Private Insurance
+175,4,1948,M,B+,5,Public Insurance
+176,43,1979,F,AB+,1,Public Insurance
+177,17,1934,M,O+,2,National Senior Plan
+178,50,1985,F,A-,1,Public Insurance
+179,18,1949,F,A+,2,National Senior Plan
+180,33,1975,F,A-,4,Public Insurance
+181,47,1954,F,O+,1,National Senior Plan
+182,44,1950,F,O+,3,Private Insurance
+183,1,1999,M,O+,1,Public Insurance
+184,37,1987,M,O+,1,Private Insurance
+185,35,1974,M,O-,3,Private Insurance
+186,38,1944,M,O+,6,Private Insurance
+187,25,1969,M,A+,1,Public Insurance
+188,21,1980,M,A+,2,Private Insurance
+189,10,2007,M,B+,0,Private Insurance
+190,33,1945,M,A+,7,National Senior Plan
+191,36,1996,F,A+,0,Private Insurance
+192,32,1942,M,A-,3,National Senior Plan
+193,49,1953,M,A+,1,National Senior Plan
+194,50,1976,M,A+,2,Public Insurance
+195,15,1941,M,B-,4,National Senior Plan
+196,31,1971,F,A+,3,Public Insurance
+197,42,2000,M,AB+,1,Private Insurance
+198,42,1996,M,O+,0,Private Insurance
+199,49,1954,F,B-,4,National Senior Plan
+200,42,1943,M,O+,4,National Senior Plan
+201,6,2000,F,O+,1,Private Insurance
+202,12,1935,M,A+,7,Public Insurance
+203,41,1985,F,O+,1,Public Insurance
+204,8,1940,F,A+,5,National Senior Plan
+205,7,1961,F,O+,4,Private Insurance
+206,1,1983,M,A+,1,Private Insurance
+207,48,1957,M,O+,6,National Senior Plan
+208,22,1998,F,AB-,0,Self-Pay
+209,33,1943,M,A+,5,Private Insurance
+210,27,1974,F,A+,4,Public Insurance
+211,14,2000,F,A+,0,Public Insurance
+212,38,2005,F,O-,0,Public Insurance
+213,20,1986,M,A-,2,Private Insurance
+214,34,1961,M,O+,5,Public Insurance
+215,25,1957,M,O+,4,National Senior Plan
+216,33,1969,F,A+,4,Private Insurance
+217,3,1957,F,O+,2,National Senior Plan
+218,13,1997,M,O-,0,Self-Pay
+219,13,1978,F,A+,0,Private Insurance
+220,2,1985,M,AB+,3,Public Insurance
+221,22,1980,F,O+,1,Public Insurance
+222,21,1995,M,O+,0,Public Insurance
+223,50,1963,M,B-,1,Self-Pay
+224,41,1978,F,B+,6,Self-Pay
+225,13,1973,M,O+,3,Public Insurance
+226,27,1952,M,B+,3,National Senior Plan
+227,49,1961,F,AB+,3,Private Insurance
+228,8,1967,M,B+,1,Public Insurance
+229,4,1956,M,O+,1,Private Insurance
+230,16,1947,M,A+,1,National Senior Plan
+231,48,1992,F,O+,3,Private Insurance
+232,30,1939,F,A+,4,Public Insurance
+233,10,1959,M,O+,5,Public Insurance
+234,31,2006,F,O+,0,Public Insurance
+235,47,1979,M,A+,0,Private Insurance
+236,3,1978,M,B+,1,Public Insurance
+237,31,1948,M,AB-,5,National Senior Plan
+238,18,1969,M,A+,2,Private Insurance
+239,37,2006,F,O+,1,Public Insurance
+240,4,1940,F,A+,6,Public Insurance
+241,48,1999,M,O+,1,Private Insurance
+242,41,1936,F,A+,6,National Senior Plan
+243,39,1946,F,A+,3,Private Insurance
+244,23,1988,F,O+,0,Self-Pay
+245,37,1951,M,AB+,6,Public Insurance
+246,14,1997,M,A+,0,Public Insurance
+247,27,2003,M,A+,0,Public Insurance
+248,9,1941,F,O+,6,National Senior Plan
+249,49,2001,M,A-,0,Public Insurance
+250,12,1935,F,O+,4,National Senior Plan
+251,50,1989,F,A+,1,Public Insurance
+252,5,1991,M,O+,0,Self-Pay
+253,9,2004,F,A+,0,Self-Pay
+254,14,1990,F,AB+,0,Public Insurance
+255,4,1994,M,O+,0,Public Insurance
+256,19,1996,F,O+,1,Self-Pay
+257,36,1989,F,O+,1,Private Insurance
+258,36,1939,M,B-,4,Self-Pay
+259,30,1978,F,O+,2,Public Insurance
+260,1,2002,F,O+,0,Private Insurance
+261,22,1999,M,A+,0,Private Insurance
+262,31,1970,F,B-,4,Private Insurance
+263,32,1974,F,A+,5,Public Insurance
+264,1,1935,F,O+,7,National Senior Plan
+265,22,1991,F,A+,3,Public Insurance
+266,6,1940,M,A+,1,National Senior Plan
+267,47,1937,M,O+,6,National Senior Plan
+268,27,1993,M,A+,2,Public Insurance
+269,36,1947,F,A-,7,National Senior Plan
+270,10,1957,M,B+,2,National Senior Plan
+271,15,1951,M,O+,4,National Senior Plan
+272,50,2004,F,AB-,1,Public Insurance
+273,35,1947,M,O+,1,Public Insurance
+274,34,1963,F,A+,2,Private Insurance
+275,25,1983,F,O-,3,Private Insurance
+276,39,1989,F,O+,1,Private Insurance
+277,8,1996,M,O+,0,Private Insurance
+278,19,2004,M,O+,0,Public Insurance
+279,28,1939,F,O+,6,National Senior Plan
+280,8,1950,F,O+,5,National Senior Plan
+281,33,1985,F,O+,3,Public Insurance
+282,43,1952,M,AB-,2,Public Insurance
+283,15,1975,M,A+,2,Self-Pay
+284,2,2007,F,B+,1,Private Insurance
+285,35,1969,M,A+,4,Private Insurance
+286,40,1971,F,A+,0,Public Insurance
+287,29,1981,F,A+,1,Private Insurance
+288,27,1957,M,O-,6,Self-Pay
+289,9,1941,M,O+,7,National Senior Plan
+290,26,1940,U,B-,4,National Senior Plan
+291,16,2006,F,O+,0,Private Insurance
+292,19,1950,M,O+,6,National Senior Plan
+293,10,1943,M,A+,3,Private Insurance
+294,16,1961,F,A+,3,Self-Pay
+295,21,2005,M,A+,0,Private Insurance
+296,30,1997,F,B+,0,Private Insurance
+297,28,1947,F,A+,2,National Senior Plan
+298,24,1978,F,B+,3,Private Insurance
+299,12,1981,F,A+,4,Public Insurance
+300,13,1960,M,O+,6,Public Insurance
+301,14,1951,M,O+,8,National Senior Plan
+302,39,1958,F,O+,4,Private Insurance
+303,27,1933,M,B-,3,Public Insurance
+304,39,1935,M,A+,2,National Senior Plan
+305,48,1981,M,AB+,3,Public Insurance
+306,10,1996,M,O+,0,Self-Pay
+307,40,2007,M,A+,0,Public Insurance
+308,30,1944,F,AB+,3,Public Insurance
+309,5,1994,M,A-,3,Private Insurance
+310,40,1967,F,O-,4,Private Insurance
+311,49,1985,M,O+,2,Public Insurance
+312,48,1964,F,A+,3,Public Insurance
+313,40,1982,M,O+,1,Private Insurance
+314,50,1986,M,A+,1,Public Insurance
+315,17,1998,F,O+,0,Private Insurance
+316,22,2003,F,O+,0,Private Insurance
+317,21,1942,M,O+,7,Public Insurance
+318,40,1979,M,A-,2,Private Insurance
+319,26,1964,F,AB+,3,Public Insurance
+320,19,1957,F,AB+,3,National Senior Plan
+321,33,1997,F,A+,1,Private Insurance
+322,45,1960,F,O+,1,Self-Pay
+323,8,1933,F,O-,6,Public Insurance
+324,7,1955,F,O+,2,National Senior Plan
+325,31,1935,F,A+,10,National Senior Plan
+326,39,1953,M,A+,4,Public Insurance
+327,46,1985,M,A+,1,Self-Pay
+328,42,2000,M,AB+,1,Self-Pay
+329,45,1969,F,O+,2,Public Insurance
+330,35,1966,M,O+,3,Public Insurance
+331,34,1978,M,O+,2,Public Insurance
+332,49,1964,F,O+,2,Public Insurance
+333,15,1989,M,B+,3,Self-Pay
+334,18,1997,M,B+,0,Private Insurance
+335,17,1945,F,O+,5,Private Insurance
+336,44,2002,F,A+,0,Public Insurance
+337,4,1995,M,A+,0,Private Insurance
+338,2,1950,F,A+,7,Public Insurance
+339,8,1945,F,A+,2,Public Insurance
+340,35,1975,F,O+,2,Private Insurance
+341,11,1961,M,A+,1,Public Insurance
+342,8,1963,F,A+,3,Public Insurance
+343,11,1946,M,AB+,8,Public Insurance
+344,17,1990,F,A+,1,Private Insurance
+345,36,1938,F,O+,2,National Senior Plan
+346,43,1957,M,O+,2,Private Insurance
+347,37,1965,M,A+,5,Private Insurance
+348,19,1998,M,A+,2,Private Insurance
+349,22,1992,M,O+,2,Private Insurance
+350,37,1991,F,B+,2,Private Insurance
+351,28,1993,F,O+,0,Public Insurance
+352,22,1999,F,A+,0,Private Insurance
+353,19,1975,M,O+,1,Public Insurance
+354,1,1975,F,A+,0,Public Insurance
+355,4,1982,M,A+,2,Private Insurance
+356,4,1993,M,A-,2,Private Insurance
+357,50,1952,F,O+,2,Private Insurance
+358,46,1977,F,AB+,3,Private Insurance
+359,15,1940,M,O-,5,National Senior Plan
+360,39,1959,F,O+,2,National Senior Plan
+361,7,2007,M,O+,0,Public Insurance
+362,40,1957,F,O+,4,National Senior Plan
+363,44,1972,M,O-,3,Public Insurance
+364,7,1937,M,O+,3,National Senior Plan
+365,29,1949,F,O+,3,National Senior Plan
+366,48,1951,F,A+,2,Public Insurance
+367,40,1959,F,A+,3,Public Insurance
+368,9,2000,M,A-,1,Private Insurance
+369,49,1933,F,O+,4,Private Insurance
+370,18,1971,F,O+,2,Public Insurance
+371,11,1978,F,O+,2,Public Insurance
+372,3,1933,F,O-,4,National Senior Plan
+373,19,1982,M,O+,3,Self-Pay
+374,16,1951,M,AB+,2,Private Insurance
+375,44,1971,M,B+,2,Public Insurance
+376,20,1981,M,O+,1,Private Insurance
+377,2,1951,F,O-,6,Public Insurance
+378,37,1948,M,A+,8,National Senior Plan
+379,28,1982,F,A+,3,Private Insurance
+380,34,1963,M,AB+,6,Private Insurance
+381,12,1995,F,A+,1,Public Insurance
+382,40,1984,M,B-,2,Public Insurance
+383,3,1998,F,O+,1,Private Insurance
+384,41,1960,M,A+,4,National Senior Plan
+385,13,1948,M,A-,3,Self-Pay
+386,21,2007,F,A+,0,Public Insurance
+387,27,1948,M,B+,5,National Senior Plan
+388,34,1986,M,O+,2,Private Insurance
+389,1,1977,F,A+,2,Private Insurance
+390,6,1969,M,A+,3,Private Insurance
+391,42,1986,F,O+,2,Private Insurance
+392,9,1984,M,O+,0,Public Insurance
+393,48,1954,F,AB+,3,National Senior Plan
+394,50,1962,U,O+,3,Public Insurance
+395,22,1995,M,A-,0,Private Insurance
+396,33,1979,F,O+,0,Public Insurance
+397,40,1982,M,A+,1,Public Insurance
+398,22,1981,M,A+,3,Public Insurance
+399,16,2003,F,O+,0,Private Insurance
+400,48,1962,F,A+,3,Public Insurance
+401,15,1975,F,A+,2,Public Insurance
+402,1,1955,M,A+,5,National Senior Plan
+403,12,1974,M,A-,2,Public Insurance
+404,36,1997,F,AB+,1,Private Insurance
+405,21,1937,F,AB+,8,Private Insurance
+406,38,1939,F,A+,2,Public Insurance
+407,35,2006,M,O+,0,Public Insurance
+408,11,1973,M,A+,2,Self-Pay
+409,24,1992,F,O+,1,Private Insurance
+410,46,1972,M,A-,3,Private Insurance
+411,16,2007,M,A+,0,Private Insurance
+412,7,1941,M,A+,2,Private Insurance
+413,20,1987,F,O-,2,Private Insurance
+414,37,1936,F,O+,3,National Senior Plan
+415,48,1997,M,B+,2,Public Insurance
+416,8,1996,F,A-,0,Private Insurance
+417,13,1979,M,O+,2,Self-Pay
+418,6,1934,F,B+,6,Private Insurance
+419,44,2004,M,O-,0,Private Insurance
+420,36,1977,M,AB+,0,Self-Pay
+421,30,1975,M,O+,2,Public Insurance
+422,14,1981,F,B-,1,Private Insurance
+423,8,2006,F,O+,0,Private Insurance
+424,7,1994,F,O+,0,Public Insurance
+425,31,1989,M,O+,2,Private Insurance
+426,47,1990,M,O+,0,Private Insurance
+427,24,1946,F,A+,7,National Senior Plan
+428,23,1956,M,O+,1,Public Insurance
+429,9,1940,F,B+,2,Public Insurance
+430,35,1968,M,B-,5,Private Insurance
+431,37,1970,F,A+,5,Public Insurance
+432,7,1967,F,A-,4,Self-Pay
+433,44,1983,F,O+,0,Private Insurance
+434,5,1990,M,O+,0,Private Insurance
+435,38,2007,M,O+,0,Self-Pay
+436,21,1987,F,O-,2,Private Insurance
+437,24,1983,F,B+,2,Self-Pay
+438,44,2004,F,O+,0,Self-Pay
+439,2,1994,M,A+,0,Public Insurance
+440,50,1962,F,B+,2,Self-Pay
+441,18,1938,F,O+,3,Private Insurance
+442,13,1981,M,A+,3,Private Insurance
+443,48,1988,F,A+,1,Public Insurance
+444,3,1988,F,A+,0,Private Insurance
+445,27,1939,M,B+,1,National Senior Plan
+446,28,1954,F,O+,5,National Senior Plan
+447,27,1975,M,A+,0,Private Insurance
+448,28,2003,M,A+,1,Public Insurance
+449,49,1990,M,A-,1,Self-Pay
+450,44,1960,M,O-,2,Public Insurance
+451,4,1972,F,A+,2,Private Insurance
+452,1,1938,F,A+,5,Self-Pay
+453,19,1950,F,O+,9,National Senior Plan
+454,36,2006,M,A+,1,Self-Pay
+455,26,1949,F,A-,4,National Senior Plan
+456,21,1951,M,A+,7,National Senior Plan
+457,27,1982,F,O+,2,Private Insurance
+458,14,1940,M,AB+,3,Private Insurance
+459,12,1998,F,O+,0,Private Insurance
+460,49,1934,F,A+,5,Public Insurance
+461,48,1943,M,B+,4,National Senior Plan
+462,14,1956,M,O+,10,Public Insurance
+463,6,2002,F,A+,0,Self-Pay
+464,32,1995,M,A-,0,Public Insurance
+465,20,1988,F,B+,2,Private Insurance
+466,4,1947,M,AB+,6,National Senior Plan
+467,11,1975,M,A+,2,Private Insurance
+468,31,1982,F,A+,2,Private Insurance
+469,9,1939,F,O+,4,Public Insurance
+470,43,1957,M,A+,7,Private Insurance
+471,29,2006,M,A+,0,Private Insurance
+472,30,1966,F,O-,2,Private Insurance
+473,3,1978,M,A+,5,Private Insurance
+474,11,2000,M,A-,0,Public Insurance
+475,8,1944,M,O-,4,National Senior Plan
+476,32,1988,F,O+,0,Private Insurance
+477,35,1978,M,O+,1,Public Insurance
+478,16,1991,F,B+,1,Private Insurance
+479,16,1950,F,O+,6,National Senior Plan
+480,32,1983,M,O+,1,Private Insurance
+481,27,2004,M,A+,0,Public Insurance
+482,22,1993,M,O-,2,Private Insurance
+483,18,1957,F,O+,2,Private Insurance
+484,46,1960,F,O+,1,National Senior Plan
+485,45,1997,M,B+,0,Public Insurance
+486,17,1968,F,A-,0,Private Insurance
+487,18,1934,M,O-,6,National Senior Plan
+488,18,1952,F,B+,8,Public Insurance
+489,38,1997,F,B-,1,Self-Pay
+490,18,1958,F,B+,1,National Senior Plan
+491,7,1938,M,O+,2,National Senior Plan
+492,47,1942,M,A+,3,National Senior Plan
+493,3,1951,M,A+,3,National Senior Plan
+494,5,1954,F,A+,5,National Senior Plan
+495,4,1985,F,A+,2,Public Insurance
+496,4,1987,M,AB+,2,Public Insurance
+497,37,1955,M,O+,2,National Senior Plan
+498,33,1985,M,A+,1,Private Insurance
+499,24,1993,F,B+,0,Private Insurance
+500,35,1947,M,O+,4,National Senior Plan
+501,20,1957,F,O-,5,Private Insurance
+502,16,1962,M,O-,1,Private Insurance
+503,15,1964,F,O+,1,Private Insurance
+504,28,1994,F,O+,1,Public Insurance
+505,20,2007,F,O+,0,Private Insurance
+506,37,2001,F,B+,0,Private Insurance
+507,47,1954,F,B+,2,Self-Pay
+508,13,1990,F,O+,2,Private Insurance
+509,3,1957,F,O+,3,National Senior Plan
+510,42,1938,F,A+,9,National Senior Plan
+511,48,1981,M,O+,3,Private Insurance
+512,20,2007,F,A+,0,Public Insurance
+513,35,1955,M,O+,6,Public Insurance
+514,28,1985,M,O-,0,Private Insurance
+515,17,1956,F,A+,8,Public Insurance
+516,26,1965,M,A+,2,Private Insurance
+517,25,1951,F,A+,2,Self-Pay
+518,45,1935,M,A-,5,National Senior Plan
+519,16,1964,M,A+,3,Private Insurance
+520,49,1982,M,B+,1,Private Insurance
+521,8,2001,M,O+,1,Public Insurance
+522,27,1948,M,O+,5,National Senior Plan
+523,4,1946,M,O+,6,National Senior Plan
+524,46,1990,M,A+,0,Self-Pay
+525,29,1959,M,B-,4,National Senior Plan
+526,39,1987,M,A+,0,Public Insurance
+527,21,1955,M,A+,3,Private Insurance
+528,29,1980,F,B-,2,Public Insurance
+529,33,1984,F,A+,1,Private Insurance
+530,46,1957,F,A+,4,National Senior Plan
+531,44,2002,M,O-,0,Private Insurance
+532,25,2005,F,O+,0,Private Insurance
+533,25,1948,M,O+,4,Public Insurance
+534,38,1973,M,O-,5,Public Insurance
+535,16,1982,M,O+,2,Private Insurance
+536,21,1997,F,B+,0,Private Insurance
+537,3,1938,F,O+,6,Public Insurance
+538,41,1953,M,O-,4,Public Insurance
+539,19,2003,M,O+,0,Private Insurance
+540,46,1994,F,O+,1,Public Insurance
+541,44,1999,F,O+,0,Private Insurance
+542,44,1966,F,A+,3,Public Insurance
+543,23,1944,F,A+,7,National Senior Plan
+544,7,2001,F,A+,0,Private Insurance
+545,38,1940,F,A+,5,Private Insurance
+546,1,1974,F,B+,1,Private Insurance
+547,4,1943,M,O+,6,Public Insurance
+548,14,1986,M,O-,1,Private Insurance
+549,11,1964,F,O-,3,Private Insurance
+550,11,1960,F,O+,5,Public Insurance
+551,43,2000,F,O+,0,Public Insurance
+552,25,1940,M,O+,5,National Senior Plan
+553,2,1949,M,O+,7,Self-Pay
+554,39,1994,F,O+,0,Public Insurance
+555,44,1943,F,O-,4,National Senior Plan
+556,32,1994,M,B+,1,Self-Pay
+557,43,1983,M,O+,1,Private Insurance
+558,29,1986,F,O+,2,Private Insurance
+559,4,1935,F,A+,4,Public Insurance
+560,50,1965,F,B+,3,Private Insurance
+561,39,2004,M,O+,0,Private Insurance
+562,5,1969,M,O+,4,Public Insurance
+563,22,1973,F,AB+,2,Public Insurance
+564,42,1941,F,A-,5,National Senior Plan
+565,30,1979,F,O+,2,Public Insurance
+566,35,1971,F,A+,3,Private Insurance
+567,47,1994,M,O+,0,Private Insurance
+568,34,1963,M,O+,3,Private Insurance
+569,30,1957,M,A+,3,National Senior Plan
+570,47,1979,M,O-,2,Private Insurance
+571,7,1988,M,O-,2,Private Insurance
+572,20,1969,F,O+,1,Private Insurance
+573,38,2007,F,O+,0,Public Insurance
+574,15,1933,M,A+,6,National Senior Plan
+575,50,1999,M,A+,1,Private Insurance
+576,49,2007,M,A+,0,Private Insurance
+577,26,1948,F,A+,4,Private Insurance
+578,40,1946,F,O+,2,National Senior Plan
+579,25,1979,M,A+,2,Private Insurance
+580,4,1995,F,B+,0,Public Insurance
+581,8,1949,M,O+,5,National Senior Plan
+582,20,1969,F,B+,3,Public Insurance
+583,42,1981,F,O+,2,Self-Pay
+584,34,1954,M,B+,2,Public Insurance
+585,24,1970,M,O+,4,Private Insurance
+586,6,1955,M,A+,2,National Senior Plan
+587,25,1936,F,A+,4,National Senior Plan
+588,26,1969,F,O+,1,Public Insurance
+589,31,1991,F,A+,1,Public Insurance
+590,20,1963,F,O-,4,Private Insurance
+591,9,1989,F,B+,3,Private Insurance
+592,29,1988,M,B+,1,Private Insurance
+593,39,1992,F,A+,0,Private Insurance
+594,8,1970,M,A+,2,Public Insurance
+595,19,1960,F,O+,5,National Senior Plan
+596,50,1941,M,O+,4,Private Insurance
+597,5,1979,F,A+,0,Private Insurance
+598,4,1958,F,O+,5,National Senior Plan
+599,34,2006,F,B-,0,Private Insurance
+600,22,1933,M,O+,5,Public Insurance
+601,27,2005,F,O+,0,Public Insurance
+602,11,2007,F,O+,0,Private Insurance
+603,40,1977,F,B-,3,Public Insurance
+604,12,1992,F,B+,2,Public Insurance
+605,16,1999,M,O-,0,Public Insurance
+606,37,1936,F,O+,8,Public Insurance
+607,45,1981,F,A+,2,Private Insurance
+608,39,1951,F,A+,5,Public Insurance
+609,7,2003,M,A-,1,Private Insurance
+610,19,1977,M,O+,3,Public Insurance
+611,5,1966,F,O+,1,Private Insurance
+612,4,1998,M,A-,0,Public Insurance
+613,40,1958,M,O+,1,Private Insurance
+614,11,1971,M,O+,2,Private Insurance
+615,21,1964,F,A+,3,Private Insurance
+616,38,1958,M,AB+,4,National Senior Plan
+617,7,1989,M,A+,3,Public Insurance
+618,26,1991,M,O+,1,Self-Pay
+619,44,1967,F,B-,3,Public Insurance
+620,16,2004,M,A+,0,Public Insurance
+621,21,1995,F,B+,2,Public Insurance
+622,3,1946,M,A-,9,Private Insurance
+623,29,1977,M,A+,1,Private Insurance
+624,50,2004,M,A+,1,Private Insurance
+625,32,1962,F,O-,3,Public Insurance
+626,36,1972,M,A+,7,Public Insurance
+627,10,1980,F,A+,0,Public Insurance
+628,17,1996,M,O+,0,Public Insurance
+629,43,1935,F,A+,6,National Senior Plan
+630,41,1943,M,B-,8,Private Insurance
+631,12,1949,F,O+,4,National Senior Plan
+632,3,1984,M,B+,2,Private Insurance
+633,45,1935,F,A+,5,National Senior Plan
+634,36,1957,M,A+,5,Public Insurance
+635,29,1966,M,B+,2,Private Insurance
+636,6,1941,M,AB-,1,National Senior Plan
+637,29,1999,M,O+,1,Public Insurance
+638,8,1981,F,O+,3,Private Insurance
+639,14,1944,M,O+,5,National Senior Plan
+640,24,1933,F,A+,8,Private Insurance
+641,2,1979,M,O+,1,Public Insurance
+642,45,2007,M,O+,0,Self-Pay
+643,37,2004,M,B+,0,Public Insurance
+644,14,1946,M,A+,6,National Senior Plan
+645,7,1997,M,O+,0,Public Insurance
+646,21,2005,M,O-,0,Self-Pay
+647,37,1968,M,A+,1,Public Insurance
+648,17,1941,M,B+,2,National Senior Plan
+649,40,1990,F,O+,0,Public Insurance
+650,5,1982,M,B+,3,Private Insurance
+651,45,1969,F,O+,4,Self-Pay
+652,24,1944,M,O+,9,Private Insurance
+653,4,1957,F,B+,3,National Senior Plan
+654,26,1982,M,B-,2,Private Insurance
+655,10,1958,M,AB+,2,National Senior Plan
+656,1,2003,M,A+,0,Public Insurance
+657,45,1940,F,B+,5,National Senior Plan
+658,19,1956,M,O+,7,National Senior Plan
+659,39,1986,F,AB+,1,Private Insurance
+660,23,1959,F,A+,2,Public Insurance
+661,36,1959,M,O+,5,National Senior Plan
+662,40,1997,M,O+,0,Self-Pay
+663,26,1971,F,AB+,0,Public Insurance
+664,18,1977,F,A+,4,Self-Pay
+665,2,1965,F,B-,5,Private Insurance
+666,38,1949,F,B-,3,National Senior Plan
+667,2,1978,F,O+,2,Public Insurance
+668,19,1935,F,A-,4,National Senior Plan
+669,43,1941,F,B+,8,National Senior Plan
+670,42,1958,M,O+,0,Private Insurance
+671,45,1982,F,AB+,2,Public Insurance
+672,37,2004,M,O+,0,Private Insurance
+673,7,2000,M,O+,0,Private Insurance
+674,27,1952,F,A+,3,Private Insurance
+675,21,2000,F,A+,1,Public Insurance
+676,41,1953,F,O+,5,National Senior Plan
+677,26,2007,F,O+,0,Public Insurance
+678,26,1956,M,O-,5,National Senior Plan
+679,24,1983,F,O+,1,Private Insurance
+680,17,1977,F,O+,3,Public Insurance
+681,27,2007,F,A+,0,Public Insurance
+682,16,2006,M,A+,0,Private Insurance
+683,38,1978,M,O+,2,Private Insurance
+684,22,1955,M,B+,1,National Senior Plan
+685,25,1991,M,A-,1,Private Insurance
+686,42,1983,F,B+,3,Public Insurance
+687,10,1950,M,A+,2,Private Insurance
+688,25,1964,M,A+,1,Private Insurance
+689,40,1993,M,O+,2,Public Insurance
+690,32,1935,F,A+,2,National Senior Plan
+691,34,1935,M,B+,2,Private Insurance
+692,13,1998,M,B+,0,Public Insurance
+693,48,2006,M,AB+,0,Private Insurance
+694,46,1967,F,A+,3,Public Insurance
+695,17,1936,M,A+,6,National Senior Plan
+696,25,1974,F,O+,1,Public Insurance
+697,50,2002,M,O+,0,Public Insurance
+698,13,1973,F,A+,7,Self-Pay
+699,9,1957,M,A+,4,Self-Pay
+700,27,1964,F,A-,3,Private Insurance
+701,14,1960,F,A+,3,Private Insurance
+702,20,1957,F,O+,3,National Senior Plan
+703,50,2005,M,A+,0,Private Insurance
+704,18,1935,F,A-,7,Public Insurance
+705,21,1962,F,B+,3,Private Insurance
+706,31,1962,M,O+,3,Public Insurance
+707,11,1960,M,O-,1,Self-Pay
+708,37,1944,F,A+,5,National Senior Plan
+709,4,1934,U,A+,1,National Senior Plan
+710,37,1946,F,A+,2,National Senior Plan
+711,26,1956,F,B+,3,National Senior Plan
+712,28,1938,M,B+,6,National Senior Plan
+713,22,1933,F,O+,4,National Senior Plan
+714,35,1960,F,O+,3,Public Insurance
+715,7,1945,M,A+,5,Private Insurance
+716,30,1973,M,O+,4,Private Insurance
+717,38,1996,F,A+,1,Public Insurance
+718,40,1946,M,O+,8,Private Insurance
+719,2,1980,M,O+,1,Self-Pay
+720,28,1940,F,A-,6,National Senior Plan
+721,30,1994,F,A-,1,Private Insurance
+722,17,1973,M,A+,1,Public Insurance
+723,25,1984,F,A+,2,Public Insurance
+724,48,1943,F,A+,7,Public Insurance
+725,11,2002,F,A+,1,Private Insurance
+726,7,1992,M,A+,2,Private Insurance
+727,9,1978,F,A+,1,Public Insurance
+728,12,1975,F,A+,0,Private Insurance
+729,2,1941,M,O+,1,Private Insurance
+730,28,2000,M,B-,1,Public Insurance
+731,1,1969,M,O+,3,Private Insurance
+732,4,1990,M,B+,0,Public Insurance
+733,21,1934,F,O+,8,Private Insurance
+734,24,1994,M,O+,0,Private Insurance
+735,6,1952,M,O+,5,National Senior Plan
+736,2,1946,F,O+,1,National Senior Plan
+737,21,1976,F,O+,1,Public Insurance
+738,47,1991,F,O+,4,Public Insurance
+739,13,1967,F,AB-,1,Self-Pay
+740,35,1997,F,A+,2,Private Insurance
+741,27,1964,F,B+,1,Public Insurance
+742,37,1947,M,B-,4,National Senior Plan
+743,4,2000,M,AB-,0,Public Insurance
+744,14,1970,F,A+,2,Private Insurance
+745,32,1959,M,A+,5,National Senior Plan
+746,30,2001,F,A+,0,Self-Pay
+747,33,1947,M,A-,2,Public Insurance
+748,45,1987,F,O+,1,Self-Pay
+749,18,1937,M,O+,1,National Senior Plan
+750,5,1985,F,B-,3,Public Insurance
+751,5,2004,M,O+,0,Self-Pay
+752,6,1944,M,B+,5,National Senior Plan
+753,21,1965,M,B+,2,Public Insurance
+754,8,1946,F,B+,7,National Senior Plan
+755,9,2000,M,A+,0,Public Insurance
+756,43,1935,F,A+,2,National Senior Plan
+757,20,1982,F,O+,2,Public Insurance
+758,32,1972,M,A+,0,Private Insurance
+759,33,1976,M,A+,1,Private Insurance
+760,17,1989,F,A+,0,Public Insurance
+761,24,1981,F,O+,4,Public Insurance
+762,40,1957,M,A+,3,National Senior Plan
+763,30,2004,F,A+,0,Public Insurance
+764,1,1971,F,A+,3,Private Insurance
+765,10,1984,F,O-,0,Public Insurance
+766,32,1964,M,A+,1,Private Insurance
+767,23,1949,F,A+,2,Public Insurance
+768,22,1958,M,O+,2,National Senior Plan
+769,12,1999,M,B+,1,Private Insurance
+770,45,1993,F,O+,0,Private Insurance
+771,36,1992,F,A+,1,Public Insurance
+772,11,2006,M,O+,0,Private Insurance
+773,18,1933,M,A+,4,National Senior Plan
+774,21,1969,F,O+,0,Private Insurance
+775,18,1959,M,A-,3,National Senior Plan
+776,7,1963,M,A+,4,Private Insurance
+777,13,1956,F,A+,7,Public Insurance
+778,17,1971,F,A+,3,Public Insurance
+779,19,1994,F,O-,1,Private Insurance
+780,7,2002,F,O+,0,Public Insurance
+781,48,2004,M,O+,0,Private Insurance
+782,39,1992,F,A+,3,Private Insurance
+783,1,1977,M,O+,1,Self-Pay
+784,31,1937,F,A+,4,Self-Pay
+785,35,1990,M,O-,1,Public Insurance
+786,36,1967,F,B+,3,Public Insurance
+787,50,1985,F,A+,0,Private Insurance
+788,21,1935,M,O+,2,National Senior Plan
+789,26,2005,F,A+,0,Private Insurance
+790,32,1958,M,O+,2,Public Insurance
+791,40,1964,F,B+,3,Self-Pay
+792,17,1949,M,O+,5,Private Insurance
+793,8,1960,M,A+,5,National Senior Plan
+794,49,1943,F,A+,5,Private Insurance
+795,16,1945,M,AB+,4,Private Insurance
+796,32,1962,M,O+,2,Private Insurance
+797,17,1954,F,O+,4,National Senior Plan
+798,17,1953,F,O+,3,National Senior Plan
+799,6,1937,M,O+,5,National Senior Plan
+800,29,1987,M,A+,2,Private Insurance
+801,50,1969,M,A+,2,Private Insurance
+802,46,1947,M,A+,3,Private Insurance
+803,14,1958,F,B+,3,National Senior Plan
+804,37,1960,M,B+,2,Self-Pay
+805,14,1970,F,A+,3,Private Insurance
+806,38,1980,F,A+,2,Private Insurance
+807,47,1965,F,O+,2,Public Insurance
+808,2,1998,F,AB+,0,Private Insurance
+809,42,1979,F,O+,1,Private Insurance
+810,29,1938,M,O+,2,Self-Pay
+811,13,1991,M,A+,0,Self-Pay
+812,20,1964,M,O+,1,Private Insurance
+813,36,1979,M,O+,1,Private Insurance
+814,20,2006,M,A+,0,Public Insurance
+815,29,2003,F,A+,0,Private Insurance
+816,44,1980,F,B+,1,Private Insurance
+817,41,1966,M,A+,1,Public Insurance
+818,12,1939,M,O-,1,Private Insurance
+819,26,1999,M,O-,0,Self-Pay
+820,18,1944,F,O-,2,National Senior Plan
+821,47,1938,F,O+,7,National Senior Plan
+822,38,1939,M,O-,3,Public Insurance
+823,18,2003,M,A+,0,Public Insurance
+824,27,2001,M,B+,0,Public Insurance
+825,45,1933,F,O+,4,National Senior Plan
+826,15,1947,M,A+,4,Public Insurance
+827,29,1989,F,A-,0,Private Insurance
+828,48,1981,F,O+,1,Public Insurance
+829,3,1962,M,O+,1,Self-Pay
+830,15,1997,M,O+,1,Public Insurance
+831,13,1982,M,O+,2,Private Insurance
+832,11,1962,M,O+,2,Public Insurance
+833,18,1949,F,O-,2,Public Insurance
+834,10,1982,M,B+,2,Public Insurance
+835,24,1975,F,O+,0,Private Insurance
+836,32,1957,F,B+,3,National Senior Plan
+837,50,1980,F,A+,3,Public Insurance
+838,5,1989,F,O-,2,Public Insurance
+839,34,1933,M,O+,4,National Senior Plan
+840,15,1995,M,AB+,1,Public Insurance
+841,37,1978,M,AB+,3,Private Insurance
+842,50,2002,F,B-,0,Private Insurance
+843,4,2000,F,O-,0,Public Insurance
+844,1,1946,M,O+,1,National Senior Plan
+845,2,1999,M,O+,0,Self-Pay
+846,14,1985,M,O+,1,Public Insurance
+847,34,1933,F,A+,4,National Senior Plan
+848,26,1968,M,O+,0,Private Insurance
+849,20,2007,F,O+,0,Public Insurance
+850,3,2005,F,A+,0,Public Insurance
+851,11,1967,M,O-,4,Self-Pay
+852,46,1947,M,O+,3,National Senior Plan
+853,39,1997,F,AB+,0,Public Insurance
+854,17,1967,M,O+,5,Private Insurance
+855,28,1963,M,A+,2,Private Insurance
+856,17,1940,M,B+,2,Private Insurance
+857,45,1998,F,O+,0,Public Insurance
+858,30,1971,F,B-,2,Public Insurance
+859,35,1955,F,A+,2,Public Insurance
+860,14,1998,M,B-,0,Private Insurance
+861,1,1987,M,A+,1,Private Insurance
+862,15,1982,F,A+,2,Private Insurance
+863,45,1980,F,A+,6,Private Insurance
+864,9,1972,F,A+,2,Private Insurance
+865,48,1948,F,A-,4,National Senior Plan
+866,7,1947,M,AB-,3,National Senior Plan
+867,48,2002,M,O+,0,Self-Pay
+868,7,1985,F,A+,1,Public Insurance
+869,30,1988,F,O+,1,Private Insurance
+870,13,1978,F,B+,4,Self-Pay
+871,1,1980,F,O+,3,Private Insurance
+872,31,1934,M,B-,5,National Senior Plan
+873,32,1962,F,B-,3,Self-Pay
+874,6,1973,F,A+,4,Public Insurance
+875,43,1936,F,A+,6,Public Insurance
+876,7,1948,M,O+,5,National Senior Plan
+877,34,1976,F,B+,1,Self-Pay
+878,46,1953,M,O+,5,National Senior Plan
+879,23,1952,M,O+,1,National Senior Plan
+880,40,1940,F,A+,3,National Senior Plan
+881,32,1963,F,AB+,1,Private Insurance
+882,47,1959,M,B+,5,National Senior Plan
+883,29,1960,U,A+,4,National Senior Plan
+884,21,1938,M,B+,3,National Senior Plan
+885,35,1956,M,O+,3,National Senior Plan
+886,7,1984,M,AB-,1,Self-Pay
+887,38,1966,M,O+,3,Private Insurance
+888,24,1961,M,O-,5,Public Insurance
+889,41,1975,F,A+,0,Self-Pay
+890,13,1993,M,AB+,1,Private Insurance
+891,8,1987,F,A+,1,Private Insurance
+892,3,1980,M,A-,4,Public Insurance
+893,15,1965,F,O+,2,Public Insurance
+894,15,1955,F,O-,5,National Senior Plan
+895,7,1981,F,A+,2,Public Insurance
+896,50,1972,F,A+,3,Private Insurance
+897,2,1958,M,A+,3,Public Insurance
+898,15,1954,M,A+,4,National Senior Plan
+899,16,1968,F,B-,3,Private Insurance
+900,27,1939,F,O+,4,Public Insurance
+901,26,1973,F,A-,1,Private Insurance
+902,33,1967,M,A+,1,Private Insurance
+903,21,1993,F,B+,1,Public Insurance
+904,6,1967,F,O+,2,Private Insurance
+905,22,1941,M,AB+,9,National Senior Plan
+906,20,1933,M,A+,6,Public Insurance
+907,6,1954,F,O+,4,Private Insurance
+908,39,1967,M,A+,1,Self-Pay
+909,18,1956,M,O+,2,Public Insurance
+910,35,2003,M,O+,0,Private Insurance
+911,23,1942,M,A+,5,Private Insurance
+912,3,1989,F,A+,2,Private Insurance
+913,36,1968,F,A+,2,Private Insurance
+914,36,1980,M,B+,2,Private Insurance
+915,28,1979,F,A+,5,Self-Pay
+916,26,1966,M,O+,1,Public Insurance
+917,2,1950,U,B+,8,Private Insurance
+918,7,1985,M,O+,2,Public Insurance
+919,40,1979,F,O+,0,Private Insurance
+920,24,1960,M,O+,4,National Senior Plan
+921,41,1952,F,O+,2,Public Insurance
+922,47,1961,F,A+,2,Private Insurance
+923,18,1976,F,O+,4,Self-Pay
+924,39,2004,F,A+,1,Private Insurance
+925,14,1980,M,O-,1,Public Insurance
+926,24,1934,M,B-,4,Self-Pay
+927,34,1984,M,A+,4,Private Insurance
+928,43,1968,M,O-,2,Public Insurance
+929,46,1981,M,A-,0,Self-Pay
+930,47,1965,M,B+,3,Private Insurance
+931,46,1970,F,O+,3,Self-Pay
+932,9,1998,F,A+,0,Private Insurance
+933,24,1939,F,A+,2,National Senior Plan
+934,7,2007,F,O+,0,Public Insurance
+935,14,1977,F,O+,4,Public Insurance
+936,45,2005,M,B+,1,Public Insurance
+937,19,1993,M,O+,1,Private Insurance
+938,31,1958,M,O+,4,National Senior Plan
+939,47,1940,F,B+,5,National Senior Plan
+940,12,1946,F,O+,4,Public Insurance
+941,13,1933,F,B+,2,National Senior Plan
+942,22,1991,F,A+,0,Private Insurance
+943,49,2006,F,A+,0,Self-Pay
+944,8,1953,F,O+,2,Private Insurance
+945,2,1949,M,O-,4,Public Insurance
+946,46,1976,F,O+,2,Private Insurance
+947,1,1953,M,A+,5,Public Insurance
+948,18,1940,M,O+,4,National Senior Plan
+949,25,1969,F,O+,5,Private Insurance
+950,1,1982,M,A+,1,Public Insurance
+951,30,1985,F,B+,2,Private Insurance
+952,6,1981,M,B+,2,Private Insurance
+953,10,1984,M,A-,0,Public Insurance
+954,48,2007,M,A+,0,Public Insurance
+955,16,1982,M,A-,0,Public Insurance
+956,21,1966,M,O+,3,Public Insurance
+957,31,1993,M,A+,0,Public Insurance
+958,18,1951,F,O+,1,National Senior Plan
+959,31,1977,M,O+,1,Public Insurance
+960,15,1934,M,O+,3,National Senior Plan
+961,34,1955,M,O+,3,National Senior Plan
+962,48,1981,M,O+,2,Public Insurance
+963,39,2000,F,A+,0,Self-Pay
+964,10,1952,M,B+,3,National Senior Plan
+965,16,2001,F,O+,0,Public Insurance
+966,50,1988,F,O+,0,Public Insurance
+967,30,2001,U,B+,0,Self-Pay
+968,35,1952,F,O+,3,Private Insurance
+969,14,1934,F,AB+,5,National Senior Plan
+970,28,1994,U,O+,0,Private Insurance
+971,5,1978,M,O+,3,Private Insurance
+972,8,2003,F,A+,0,Public Insurance
+973,14,1987,F,A+,2,Public Insurance
+974,31,1937,F,B-,6,Public Insurance
+975,26,1981,F,A-,2,Public Insurance
+976,13,1993,F,O+,0,Private Insurance
+977,17,1965,F,O-,5,Public Insurance
+978,45,2004,M,O+,0,Self-Pay
+979,24,1965,F,A+,4,Private Insurance
+980,45,1979,F,O+,2,Private Insurance
+981,8,1979,M,A+,2,Public Insurance
+982,2,1944,M,A+,2,National Senior Plan
+983,11,1946,F,A+,5,National Senior Plan
+984,2,1993,M,B-,0,Public Insurance
+985,8,1962,F,O-,1,Private Insurance
+986,9,1982,M,O+,2,Public Insurance
+987,29,1948,F,O+,3,National Senior Plan
+988,42,1964,M,A+,2,Public Insurance
+989,36,1956,F,A+,2,Self-Pay
+990,10,1940,F,O+,3,Private Insurance
+991,12,1981,F,A+,2,Public Insurance
+992,32,1974,M,AB-,3,Private Insurance
+993,14,1994,M,O-,0,Self-Pay
+994,21,1992,F,B+,0,Private Insurance
+995,22,1946,M,A+,1,National Senior Plan
+996,14,1962,F,O+,1,Private Insurance
+997,40,1997,M,A+,1,Public Insurance
+998,42,1945,M,B+,2,National Senior Plan
+999,43,1945,F,O+,1,National Senior Plan
+1000,18,1948,F,O-,6,Private Insurance

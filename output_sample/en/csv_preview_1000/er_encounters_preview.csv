@@ -1,0 +1,1001 @@
+﻿encounter_id,patient_id,hospital_id,shift_id,arrival_ts_utc,triage_acuity_esi,diagnosis_code_synth,chief_complaint,wait_time_min,heart_rate_bpm,systolic_bp_mmhg,spo2_pct,temp_c,disposition
+1,4763,13,2113,2025-01-15 03:30:39.746000+00:00,4,SYN-ICD10-S52.5,"Post-fall wrist deformity, after slip on stairs 2 hours ago, unable to flex wrist",73.0,78,145,97.9,36.5,Discharged
+2,362,38,2938,2025-01-20 15:47:55.466000+00:00,3,SYN-ICD10-L03.9,"Warm tender skin swelling, since yesterday, requiring antibiotic review",62.8,97,125,99.3,38.1,Discharged
+3,3614,44,2144,2025-01-15 04:34:44.085000+00:00,4,SYN-ICD10-J30.1,"Persistent nasal congestion, for 5 days, with nasal congestion only",73.0,89,154,97.6,36.8,Discharged
+4,2646,41,941,2025-01-07 00:22:58.626000+00:00,2,SYN-ICD10-I20.0,"Substernal chest pressure, progressive over 2 hours, radiating to left shoulder",13.1,90,141,96.8,36.5,Admitted to ICU
+5,310,40,2090,2025-01-14 22:25:04.596000+00:00,5,SYN-ICD10-Z76.0,"Chronic refill request at ED, stable for 5 days, normal baseline status",98.2,67,130,99.1,36.9,Discharged
+6,3453,4,4054,2025-01-28 03:07:48.098000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, onset 3 hours ago, with localized wrist swelling",57.0,86,117,98.2,37.0,Discharged
+7,4059,30,1480,2025-01-10 18:27:38.271000+00:00,3,SYN-ICD10-I20.0,"Substernal chest pressure, progressive over 2 hours, with mild diaphoresis",89.1,67,120,99.1,36.7,Admitted to Ward
+8,2334,31,1531,2025-01-11 05:53:43.957000+00:00,2,SYN-ICD10-I20.0,"Exertional chest discomfort, onset 1 hour ago, with mild diaphoresis",17.3,103,136,95.3,36.4,Admitted to ICU
+9,3966,38,2188,2025-01-15 14:57:46.487000+00:00,2,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with mild wheezing",16.3,109,116,95.0,39.3,Discharged
+10,453,19,1069,2025-01-08 00:39:04.032000+00:00,2,SYN-ICD10-N23,"Moderate right-flank colic pain, since early morning, with nausea",11.1,101,116,94.9,37.1,Admitted to Ward
+11,1170,19,1919,2025-01-13 20:02:29.495000+00:00,2,SYN-ICD10-I20.0,"Central chest tightness, intermittent since last night, with mild diaphoresis",15.3,93,106,95.3,36.6,Admitted to ICU
+12,1637,45,895,2025-01-06 22:17:26.674000+00:00,3,SYN-ICD10-A41.9,"Chills and acute confusion, started 6 hours ago, with persistent chills",64.8,125,94,96.0,38.8,Discharged
+13,328,43,143,2025-01-01 16:55:11.571000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, for 2 days, ambulatory with mild limp",68.2,97,119,98.8,36.6,Discharged
+14,3275,15,4365,2025-01-30 06:47:29.595000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, after kitchen cut today, requiring wound irrigation and sutures",78.1,92,130,99.1,36.9,Discharged
+15,4345,13,3663,2025-01-25 12:55:54.925000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, following sports fall, with localized wrist swelling",42.8,86,129,97.0,36.7,Discharged
+16,3623,41,691,2025-01-05 11:23:32.950000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, since this afternoon, with mild lateral swelling",63.7,90,114,96.3,36.8,Discharged
+17,413,20,3220,2025-01-22 10:46:50.853000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, after slip on stairs 2 hours ago, with localized wrist swelling",72.9,87,135,97.0,37.1,Discharged
+18,319,26,2676,2025-01-18 17:04:23.260000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, for 2 days, with pleuritic chest discomfort",65.3,107,132,97.8,38.5,Discharged
+19,4930,32,3432,2025-01-23 16:18:04.267000+00:00,3,SYN-ICD10-S51.8,"Superficial forearm laceration, onset 1 hour ago, requiring wound irrigation and sutures",94.2,96,131,97.8,36.7,Discharged
+20,1950,35,335,2025-01-03 04:16:26.236000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, for 6 hours, with nausea",48.4,110,110,97.6,36.2,Discharged
+21,1361,29,4279,2025-01-29 09:34:39.564000+00:00,5,SYN-ICD10-L23.9,"Minor allergic skin reaction, for 4 days, no acute distress",79.2,80,151,97.5,37.0,Discharged
+22,3044,7,2007,2025-01-14 08:04:22.887000+00:00,4,SYN-ICD10-S52.5,"Suspected closed wrist fracture, after slip on stairs 2 hours ago, with localized wrist swelling",87.9,86,132,97.6,37.4,Discharged
+23,325,3,3003,2025-01-21 05:07:28.456000+00:00,3,SYN-ICD10-L03.9,"Localized skin cellulitis, started 3 days ago, with local erythema and warmth",69.7,104,124,96.8,37.4,Discharged
+24,1317,29,229,2025-01-02 14:14:48.669000+00:00,3,SYN-ICD10-L03.9,"Localized skin cellulitis, worsening over 2 days, with local erythema and warmth",82.2,92,108,97.7,37.4,Discharged
+25,2090,32,632,2025-01-05 06:12:32.746000+00:00,2,SYN-ICD10-A41.9,"Chills and acute confusion, started 6 hours ago, with generalized weakness",10.0,128,117,95.2,39.0,Transferred
+26,2980,45,4145,2025-01-28 11:00:56.133000+00:00,4,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, for 8 hours, without guarding",59.2,98,133,97.9,36.8,Discharged
+27,4697,25,2575,2025-01-18 01:23:21.888000+00:00,2,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, with nausea and tenderness",19.8,104,115,96.9,37.1,Discharged
+28,436,21,2221,2025-01-15 21:25:10.579000+00:00,4,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, onset after meal, without guarding",73.2,79,115,100.0,36.8,Discharged
+29,808,41,3991,2025-01-27 11:57:42.480000+00:00,4,SYN-ICD10-L23.9,"Itchy erythematous skin patch, since 3 days ago, no acute distress",76.0,69,125,99.2,36.8,Discharged
+30,37,41,1941,2025-01-13 21:54:04.087000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with pleuritic chest discomfort",60.8,117,135,97.6,38.6,Discharged
+31,415,48,898,2025-01-06 19:00:25.422000+00:00,5,SYN-ICD10-S93.4,"Twisted lateral ankle pain, since this afternoon, ambulatory with mild limp",85.8,85,106,98.0,36.6,Discharged
+32,3568,23,1823,2025-01-13 00:07:02.783000+00:00,2,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, without guarding",14.6,91,112,96.9,37.0,Admitted to Ward
+33,1419,17,3417,2025-01-23 16:22:37.438000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, since early morning, with nausea",51.4,95,119,98.9,36.6,Discharged
+34,1932,36,4336,2025-01-29 22:47:27.522000+00:00,2,SYN-ICD10-A41.9,"High-grade fever with rigors, started 6 hours ago, with generalized weakness",7.6,137,115,96.8,39.3,Admitted to Ward
+35,338,37,2937,2025-01-20 12:22:09.051000+00:00,3,SYN-ICD10-I20.0,"Exertional chest discomfort, intermittent since last night, with mild diaphoresis",84.9,86,103,99.2,37.3,Discharged
+36,2952,21,2371,2025-01-16 19:23:44.929000+00:00,2,SYN-ICD10-I21.9,"Severe retrosternal pain, onset 15 min ago, with cold sweats and pallor",12.0,120,80,97.2,36.7,Admitted to ICU
+37,468,33,483,2025-01-04 04:16:49.409000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, for 2 days, with mild lateral swelling",72.4,90,124,100.0,37.0,Discharged
+38,3783,44,944,2025-01-07 02:15:45.905000+00:00,1,SYN-ICD10-J96.0,"Severe respiratory distress, post-collapse in EMS, with marked air hunger",4.3,124,109,86.5,36.2,Admitted to ICU
+39,1657,7,757,2025-01-06 07:50:20.032000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, worsening since noon, with nausea and tenderness",95.3,101,141,97.8,36.7,Discharged
+40,2440,47,797,2025-01-06 07:51:43.388000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with pleuritic chest discomfort",81.9,89,124,97.3,38.0,Discharged
+41,4183,22,2472,2025-01-17 12:19:51.936000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, onset 1 hour ago, without active arterial bleeding",133.8,102,125,98.2,36.7,Discharged
+42,277,8,2808,2025-01-19 17:15:59.202000+00:00,3,SYN-ICD10-A41.9,"High-grade fever with rigors, started 6 hours ago, with persistent chills",71.6,144,132,97.7,38.3,Left Without Being Seen
+43,4533,18,3318,2025-01-23 02:00:50.196000+00:00,2,SYN-ICD10-J96.0,"Labored breathing post-collapse, acute onset 20 min ago, with marked air hunger",14.6,111,96,76.2,37.2,Admitted to ICU
+44,2460,45,3595,2025-01-24 20:59:02.834000+00:00,2,SYN-ICD10-J18.9,"Suspected community pneumonia, worsening over 24 hours, with mild wheezing",13.5,77,120,96.4,37.9,Transferred
+45,2742,26,4026,2025-01-27 19:59:59.324000+00:00,5,SYN-ICD10-Z76.0,"Routine medication refill request, chronic maintenance course, ambulatory and comfortable",120.1,80,122,97.6,36.2,Discharged
+46,2739,23,623,2025-01-05 06:22:03.056000+00:00,4,SYN-ICD10-S51.8,"Shallow forearm wound, onset 1 hour ago, without active arterial bleeding",71.4,94,118,98.9,36.4,Discharged
+47,524,46,2146,2025-01-15 05:08:23.741000+00:00,3,SYN-ICD10-N23,"Sharp unilateral flank pain, since early morning, with dysuria and urgency",88.9,94,113,97.7,36.4,Discharged
+48,2727,9,3109,2025-01-21 17:50:08.097000+00:00,2,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, worsening since noon, without guarding",22.2,107,112,95.7,36.6,Admitted to Ward
+49,3769,46,746,2025-01-05 20:34:16.088000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, onset 3 hours ago, with localized wrist swelling",63.0,97,114,96.3,37.3,Discharged
+50,2214,26,926,2025-01-07 03:31:47.562000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, stable for 5 days, ambulatory and comfortable",93.3,92,141,99.3,36.7,Discharged
+51,1863,4,3854,2025-01-26 20:36:58.260000+00:00,3,SYN-ICD10-L03.9,"Warm tender skin swelling, since yesterday, with local erythema and warmth",51.3,97,91,98.5,37.6,Discharged
+52,309,5,1305,2025-01-09 22:47:49.041000+00:00,3,SYN-ICD10-L03.9,"Localized skin cellulitis, worsening over 2 days, with local erythema and warmth",68.5,91,126,98.1,38.3,Discharged
+53,3250,32,3332,2025-01-23 01:33:18.420000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, for 8 hours, with nausea and tenderness",54.1,87,107,97.8,37.0,Discharged
+54,2565,36,2086,2025-01-14 16:53:09.329000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, for 8 hours, with nausea and tenderness",70.4,89,120,97.5,36.6,Admitted to Ward
+55,1451,40,3190,2025-01-22 03:42:57.502000+00:00,3,SYN-ICD10-N23,"Sharp unilateral flank pain, for 6 hours, with nausea",61.8,108,120,96.7,36.9,Discharged
+56,413,20,1470,2025-01-10 17:08:14.687000+00:00,4,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with mild wheezing",76.5,85,109,99.8,38.5,Discharged
+57,195,15,1315,2025-01-09 17:42:38.200000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, for 2 days, with pleuritic chest discomfort",72.4,86,107,97.0,38.5,Admitted to Ward
+58,160,11,1111,2025-01-08 12:01:16.209000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, after minor household slip, with mild lateral swelling",70.9,96,105,98.5,37.2,Discharged
+59,96,31,4281,2025-01-29 14:27:55.485000+00:00,2,SYN-ICD10-J18.9,"Suspected community pneumonia, since yesterday evening, with mild wheezing",12.6,111,127,96.8,38.5,Discharged
+60,1473,14,3714,2025-01-25 23:04:04.514000+00:00,4,SYN-ICD10-J18.9,"Worsening dyspnea with fever, for 2 days, with mild wheezing",75.5,86,155,98.4,39.3,Discharged
+61,2160,8,1808,2025-01-13 01:12:24.070000+00:00,5,SYN-ICD10-S93.4,"Twisted lateral ankle pain, since this afternoon, with mild lateral swelling",91.4,80,122,97.3,36.6,Discharged
+62,4848,45,295,2025-01-02 23:58:23.896000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, for 2 hours, requiring wound irrigation and sutures",67.1,90,137,97.2,36.8,Discharged
+63,1953,27,2377,2025-01-16 20:36:34.810000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, recurrent for 12 hours, with dysuria and urgency",54.1,108,106,100.0,36.7,Discharged
+64,2603,13,2813,2025-01-19 23:16:24.535000+00:00,5,SYN-ICD10-S93.4,"Localized ankle sprain, after minor household slip, ambulatory with mild limp",79.4,86,138,96.9,36.7,Left Without Being Seen
+65,149,2,3852,2025-01-26 17:45:33.301000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, onset 1 hour ago, without active arterial bleeding",82.1,81,116,98.1,36.8,Discharged
+66,1416,45,2695,2025-01-18 17:29:23.347000+00:00,2,SYN-ICD10-A41.9,"Suspected systemic sepsis, acute onset today, with persistent chills",14.7,113,132,93.9,40.1,Admitted to ICU
+67,3097,36,686,2025-01-05 10:05:46.969000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with mild wheezing",72.0,100,105,97.6,38.0,Discharged
+68,4666,48,2048,2025-01-14 09:47:53.651000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, after minor household slip, ambulatory with mild limp",78.3,91,111,98.2,36.8,Discharged
+69,2154,35,1935,2025-01-13 17:47:03.460000+00:00,3,SYN-ICD10-S51.8,"Shallow forearm wound, onset 1 hour ago, requiring wound irrigation and sutures",42.4,94,128,97.8,37.0,Discharged
+70,240,4,254,2025-01-02 21:33:26.091000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, following sports fall, unable to flex wrist",67.5,94,136,98.4,36.7,Discharged
+71,498,33,2683,2025-01-18 18:05:56.251000+00:00,4,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, over the past week, ambulatory and stable",71.4,87,135,99.4,37.2,Discharged
+72,4137,15,215,2025-01-02 09:53:22.503000+00:00,2,SYN-ICD10-I21.9,"Severe retrosternal pain, worsening rapidly, with cold sweats and pallor",14.6,126,81,96.6,36.7,Admitted to ICU
+73,3749,25,2575,2025-01-18 05:47:54.173000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, worsening over 24 hours, with pleuritic chest discomfort",52.6,111,108,97.4,39.0,Discharged
+74,331,34,534,2025-01-04 10:11:43.836000+00:00,4,SYN-ICD10-S52.5,"Acute distal radius pain, after slip on stairs 2 hours ago, unable to flex wrist",109.6,88,126,100.0,36.4,Discharged
+75,3617,6,3506,2025-01-24 10:47:01.977000+00:00,5,SYN-ICD10-J30.1,"Seasonal sneezing and rhinorrhea, since 3 days ago, with nasal congestion only",108.1,79,142,99.9,36.6,Discharged
+76,439,2,4202,2025-01-29 02:34:33.110000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, for 8 hours, with nausea and tenderness",101.4,97,133,97.7,36.8,Discharged
+77,3,36,2536,2025-01-17 23:07:34.038000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, for 2 days, ambulatory with mild limp",86.1,85,146,97.2,36.4,Discharged
+78,1721,17,1717,2025-01-12 15:28:12.011000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, since yesterday evening, with pleuritic chest discomfort",58.1,85,106,96.1,37.9,Discharged
+79,3032,31,1431,2025-01-10 09:15:40.372000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, after slip on stairs 2 hours ago, with localized wrist swelling",65.5,103,133,96.8,36.4,Discharged
+80,269,36,2136,2025-01-15 01:39:03.037000+00:00,3,SYN-ICD10-L03.9,"Warm tender skin swelling, worsening over 2 days, with local erythema and warmth",70.2,94,111,97.5,38.2,Discharged
+81,2737,10,3510,2025-01-24 13:54:37.311000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, for 8 hours, with nausea and tenderness",61.3,92,117,98.8,36.8,Discharged
+82,1236,10,3260,2025-01-22 18:45:52.093000+00:00,3,SYN-ICD10-N23,"Sharp unilateral flank pain, for 6 hours, with dysuria and urgency",56.1,83,138,97.9,37.0,Admitted to Ward
+83,2595,30,1130,2025-01-08 12:58:55.084000+00:00,4,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, since 3 days ago, with nasal congestion only",82.6,85,131,97.9,36.5,Discharged
+84,267,47,1097,2025-01-08 01:02:01.766000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, over the past week, ambulatory and comfortable",82.0,77,145,98.2,37.0,Discharged
+85,1202,17,1167,2025-01-08 17:48:37.695000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, for 8 hours, with nausea and tenderness",56.9,98,117,96.2,36.8,Discharged
+86,22,27,3377,2025-01-23 11:41:20.961000+00:00,2,SYN-ICD10-J18.9,"Suspected community pneumonia, for 2 days, with mild wheezing",14.1,99,136,97.1,39.3,Admitted to ICU
+87,3717,26,2076,2025-01-14 19:25:03.509000+00:00,3,SYN-ICD10-L03.9,"Localized skin cellulitis, worsening over 2 days, requiring antibiotic review",126.0,98,128,96.9,38.2,Discharged
+88,1435,18,618,2025-01-05 02:36:27.649000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, for 6 hours, with dysuria and urgency",73.5,84,129,97.6,37.1,Discharged
+89,2321,13,2613,2025-01-18 10:25:10.991000+00:00,5,SYN-ICD10-L23.9,"Itchy erythematous skin patch, since 3 days ago, no acute distress",94.1,90,131,97.2,36.9,Discharged
+90,544,7,207,2025-01-02 12:44:02.968000+00:00,3,SYN-ICD10-I20.0,"Central chest tightness, intermittent since last night, radiating to left shoulder",49.3,99,92,98.3,36.6,Admitted to Ward
+91,4547,1,951,2025-01-07 11:17:10.358000+00:00,3,SYN-ICD10-L03.9,"Expanding lower-leg erythema, since yesterday, with local erythema and warmth",59.9,85,127,96.9,38.2,Discharged
+92,4467,20,2770,2025-01-19 14:33:33.566000+00:00,1,SYN-ICD10-A41.9,"High-grade fever with rigors, acute onset today, with generalized weakness",1.4,129,106,93.4,38.5,Admitted to ICU
+93,60,41,3941,2025-01-27 04:58:17.229000+00:00,4,SYN-ICD10-J18.9,"Suspected community pneumonia, since yesterday evening, with pleuritic chest discomfort",84.7,69,124,97.9,38.5,Discharged
+94,306,10,510,2025-01-04 15:41:19.663000+00:00,4,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, for 8 hours, with nausea and tenderness",65.4,92,127,98.2,36.6,Discharged
+95,4042,31,4131,2025-01-28 10:52:48.422000+00:00,3,SYN-ICD10-A41.9,"Suspected systemic sepsis, acute onset today, with persistent chills",63.6,116,102,98.5,39.0,Admitted to ICU
+96,422,14,914,2025-01-07 03:17:54.978000+00:00,3,SYN-ICD10-L03.9,"Localized skin cellulitis, started 3 days ago, requiring antibiotic review",67.4,95,132,97.8,37.7,Discharged
+97,4061,35,3485,2025-01-24 05:38:18.897000+00:00,5,SYN-ICD10-Z76.0,"Routine medication refill request, chronic maintenance course, normal baseline status",113.0,81,145,96.5,36.8,Discharged
+98,4629,7,4457,2025-01-30 23:12:08.251000+00:00,3,SYN-ICD10-L03.9,"Expanding lower-leg erythema, since yesterday, requiring antibiotic review",63.4,84,157,96.9,37.6,Discharged
+99,52,25,1425,2025-01-10 10:20:56.493000+00:00,4,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, for 8 hours, without guarding",87.6,79,109,97.1,36.4,Discharged
+100,1031,49,2249,2025-01-15 18:39:55.987000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, since yesterday evening, with mild wheezing",82.2,95,111,98.7,39.4,Discharged
+101,2414,10,2660,2025-01-18 21:09:34.977000+00:00,4,SYN-ICD10-S51.8,"Shallow forearm wound, after kitchen cut today, requiring wound irrigation and sutures",94.5,93,158,98.3,36.7,Discharged
+102,1316,4,1104,2025-01-08 15:21:10.854000+00:00,4,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, with nausea and tenderness",90.8,83,128,98.9,36.7,Discharged
+103,487,18,3318,2025-01-23 07:17:24.524000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, recurrent for 12 hours, with nausea",62.3,92,130,97.7,36.9,Discharged
+104,4869,26,2626,2025-01-18 10:33:38.773000+00:00,4,SYN-ICD10-L03.9,"Warm tender skin swelling, since yesterday, with local erythema and warmth",71.1,81,133,97.5,38.3,Admitted to Ward
+105,120,6,906,2025-01-07 05:10:20.727000+00:00,4,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, onset after meal, with nausea and tenderness",66.6,80,124,97.5,36.5,Admitted to Ward
+106,987,29,1929,2025-01-13 21:21:56.244000+00:00,5,SYN-ICD10-J30.1,"Seasonal sneezing and rhinorrhea, since 3 days ago, with nasal congestion only",92.0,80,123,98.6,36.7,Discharged
+107,39,47,1147,2025-01-08 13:46:19.379000+00:00,2,SYN-ICD10-J18.9,"Suspected community pneumonia, since yesterday evening, with mild wheezing",11.9,95,125,95.0,38.6,Admitted to Ward
+108,4773,19,519,2025-01-04 15:46:24.966000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, onset 3 hours ago, with localized wrist swelling",54.3,84,94,96.0,36.4,Discharged
+109,3218,22,2822,2025-01-19 17:13:35.498000+00:00,2,SYN-ICD10-A41.9,"High-grade fever with rigors, worsening over 4 hours, with persistent chills",16.0,117,102,97.2,39.5,Admitted to ICU
+110,2955,17,3617,2025-01-25 07:35:03.750000+00:00,4,SYN-ICD10-S52.5,"Acute distal radius pain, onset 3 hours ago, unable to flex wrist",80.3,92,140,98.5,36.7,Discharged
+111,2013,9,3459,2025-01-24 00:53:25.550000+00:00,2,SYN-ICD10-J18.9,"Persistent fever and productive cough, worsening over 24 hours, with mild wheezing",18.8,112,107,95.8,38.0,Discharged
+112,2372,13,1413,2025-01-10 14:02:26.529000+00:00,5,SYN-ICD10-Z76.0,"Chronic refill request at ED, chronic maintenance course, ambulatory and comfortable",91.6,74,126,99.5,37.2,Discharged
+113,2603,13,1813,2025-01-13 04:23:07.685000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, since early morning, with nausea",69.4,95,112,97.3,36.2,Discharged
+114,981,8,2108,2025-01-15 02:52:19.048000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, for 2 hours, requiring wound irrigation and sutures",75.2,106,135,99.6,36.5,Discharged
+115,10,21,2421,2025-01-17 01:32:36.564000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, for 8 hours, without guarding",96.7,90,118,98.5,37.5,Admitted to Ward
+116,2878,38,1738,2025-01-12 08:40:26.567000+00:00,3,SYN-ICD10-S52.5,"Suspected closed wrist fracture, onset 3 hours ago, unable to flex wrist",71.1,91,124,97.1,36.0,Discharged
+117,4852,42,642,2025-01-05 03:08:02.336000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, following sports fall, with localized wrist swelling",56.1,83,117,96.2,37.1,Discharged
+118,2545,39,3089,2025-01-21 12:24:36.095000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, for 2 days, ambulatory with mild limp",67.8,98,117,99.4,37.0,Discharged
+119,2301,45,1695,2025-01-12 07:25:25.935000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, for 2 hours, requiring wound irrigation and sutures",92.8,87,149,99.1,36.9,Discharged
+120,4880,16,4416,2025-01-30 08:52:41.040000+00:00,2,SYN-ICD10-A41.9,"High-grade fever with rigors, worsening over 4 hours, with persistent chills",11.1,115,119,96.1,39.0,Admitted to Ward
+121,3846,20,570,2025-01-04 23:42:29.275000+00:00,4,SYN-ICD10-L03.9,"Warm tender skin swelling, worsening over 2 days, with local erythema and warmth",101.2,81,121,98.2,38.2,Discharged
+122,3387,38,1038,2025-01-07 17:10:04.441000+00:00,2,SYN-ICD10-I20.0,"Exertional chest discomfort, intermittent since last night, with mild diaphoresis",13.1,97,125,95.9,36.8,Admitted to ICU
+123,1014,34,1434,2025-01-10 14:00:35.069000+00:00,2,SYN-ICD10-J96.0,"Acute hypoxemic air hunger, acute onset 20 min ago, requiring immediate airway support",14.9,111,107,83.4,36.7,Admitted to Ward
+124,4749,40,3990,2025-01-27 13:23:24.439000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, for 8 hours, without guarding",50.9,99,109,98.3,36.7,Discharged
+125,1444,28,3878,2025-01-26 20:56:58.661000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, without guarding",62.7,82,115,97.7,37.1,Discharged
+126,494,5,4005,2025-01-27 19:54:06.576000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, for 6 hours, with nausea",67.6,84,113,98.7,36.6,Admitted to Ward
+127,3788,47,647,2025-01-05 04:24:19.883000+00:00,4,SYN-ICD10-S52.5,"Acute distal radius pain, after slip on stairs 2 hours ago, unable to flex wrist",76.8,69,121,98.8,36.5,Discharged
+128,202,12,2562,2025-01-18 02:51:13.215000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, for 2 days, ambulatory with mild limp",72.8,82,135,99.3,36.4,Discharged
+129,4168,39,2639,2025-01-18 11:32:36.340000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with mild wheezing",66.7,104,111,99.7,39.4,Discharged
+130,226,27,127,2025-01-01 19:31:16.310000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, recurrent for 12 hours, with dysuria and urgency",57.5,88,126,97.3,36.6,Discharged
+131,354,1,3101,2025-01-21 22:26:14.941000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, for 2 days, with pleuritic chest discomfort",58.6,96,116,98.9,38.8,Discharged
+132,1518,10,910,2025-01-07 03:49:04.312000+00:00,3,SYN-ICD10-I20.0,"Exertional chest discomfort, onset 1 hour ago, radiating to left shoulder",61.6,113,103,97.6,36.6,Admitted to Ward
+133,445,27,77,2025-01-01 13:20:11.969000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, after slip on stairs 2 hours ago, with localized wrist swelling",61.8,79,109,98.2,36.6,Discharged
+134,1243,45,3645,2025-01-25 01:14:48.325000+00:00,3,SYN-ICD10-A41.9,"High-grade fever with rigors, acute onset today, with generalized weakness",75.3,111,143,97.4,40.0,Discharged
+135,32,47,2347,2025-01-16 15:55:49.064000+00:00,2,SYN-ICD10-I63.9,"Sudden facial droop and weakness, started 90 min ago, with slurred speech and weakness",12.4,86,184,95.6,37.2,Transferred
+136,3818,3,3803,2025-01-26 08:48:44.677000+00:00,4,SYN-ICD10-N23,"Acute renal colic symptoms, for 6 hours, with nausea",81.7,85,125,97.9,36.7,Discharged
+137,3326,6,406,2025-01-03 17:35:11.514000+00:00,2,SYN-ICD10-J18.9,"Persistent fever and productive cough, worsening over 24 hours, with pleuritic chest discomfort",17.9,114,117,94.3,39.5,Discharged
+138,1698,14,1564,2025-01-11 13:18:24.554000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, for 6 hours, with dysuria and urgency",49.9,93,144,97.6,37.1,Discharged
+139,4248,16,3316,2025-01-23 01:27:54.075000+00:00,2,SYN-ICD10-J18.9,"Persistent fever and productive cough, for 2 days, with pleuritic chest discomfort",19.5,107,117,96.7,39.6,Admitted to Ward
+140,350,37,1687,2025-01-12 02:11:12.736000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, since this afternoon, with mild lateral swelling",66.3,75,112,97.8,36.7,Discharged
+141,2516,3,4453,2025-01-30 21:00:26.494000+00:00,4,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, over the past week, ambulatory and stable",85.1,98,121,99.4,36.9,Discharged
+142,383,3,2553,2025-01-18 05:39:52.347000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, for 2 days, with mild lateral swelling",75.0,88,133,98.8,36.2,Discharged
+143,4820,28,2878,2025-01-20 03:09:41.759000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, onset after meal, without guarding",64.9,98,105,96.3,36.7,Discharged
+144,1712,2,4452,2025-01-30 23:45:37.172000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, onset 1 hour ago, without active arterial bleeding",70.8,93,137,98.0,36.9,Discharged
+145,278,19,4319,2025-01-29 21:14:26.479000+00:00,4,SYN-ICD10-S51.8,"Shallow forearm wound, for 2 hours, requiring wound irrigation and sutures",59.0,89,114,96.6,37.5,Discharged
+146,305,48,1048,2025-01-07 22:09:53.995000+00:00,2,SYN-ICD10-I21.9,"Severe retrosternal pain, worsening rapidly, with cold sweats and pallor",15.1,143,90,93.8,36.8,Admitted to ICU
+147,4315,7,107,2025-01-01 19:32:49.658000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, without guarding",72.6,105,134,97.0,36.5,Discharged
+148,231,48,1448,2025-01-10 09:39:02.073000+00:00,5,SYN-ICD10-J30.1,"Seasonal sneezing and rhinorrhea, over the past week, ambulatory and stable",98.8,66,110,96.6,37.1,Discharged
+149,117,29,3429,2025-01-23 17:49:08.945000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, after kitchen cut today, without active arterial bleeding",82.7,88,119,98.9,36.8,Discharged
+150,273,35,4385,2025-01-30 02:50:14.843000+00:00,5,SYN-ICD10-S93.4,"Acute ankle ligament strain, after minor household slip, ambulatory with mild limp",82.1,88,132,97.2,36.7,Discharged
+151,4559,9,2809,2025-01-19 20:25:49.581000+00:00,2,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, onset after meal, without guarding",25.0,99,140,96.6,37.5,Discharged
+152,806,38,4188,2025-01-28 20:40:26.394000+00:00,1,SYN-ICD10-I20.0,"Substernal chest pressure, progressive over 2 hours, radiating to left shoulder",3.8,108,139,92.6,37.2,Admitted to Ward
+153,1867,30,3530,2025-01-24 11:17:37.291000+00:00,2,SYN-ICD10-I20.0,"Central chest tightness, progressive over 2 hours, radiating to left shoulder",12.5,130,130,95.3,36.5,Admitted to ICU
+154,134,49,4199,2025-01-28 19:11:01.551000+00:00,4,SYN-ICD10-N23,"Sharp unilateral flank pain, for 6 hours, with nausea",73.6,87,100,97.0,36.6,Discharged
+155,1952,20,3770,2025-01-26 03:42:12.014000+00:00,3,SYN-ICD10-L03.9,"Localized skin cellulitis, worsening over 2 days, with local erythema and warmth",50.2,97,133,98.2,38.3,Discharged
+156,96,31,2431,2025-01-17 00:05:42.390000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, after slip on stairs 2 hours ago, with localized wrist swelling",85.7,91,130,96.8,36.6,Discharged
+157,154,3,4003,2025-01-27 19:17:18.855000+00:00,5,SYN-ICD10-L23.9,"Itchy erythematous skin patch, over the past week, without fever or dyspnea",90.0,85,143,98.0,37.1,Discharged
+158,3304,10,710,2025-01-05 16:42:28.047000+00:00,4,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, onset after meal, without guarding",76.9,76,122,99.1,36.6,Discharged
+159,2826,47,2747,2025-01-19 04:42:27.910000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, with nausea and tenderness",109.1,94,124,96.6,36.5,Discharged
+160,300,13,1663,2025-01-12 06:51:57.450000+00:00,2,SYN-ICD10-J18.9,"Worsening dyspnea with fever, worsening over 24 hours, with mild wheezing",10.7,110,129,94.3,38.0,Admitted to Ward
+161,2686,28,2578,2025-01-18 05:37:48.873000+00:00,4,SYN-ICD10-L23.9,"Minor allergic skin reaction, over the past week, no acute distress",68.7,100,127,97.3,37.3,Discharged
+162,3494,19,2819,2025-01-19 23:11:42.369000+00:00,1,SYN-ICD10-A41.9,"Suspected systemic sepsis, worsening over 4 hours, with persistent chills",2.5,132,103,94.3,38.9,Admitted to ICU
+163,65,22,3622,2025-01-25 03:15:00.649000+00:00,3,SYN-ICD10-A41.9,"Chills and acute confusion, started 6 hours ago, with persistent chills",57.1,111,117,99.0,39.0,Discharged
+164,37,41,941,2025-01-07 04:58:47.934000+00:00,2,SYN-ICD10-I20.0,"Central chest tightness, progressive over 2 hours, with mild diaphoresis",12.9,99,111,94.7,36.7,Admitted to ICU
+165,963,39,2939,2025-01-20 13:13:28.386000+00:00,5,SYN-ICD10-J30.1,"Persistent nasal congestion, for 5 days, ambulatory and stable",104.3,84,133,98.5,36.9,Discharged
+166,4219,5,1905,2025-01-13 16:55:17.062000+00:00,2,SYN-ICD10-I63.9,"Acute aphasia and hemiparesis, onset 45 min ago, with slurred speech and weakness",22.0,123,169,95.6,36.7,Admitted to Ward
+167,4647,33,533,2025-01-04 12:11:06.841000+00:00,2,SYN-ICD10-A41.9,"Chills and acute confusion, acute onset today, with persistent chills",8.9,127,108,96.3,38.6,Admitted to Ward
+168,2460,45,4395,2025-01-30 00:46:36.908000+00:00,5,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, since 3 days ago, ambulatory and stable",86.4,67,130,99.8,36.4,Left Without Being Seen
+169,210,27,2227,2025-01-15 17:31:59.720000+00:00,5,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, for 5 days, with nasal congestion only",90.3,95,134,98.9,37.4,Discharged
+170,2318,21,621,2025-01-05 01:47:04.657000+00:00,3,SYN-ICD10-A41.9,"Suspected systemic sepsis, worsening over 4 hours, with generalized weakness",52.3,115,124,97.4,39.9,Admitted to Ward
+171,1943,8,2708,2025-01-19 07:10:40.003000+00:00,5,SYN-ICD10-L23.9,"Itchy erythematous skin patch, for 4 days, without fever or dyspnea",85.6,68,145,98.6,36.7,Discharged
+172,2320,4,4304,2025-01-29 20:48:19.208000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, for 8 hours, without guarding",46.9,95,108,98.3,37.1,Discharged
+173,3815,37,1637,2025-01-11 18:49:37.270000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, after minor household slip, with mild lateral swelling",69.9,81,133,99.4,37.0,Discharged
+174,1563,35,4385,2025-01-30 04:20:21.825000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, for 8 hours, with nausea and tenderness",50.9,108,104,96.5,37.1,Admitted to Ward
+175,3958,6,1206,2025-01-09 03:03:29.398000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, for 2 hours, requiring wound irrigation and sutures",62.3,91,141,98.4,36.7,Discharged
+176,2225,16,2616,2025-01-18 11:06:48.992000+00:00,4,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, worsening since noon, with nausea and tenderness",73.2,81,148,98.2,36.7,Discharged
+177,365,29,3429,2025-01-23 18:43:36.160000+00:00,4,SYN-ICD10-L23.9,"Mild localized contact rash, since 3 days ago, without fever or dyspnea",85.8,81,132,98.5,36.3,Discharged
+178,496,4,654,2025-01-05 12:45:20.953000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, onset 3 hours ago, unable to flex wrist",48.4,112,113,100.0,36.8,Discharged
+179,4900,32,1782,2025-01-12 18:13:09.140000+00:00,3,SYN-ICD10-I20.0,"Substernal chest pressure, progressive over 2 hours, with mild diaphoresis",59.4,98,125,97.8,36.8,Admitted to Ward
+180,4557,20,3970,2025-01-27 09:58:58.120000+00:00,5,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, since 3 days ago, ambulatory and stable",78.9,89,125,98.6,36.8,Discharged
+181,318,40,590,2025-01-04 21:16:38.786000+00:00,5,SYN-ICD10-S93.4,"Localized ankle sprain, for 2 days, ambulatory with mild limp",99.4,75,125,96.5,36.5,Discharged
+182,4814,39,989,2025-01-07 12:52:16.753000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, for 8 hours, with nausea and tenderness",67.3,90,114,98.3,37.1,Admitted to Ward
+183,1260,8,508,2025-01-04 15:14:49.588000+00:00,4,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, onset after meal, without guarding",66.6,82,111,97.8,36.7,Discharged
+184,4021,34,4034,2025-01-27 22:00:12.402000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, onset after meal, with nausea and tenderness",57.7,101,128,96.7,36.7,Discharged
+185,162,4,3354,2025-01-23 12:03:34.669000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, worsening over 24 hours, with pleuritic chest discomfort",58.3,93,128,95.7,39.3,Discharged
+186,72,42,1442,2025-01-10 13:05:23.531000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, for 8 hours, with nausea and tenderness",61.5,94,123,97.7,36.8,Discharged
+187,4375,33,3183,2025-01-22 00:04:28.616000+00:00,5,SYN-ICD10-S93.4,"Acute ankle ligament strain, for 2 days, ambulatory with mild limp",88.9,99,152,97.4,36.9,Discharged
+188,2540,21,2421,2025-01-17 05:38:59.153000+00:00,3,SYN-ICD10-S51.8,"Superficial forearm laceration, for 2 hours, without active arterial bleeding",57.1,97,127,97.8,37.1,Discharged
+189,4477,37,4287,2025-01-29 12:23:06.245000+00:00,1,SYN-ICD10-I20.0,"Central chest tightness, progressive over 2 hours, radiating to left shoulder",3.0,106,109,94.3,37.3,Transferred
+190,2356,42,3492,2025-01-24 04:38:05.179000+00:00,4,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, for 8 hours, with nausea and tenderness",85.5,93,139,98.3,36.7,Discharged
+191,2350,4,3304,2025-01-23 05:12:54.149000+00:00,3,SYN-ICD10-S52.5,"Suspected closed wrist fracture, following sports fall, unable to flex wrist",60.6,89,127,96.9,36.8,Discharged
+192,720,28,4478,2025-01-30 17:57:09.480000+00:00,1,SYN-ICD10-I20.0,"Exertional chest discomfort, intermittent since last night, with mild diaphoresis",1.0,104,112,95.5,36.5,Admitted to ICU
+193,167,2,1202,2025-01-09 06:08:44.838000+00:00,3,SYN-ICD10-I20.0,"Central chest tightness, onset 1 hour ago, with mild diaphoresis",67.6,98,128,97.5,36.9,Admitted to Ward
+194,2290,20,1170,2025-01-08 16:08:03.762000+00:00,2,SYN-ICD10-I63.9,"Acute aphasia and hemiparesis, started 90 min ago, with slurred speech and weakness",13.3,108,133,95.6,37.0,Admitted to ICU
+195,1172,20,1720,2025-01-12 08:05:28.210000+00:00,5,SYN-ICD10-Z76.0,"Chronic refill request at ED, stable for 5 days, normal baseline status",78.0,92,124,99.0,36.8,Discharged
+196,4811,7,2007,2025-01-14 11:06:50.888000+00:00,3,SYN-ICD10-A41.9,"Suspected systemic sepsis, worsening over 4 hours, with persistent chills",70.8,112,130,98.5,39.6,Discharged
+197,847,34,1084,2025-01-08 04:15:52.969000+00:00,1,SYN-ICD10-J96.0,"Acute hypoxemic air hunger, acute onset 20 min ago, with marked air hunger",4.2,120,104,83.3,36.9,Admitted to ICU
+198,185,35,3685,2025-01-25 12:29:49.866000+00:00,4,SYN-ICD10-S51.8,"Shallow forearm wound, for 2 hours, requiring wound irrigation and sutures",95.2,82,138,97.3,37.5,Discharged
+199,2616,9,859,2025-01-06 18:20:54.280000+00:00,5,SYN-ICD10-S93.4,"Localized ankle sprain, since this afternoon, with mild lateral swelling",95.1,84,147,99.6,37.0,Discharged
+200,286,40,290,2025-01-02 23:59:45.638000+00:00,5,SYN-ICD10-Z76.0,"Routine medication refill request, chronic maintenance course, ambulatory and comfortable",88.0,69,112,97.8,37.1,Discharged
+201,181,47,2097,2025-01-14 21:45:07.672000+00:00,2,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, for 8 hours, without guarding",13.7,107,112,95.9,36.9,Admitted to ICU
+202,772,11,1411,2025-01-10 14:09:12.789000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, for 6 hours, with dysuria and urgency",92.1,84,138,97.5,36.8,Discharged
+203,2642,44,194,2025-01-02 01:28:22.191000+00:00,5,SYN-ICD10-J30.1,"Seasonal sneezing and rhinorrhea, since 3 days ago, ambulatory and stable",81.2,80,137,97.6,36.3,Discharged
+204,166,46,1746,2025-01-12 15:49:09.866000+00:00,5,SYN-ICD10-J30.1,"Seasonal sneezing and rhinorrhea, since 3 days ago, with nasal congestion only",86.8,74,113,100.0,37.3,Discharged
+205,2666,1,3551,2025-01-24 23:51:48.185000+00:00,2,SYN-ICD10-J96.0,"Acute hypoxemic air hunger, acute onset 20 min ago, with marked air hunger",15.0,99,110,83.4,36.7,Admitted to ICU
+206,2221,39,3389,2025-01-23 15:41:45.458000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, since this afternoon, with mild lateral swelling",71.7,74,136,99.7,37.0,Discharged
+207,446,28,4278,2025-01-29 14:42:10.330000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, after minor household slip, ambulatory with mild limp",71.0,77,121,100.0,36.9,Discharged
+208,409,24,2924,2025-01-20 13:35:44.676000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, for 2 days, with pleuritic chest discomfort",74.0,103,118,97.8,38.3,Discharged
+209,482,22,3622,2025-01-25 00:41:05.241000+00:00,4,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, onset after meal, with nausea and tenderness",65.9,84,132,99.1,36.9,Discharged
+210,154,3,3503,2025-01-24 08:42:55.540000+00:00,5,SYN-ICD10-J30.1,"Seasonal sneezing and rhinorrhea, over the past week, with nasal congestion only",104.2,76,162,97.9,36.5,Discharged
+211,1871,50,2750,2025-01-19 07:31:35.270000+00:00,3,SYN-ICD10-S52.5,"Suspected closed wrist fracture, following sports fall, unable to flex wrist",65.4,84,93,97.5,37.0,Admitted to Ward
+212,1515,50,3950,2025-01-27 02:44:44.454000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, for 2 days, with pleuritic chest discomfort",72.7,84,101,96.3,39.3,Admitted to Ward
+213,140,45,745,2025-01-05 21:28:09.479000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, for 2 days, with mild lateral swelling",69.8,90,108,100.0,37.3,Discharged
+214,91,15,3565,2025-01-24 21:33:51.282000+00:00,2,SYN-ICD10-J96.0,"Labored breathing post-collapse, worsening over 30 min, with marked air hunger",10.8,114,135,86.9,36.7,Admitted to ICU
+215,602,11,1411,2025-01-10 08:37:13.979000+00:00,4,SYN-ICD10-J30.1,"Persistent nasal congestion, for 5 days, with nasal congestion only",80.1,93,154,98.8,36.7,Discharged
+216,4149,46,2746,2025-01-19 05:19:11.572000+00:00,4,SYN-ICD10-J18.9,"Worsening dyspnea with fever, for 2 days, with mild wheezing",75.6,80,129,98.1,39.5,Discharged
+217,347,37,4487,2025-01-30 22:06:29.378000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, since yesterday evening, with pleuritic chest discomfort",60.4,96,125,96.7,38.2,Admitted to Ward
+218,26,32,2682,2025-01-18 19:55:05.951000+00:00,2,SYN-ICD10-J18.9,"Persistent fever and productive cough, worsening over 24 hours, with pleuritic chest discomfort",13.4,112,135,97.0,39.5,Admitted to Ward
+219,127,10,4160,2025-01-28 21:54:31.620000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, for 6 hours, with nausea",55.8,102,102,97.5,37.3,Discharged
+220,41,5,3255,2025-01-22 21:05:46.668000+00:00,2,SYN-ICD10-I20.0,"Exertional chest discomfort, intermittent since last night, radiating to left shoulder",19.4,,93,96.4,36.4,Admitted to ICU
+221,1914,10,4010,2025-01-27 18:09:47.362000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, since this afternoon, ambulatory with mild limp",72.9,92,139,98.3,36.6,Discharged
+222,4040,7,2157,2025-01-15 15:47:48.081000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, worsening over 24 hours, with pleuritic chest discomfort",61.3,83,127,97.7,39.3,Discharged
+223,683,38,3688,2025-01-25 12:58:14.421000+00:00,2,SYN-ICD10-J96.0,"Acute hypoxemic air hunger, acute onset 20 min ago, requiring immediate airway support",11.5,97,119,76.9,36.7,Admitted to Ward
+224,3460,20,570,2025-01-04 16:14:54.274000+00:00,4,SYN-ICD10-J30.1,"Seasonal sneezing and rhinorrhea, for 5 days, with nasal congestion only",116.0,97,149,97.6,36.6,Discharged
+225,4261,3,4103,2025-01-28 12:06:22.328000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, for 2 hours, without active arterial bleeding",87.4,80,135,99.3,36.3,Discharged
+226,237,31,2981,2025-01-20 19:14:41.957000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with pleuritic chest discomfort",63.0,99,102,96.9,38.9,Discharged
+227,114,43,2093,2025-01-14 22:21:21.677000+00:00,4,SYN-ICD10-L03.9,"Expanding lower-leg erythema, started 3 days ago, with local erythema and warmth",76.6,99,129,98.0,38.4,Discharged
+228,1367,17,817,2025-01-06 11:52:54.089000+00:00,3,SYN-ICD10-N23,"Sharp unilateral flank pain, for 6 hours, with dysuria and urgency",52.9,83,144,98.3,37.0,Left Without Being Seen
+229,798,17,3067,2025-01-21 08:26:06.688000+00:00,1,SYN-ICD10-A41.9,"Suspected systemic sepsis, acute onset today, with persistent chills",1.4,113,125,96.9,38.6,Admitted to ICU
+230,452,1,1601,2025-01-11 20:24:29.974000+00:00,2,SYN-ICD10-A41.9,"Suspected systemic sepsis, started 6 hours ago, with persistent chills",16.5,140,130,95.4,39.5,Admitted to ICU
+231,1177,47,2297,2025-01-16 01:37:39.909000+00:00,2,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, for 8 hours, without guarding",14.2,114,108,98.5,36.8,Left Without Being Seen
+232,1919,28,3428,2025-01-23 19:06:00.993000+00:00,2,SYN-ICD10-I20.0,"Central chest tightness, onset 1 hour ago, radiating to left shoulder",14.2,113,122,96.3,36.6,Admitted to Ward
+233,1322,6,3706,2025-01-25 16:06:54.456000+00:00,4,SYN-ICD10-L03.9,"Warm tender skin swelling, since yesterday, with local erythema and warmth",84.6,85,142,97.3,37.7,Discharged
+234,1997,44,2094,2025-01-14 23:33:02.782000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, for 2 hours, without active arterial bleeding",76.1,95,124,99.1,36.3,Discharged
+235,488,18,1918,2025-01-13 21:52:10.271000+00:00,4,SYN-ICD10-N23,"Acute renal colic symptoms, recurrent for 12 hours, with nausea",78.5,103,154,99.3,36.9,Discharged
+236,3771,33,983,2025-01-07 14:47:21.045000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, for 2 days, with mild wheezing",51.8,77,127,97.6,38.9,Discharged
+237,1287,20,370,2025-01-03 14:19:11.139000+00:00,3,SYN-ICD10-S51.8,"Minor clean skin cut on arm, onset 1 hour ago, without active arterial bleeding",64.8,97,111,97.5,36.0,Discharged
+238,46,24,524,2025-01-04 12:17:54.070000+00:00,4,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, worsening since noon, with nausea and tenderness",59.6,76,143,98.0,36.8,Discharged
+239,1997,44,2244,2025-01-15 16:40:41.023000+00:00,3,SYN-ICD10-L03.9,"Localized skin cellulitis, since yesterday, requiring antibiotic review",96.2,104,118,99.6,37.7,Discharged
+240,4911,40,2890,2025-01-20 07:42:10.462000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, after minor household slip, with mild lateral swelling",74.6,69,134,98.1,36.4,Discharged
+241,1917,12,1362,2025-01-10 03:32:00.554000+00:00,4,SYN-ICD10-L03.9,"Expanding lower-leg erythema, started 3 days ago, with local erythema and warmth",67.1,101,127,95.9,38.2,Discharged
+242,3687,46,1196,2025-01-08 16:25:42.477000+00:00,2,SYN-ICD10-A41.9,"Chills and acute confusion, started 6 hours ago, with persistent chills",15.7,120,136,95.6,39.9,Admitted to ICU
+243,398,44,1844,2025-01-13 03:21:53.318000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, onset after meal, with nausea and tenderness",63.7,84,128,98.2,36.5,Discharged
+244,219,13,813,2025-01-06 11:15:02.654000+00:00,5,SYN-ICD10-L23.9,"Mild localized contact rash, since 3 days ago, without fever or dyspnea",83.1,86,125,98.4,36.9,Discharged
+245,4005,25,4275,2025-01-29 13:24:46.029000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, for 2 hours, without active arterial bleeding",70.2,84,138,99.2,37.7,Discharged
+246,2274,28,4128,2025-01-28 12:19:17.617000+00:00,4,SYN-ICD10-L03.9,"Expanding lower-leg erythema, started 3 days ago, with local erythema and warmth",87.3,78,129,97.8,38.0,Discharged
+247,3703,21,1971,2025-01-14 06:19:55.774000+00:00,5,SYN-ICD10-L23.9,"Minor allergic skin reaction, over the past week, no acute distress",88.0,86,131,98.9,37.1,Discharged
+248,3035,27,927,2025-01-07 06:00:22.865000+00:00,5,SYN-ICD10-L23.9,"Minor allergic skin reaction, since 3 days ago, without fever or dyspnea",81.4,89,126,99.8,36.8,Discharged
+249,3747,14,1314,2025-01-09 20:29:46.672000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, onset 3 hours ago, unable to flex wrist",89.8,94,114,98.4,36.8,Discharged
+250,589,31,81,2025-01-01 14:53:40.987000+00:00,5,SYN-ICD10-S93.4,"Acute ankle ligament strain, after minor household slip, with mild lateral swelling",103.5,,140,98.0,36.0,Discharged
+251,1330,24,724,2025-01-05 21:46:29.056000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, after kitchen cut today, without active arterial bleeding",83.3,90,119,98.3,36.8,Discharged
+252,1432,7,2007,2025-01-14 10:40:52.100000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, worsening over 24 hours, with pleuritic chest discomfort",56.7,111,121,97.4,39.0,Admitted to Ward
+253,74,39,2489,2025-01-17 10:12:50.790000+00:00,3,SYN-ICD10-A41.9,"Suspected systemic sepsis, worsening over 4 hours, with generalized weakness",69.4,144,144,96.4,38.4,Admitted to Ward
+254,2681,3,1903,2025-01-13 19:10:19.457000+00:00,4,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, over the past week, ambulatory and stable",69.9,96,130,97.5,36.4,Discharged
+255,3887,35,3435,2025-01-23 20:04:55.941000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, for 8 hours, with nausea and tenderness",66.3,86,112,97.6,37.0,Discharged
+256,220,2,1152,2025-01-08 16:26:46.359000+00:00,4,SYN-ICD10-S52.5,"Acute distal radius pain, following sports fall, with localized wrist swelling",66.7,98,136,98.9,36.5,Discharged
+257,10,21,3371,2025-01-23 11:38:15.864000+00:00,4,SYN-ICD10-J30.1,"Persistent nasal congestion, for 5 days, with nasal congestion only",70.8,88,104,98.7,36.9,Discharged
+258,3724,30,1480,2025-01-10 23:28:03.473000+00:00,3,SYN-ICD10-A41.9,"Suspected systemic sepsis, started 6 hours ago, with persistent chills",83.3,118,117,98.7,39.8,Admitted to Ward
+259,1980,36,3636,2025-01-25 06:36:48.991000+00:00,4,SYN-ICD10-L03.9,"Localized skin cellulitis, since yesterday, requiring antibiotic review",73.6,95,122,97.6,38.0,Discharged
+260,265,22,2272,2025-01-16 05:59:17.432000+00:00,2,SYN-ICD10-J18.9,"Suspected community pneumonia, worsening over 24 hours, with pleuritic chest discomfort",11.7,122,118,95.9,38.9,Discharged
+261,3414,1,3751,2025-01-26 05:46:51.643000+00:00,4,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, for 5 days, with nasal congestion only",100.5,84,129,99.7,36.6,Discharged
+262,2115,4,4154,2025-01-28 18:40:47.088000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, onset 1 hour ago, without active arterial bleeding",53.0,97,138,98.8,36.8,Discharged
+263,2553,40,2940,2025-01-20 13:56:37.957000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, since this afternoon, with mild lateral swelling",70.7,78,123,98.0,36.4,Discharged
+264,4434,34,3384,2025-01-23 10:57:14.480000+00:00,2,SYN-ICD10-I21.9,"Severe retrosternal pain, worsening rapidly, with severe shortness of breath",14.8,,83,95.6,36.5,Admitted to ICU
+265,4479,36,536,2025-01-04 08:26:25.542000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, since yesterday evening, with mild wheezing",53.6,94,121,98.1,38.4,Discharged
+266,4101,8,2158,2025-01-15 09:29:17.094000+00:00,3,SYN-ICD10-A41.9,"High-grade fever with rigors, worsening over 4 hours, with persistent chills",61.7,117,120,97.8,38.9,Discharged
+267,3675,44,1044,2025-01-07 18:58:30.984000+00:00,2,SYN-ICD10-I63.9,"Sudden facial droop and weakness, onset 45 min ago, requiring urgent stroke workup",17.5,112,124,97.0,37.0,Admitted to Ward
+268,4096,6,1956,2025-01-14 05:42:57.141000+00:00,4,SYN-ICD10-J18.9,"Persistent fever and productive cough, for 2 days, with mild wheezing",71.2,98,133,97.3,38.6,Discharged
+269,2892,44,3594,2025-01-24 23:13:45.241000+00:00,5,SYN-ICD10-J30.1,"Persistent nasal congestion, for 5 days, ambulatory and stable",89.7,101,116,98.4,36.8,Discharged
+270,2167,11,1861,2025-01-13 10:37:11.603000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, since early morning, with dysuria and urgency",114.6,89,119,98.7,37.1,Discharged
+271,4150,16,3466,2025-01-24 05:22:24.177000+00:00,4,SYN-ICD10-L03.9,"Expanding lower-leg erythema, started 3 days ago, with local erythema and warmth",72.6,91,119,98.7,37.8,Discharged
+272,1925,47,947,2025-01-07 06:34:23.976000+00:00,4,SYN-ICD10-S52.5,"Acute distal radius pain, after slip on stairs 2 hours ago, unable to flex wrist",85.4,90,111,98.6,36.5,Discharged
+273,85,42,3742,2025-01-25 20:34:11.725000+00:00,5,SYN-ICD10-L23.9,"Mild localized contact rash, for 4 days, without fever or dyspnea",76.1,77,140,99.1,36.5,Discharged
+274,4571,19,2219,2025-01-15 21:04:58.861000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, for 2 days, with mild lateral swelling",62.5,88,128,98.9,36.5,Discharged
+275,469,9,2159,2025-01-15 12:18:53.892000+00:00,4,SYN-ICD10-L03.9,"Warm tender skin swelling, since yesterday, requiring antibiotic review",95.4,91,125,97.8,38.2,Discharged
+276,76,14,1914,2025-01-13 18:58:03.222000+00:00,2,SYN-ICD10-I63.9,"Sudden facial droop and weakness, sudden onset this morning, requiring urgent stroke workup",12.8,102,139,95.7,37.4,Admitted to Ward
+277,512,20,2720,2025-01-19 02:25:52.320000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, since yesterday evening, with mild wheezing",64.8,94,98,97.8,38.8,Discharged
+278,365,29,2179,2025-01-15 09:04:36.865000+00:00,1,SYN-ICD10-A41.9,"Suspected systemic sepsis, started 6 hours ago, with persistent chills",3.0,114,118,95.1,38.9,Admitted to Ward
+279,3244,13,4413,2025-01-30 10:20:38.922000+00:00,2,SYN-ICD10-J18.9,"Persistent fever and productive cough, since yesterday evening, with mild wheezing",13.1,108,114,96.3,39.4,Admitted to ICU
+280,208,17,4367,2025-01-30 03:35:08.053000+00:00,5,SYN-ICD10-Z76.0,"Routine medication refill request, stable for 5 days, ambulatory and comfortable",113.3,91,103,97.5,36.6,Discharged
+281,1594,1,2151,2025-01-15 11:29:48.366000+00:00,4,SYN-ICD10-L03.9,"Warm tender skin swelling, started 3 days ago, requiring antibiotic review",94.0,78,133,99.5,37.8,Discharged
+282,278,19,1519,2025-01-11 05:19:51.197000+00:00,5,SYN-ICD10-S93.4,"Twisted lateral ankle pain, after minor household slip, ambulatory with mild limp",75.8,69,134,97.6,36.8,Discharged
+283,4323,2,4402,2025-01-30 15:04:18.033000+00:00,4,SYN-ICD10-L03.9,"Localized skin cellulitis, started 3 days ago, with local erythema and warmth",90.4,101,135,100.0,38.3,Discharged
+284,259,30,630,2025-01-05 01:55:54.604000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, onset 3 hours ago, with localized wrist swelling",73.8,102,110,97.5,36.7,Discharged
+285,2623,3,953,2025-01-07 12:00:31.522000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, after minor household slip, ambulatory with mild limp",93.7,92,150,97.8,36.6,Discharged
+286,1891,5,1405,2025-01-10 14:02:28.254000+00:00,4,SYN-ICD10-L03.9,"Warm tender skin swelling, since yesterday, requiring antibiotic review",76.2,91,125,98.4,38.0,Discharged
+287,4669,21,3771,2025-01-26 00:42:07.177000+00:00,2,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, onset after meal, without guarding",12.1,99,125,96.0,37.0,Transferred
+288,711,26,1876,2025-01-13 14:38:48.394000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, onset 3 hours ago, unable to flex wrist",85.0,90,137,98.5,36.7,Discharged
+289,2282,36,2136,2025-01-15 07:51:00.700000+00:00,4,SYN-ICD10-J18.9,"Suspected community pneumonia, worsening over 24 hours, with pleuritic chest discomfort",81.0,90,111,98.3,38.7,Discharged
+290,1030,8,808,2025-01-06 12:13:00.748000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, after kitchen cut today, requiring wound irrigation and sutures",64.8,86,156,97.9,36.5,Discharged
+291,1748,17,2517,2025-01-17 21:52:56.382000+00:00,4,SYN-ICD10-N23,"Sharp unilateral flank pain, for 6 hours, with nausea",73.0,100,138,99.7,36.7,Discharged
+292,476,32,382,2025-01-03 15:47:58.250000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, onset after meal, without guarding",60.1,99,111,96.9,37.1,Discharged
+293,2685,33,2183,2025-01-15 12:19:53.885000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, after minor household slip, ambulatory with mild limp",65.2,85,118,96.9,37.2,Discharged
+294,4854,29,3679,2025-01-25 10:15:19.428000+00:00,4,SYN-ICD10-S51.8,"Shallow forearm wound, onset 1 hour ago, without active arterial bleeding",98.7,74,147,99.3,37.2,Discharged
+295,260,1,3501,2025-01-24 12:08:59.046000+00:00,4,SYN-ICD10-S52.5,"Acute distal radius pain, following sports fall, unable to flex wrist",71.1,85,131,99.6,36.1,Discharged
+296,370,18,2368,2025-01-16 18:50:28.339000+00:00,4,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, for 8 hours, with nausea and tenderness",103.5,89,121,99.1,37.3,Discharged
+297,609,7,1857,2025-01-13 09:35:34.594000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, after slip on stairs 2 hours ago, with localized wrist swelling",78.7,111,125,95.2,36.8,Discharged
+298,751,5,3055,2025-01-21 08:51:41.900000+00:00,4,SYN-ICD10-N23,"Sharp unilateral flank pain, since early morning, with dysuria and urgency",82.7,98,120,98.2,36.8,Discharged
+299,3089,46,2346,2025-01-16 11:18:30.209000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, since early morning, with nausea",60.6,91,103,99.0,37.0,Discharged
+300,1132,30,930,2025-01-07 00:24:43.871000+00:00,5,SYN-ICD10-S93.4,"Twisted lateral ankle pain, for 2 days, ambulatory with mild limp",92.2,83,128,97.7,36.6,Discharged
+301,1460,17,3967,2025-01-27 08:53:24.617000+00:00,2,SYN-ICD10-I20.0,"Central chest tightness, progressive over 2 hours, with mild diaphoresis",14.6,113,113,96.5,37.1,Transferred
+302,99,42,1792,2025-01-12 23:19:28.020000+00:00,3,SYN-ICD10-S52.5,"Suspected closed wrist fracture, following sports fall, unable to flex wrist",73.2,100,127,95.9,37.0,Discharged
+303,60,41,3191,2025-01-22 02:09:30.816000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, over the past week, ambulatory and comfortable",79.6,79,139,98.5,37.1,Discharged
+304,1984,4,704,2025-01-05 18:03:46.849000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, after minor household slip, with mild lateral swelling",66.5,80,130,98.4,36.7,Discharged
+305,3272,24,1824,2025-01-13 01:44:40.679000+00:00,3,SYN-ICD10-A41.9,"High-grade fever with rigors, worsening over 4 hours, with generalized weakness",50.9,110,124,99.1,40.0,Discharged
+306,1761,44,1544,2025-01-11 00:06:06.892000+00:00,2,SYN-ICD10-I21.9,"Sudden ischemic chest pain, acute onset at home, with cold sweats and pallor",16.6,150,74,95.4,36.5,Admitted to Ward
+307,1586,48,4198,2025-01-28 18:17:03.562000+00:00,5,SYN-ICD10-L23.9,"Minor allergic skin reaction, over the past week, without fever or dyspnea",78.4,83,144,99.1,36.7,Discharged
+308,317,21,21,2025-01-01 02:11:45.850000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, with nausea and tenderness",66.8,90,140,96.4,36.9,Discharged
+309,2057,32,2932,2025-01-20 08:31:01.245000+00:00,2,SYN-ICD10-N23,"Moderate right-flank colic pain, since early morning, with nausea",11.2,77,145,98.4,36.6,Admitted to Ward
+310,49,3,3603,2025-01-25 07:48:54.996000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, for 8 hours, with nausea and tenderness",65.5,91,118,98.5,35.6,Discharged
+311,497,37,2987,2025-01-20 17:02:37.977000+00:00,2,SYN-ICD10-I20.0,"Exertional chest discomfort, intermittent since last night, with mild diaphoresis",13.0,109,133,95.8,36.9,Admitted to ICU
+312,3459,48,4298,2025-01-29 13:34:49.505000+00:00,4,SYN-ICD10-J18.9,"Persistent fever and productive cough, for 2 days, with mild wheezing",85.1,87,151,98.4,39.1,Discharged
+313,2821,25,1375,2025-01-10 03:15:41.618000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, stable for 5 days, normal baseline status",79.2,82,126,98.4,36.5,Discharged
+314,2531,41,541,2025-01-04 13:50:41.590000+00:00,3,SYN-ICD10-L03.9,"Expanding lower-leg erythema, worsening over 2 days, requiring antibiotic review",49.2,97,109,97.7,38.2,Discharged
+315,405,21,1721,2025-01-12 11:36:58.978000+00:00,3,SYN-ICD10-S52.5,"Suspected closed wrist fracture, following sports fall, with localized wrist swelling",63.6,109,106,97.5,37.2,Discharged
+316,3502,25,175,2025-01-02 01:24:49.245000+00:00,5,SYN-ICD10-L23.9,"Mild localized contact rash, over the past week, without fever or dyspnea",79.7,74,122,97.4,37.2,Left Without Being Seen
+317,176,43,793,2025-01-06 04:52:29.562000+00:00,4,SYN-ICD10-J18.9,"Suspected community pneumonia, for 2 days, with mild wheezing",73.0,85,138,96.8,38.4,Discharged
+318,391,42,4042,2025-01-27 18:23:48.556000+00:00,2,SYN-ICD10-N23,"Acute renal colic symptoms, for 6 hours, with nausea",9.9,111,114,94.7,37.3,Admitted to Ward
+319,3672,41,2441,2025-01-17 07:53:39.954000+00:00,2,SYN-ICD10-A41.9,"Chills and acute confusion, started 6 hours ago, with persistent chills",13.7,125,119,95.9,38.1,Admitted to ICU
+320,4161,33,1283,2025-01-09 12:20:50.567000+00:00,4,SYN-ICD10-S52.5,"Suspected closed wrist fracture, onset 3 hours ago, with localized wrist swelling",57.4,93,114,98.3,36.7,Discharged
+321,210,27,2777,2025-01-19 14:59:36.837000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, after minor household slip, with mild lateral swelling",89.7,90,140,99.7,36.8,Discharged
+322,3355,32,3782,2025-01-26 04:07:19.343000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, since yesterday evening, with mild wheezing",80.6,87,113,96.1,38.3,Transferred
+323,160,11,2511,2025-01-17 21:44:38.246000+00:00,3,SYN-ICD10-A41.9,"Chills and acute confusion, acute onset today, with generalized weakness",80.9,112,122,97.4,38.1,Discharged
+324,4569,33,3333,2025-01-23 01:03:28.306000+00:00,2,SYN-ICD10-A41.9,"Suspected systemic sepsis, worsening over 4 hours, with persistent chills",13.3,117,115,96.3,38.8,Admitted to ICU
+325,26,32,3632,2025-01-25 03:02:39.118000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, for 6 hours, with nausea",38.1,92,95,97.5,36.8,Discharged
+326,757,20,2170,2025-01-15 11:01:29.781000+00:00,4,SYN-ICD10-L03.9,"Expanding lower-leg erythema, since yesterday, with local erythema and warmth",86.2,78,152,99.7,37.6,Discharged
+327,466,4,2154,2025-01-15 11:32:23.084000+00:00,3,SYN-ICD10-S52.5,"Suspected closed wrist fracture, following sports fall, with localized wrist swelling",84.9,103,121,97.0,37.3,Admitted to Ward
+328,490,18,1418,2025-01-10 11:50:19.659000+00:00,3,SYN-ICD10-A41.9,"Suspected systemic sepsis, acute onset today, with persistent chills",65.3,140,122,98.1,39.5,Discharged
+329,2862,3,2153,2025-01-15 13:26:36.120000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, worsening over 24 hours, with mild wheezing",65.9,90,106,97.5,38.6,Discharged
+330,366,48,2298,2025-01-16 02:22:55.687000+00:00,1,SYN-ICD10-A41.9,"High-grade fever with rigors, acute onset today, with persistent chills",1.5,111,112,94.6,40.0,Admitted to ICU
+331,2824,24,574,2025-01-04 18:54:12.462000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, for 6 hours, with dysuria and urgency",49.5,100,130,98.3,36.4,Discharged
+332,63,16,2316,2025-01-16 10:27:53.992000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, for 2 hours, requiring wound irrigation and sutures",79.3,109,137,98.0,36.6,Discharged
+333,426,47,2547,2025-01-17 21:25:19.166000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, following sports fall, unable to flex wrist",54.3,94,144,97.9,37.1,Discharged
+334,375,43,2793,2025-01-19 15:47:56.404000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, for 2 days, with mild wheezing",64.8,93,118,97.2,39.4,Admitted to Ward
+335,1903,14,2364,2025-01-16 22:51:11.133000+00:00,2,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, for 8 hours, with nausea and tenderness",22.4,126,119,97.1,36.9,Admitted to Ward
+336,1528,31,581,2025-01-04 16:37:46.291000+00:00,3,SYN-ICD10-L03.9,"Expanding lower-leg erythema, started 3 days ago, requiring antibiotic review",61.3,103,121,97.8,37.8,Discharged
+337,1824,27,1627,2025-01-11 16:42:05.287000+00:00,3,SYN-ICD10-S52.5,"Suspected closed wrist fracture, onset 3 hours ago, with localized wrist swelling",81.8,96,148,97.7,36.5,Discharged
+338,4958,40,990,2025-01-07 13:48:40.646000+00:00,3,SYN-ICD10-S51.8,"Superficial forearm laceration, after kitchen cut today, requiring wound irrigation and sutures",66.4,101,115,96.9,36.8,Discharged
+339,4808,36,86,2025-01-01 15:14:52.018000+00:00,2,SYN-ICD10-J18.9,"Persistent fever and productive cough, since yesterday evening, with pleuritic chest discomfort",15.8,111,128,95.9,39.4,Admitted to ICU
+340,173,12,3412,2025-01-23 22:04:07.354000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, since yesterday evening, with mild wheezing",60.1,81,119,95.4,39.4,Left Without Being Seen
+341,4020,40,140,2025-01-01 16:20:14.289000+00:00,4,SYN-ICD10-S52.5,"Suspected closed wrist fracture, following sports fall, with localized wrist swelling",57.4,83,129,97.5,36.8,Discharged
+342,2064,6,3056,2025-01-21 13:55:05.625000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, for 2 hours, without active arterial bleeding",64.5,80,129,98.6,36.9,Discharged
+343,81,28,1078,2025-01-08 06:59:18.968000+00:00,4,SYN-ICD10-J18.9,"Persistent fever and productive cough, for 2 days, with mild wheezing",62.8,99,135,98.4,38.0,Discharged
+344,2125,28,4028,2025-01-27 19:16:31.341000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, worsening over 24 hours, with pleuritic chest discomfort",58.1,106,91,98.4,39.3,Discharged
+345,2717,11,2311,2025-01-16 11:19:57.053000+00:00,3,SYN-ICD10-I20.0,"Central chest tightness, intermittent since last night, radiating to left shoulder",55.6,82,123,99.0,36.1,Admitted to Ward
+346,4156,23,1773,2025-01-12 22:00:24.959000+00:00,2,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, with nausea and tenderness",25.0,113,114,96.6,37.2,Admitted to Ward
+347,1734,17,3117,2025-01-21 16:11:57.885000+00:00,3,SYN-ICD10-L03.9,"Warm tender skin swelling, started 3 days ago, requiring antibiotic review",67.6,94,116,98.0,38.4,Discharged
+348,4037,18,318,2025-01-03 02:40:32.753000+00:00,4,SYN-ICD10-J18.9,"Worsening dyspnea with fever, for 2 days, with mild wheezing",88.0,73,121,97.2,39.4,Discharged
+349,4777,34,2684,2025-01-18 19:38:36.132000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, over the past week, ambulatory and comfortable",91.9,83,128,98.2,36.6,Discharged
+350,3317,42,642,2025-01-05 07:33:52.924000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, for 2 days, ambulatory with mild limp",80.2,82,136,99.0,36.9,Discharged
+351,2709,40,2440,2025-01-17 05:14:10.723000+00:00,1,SYN-ICD10-A41.9,"Chills and acute confusion, started 6 hours ago, with persistent chills",4.6,127,124,94.2,39.1,Admitted to ICU
+352,3843,10,810,2025-01-06 08:07:02.768000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, onset 3 hours ago, with localized wrist swelling",55.1,94,122,97.5,36.5,Discharged
+353,1846,45,695,2025-01-05 10:51:21.231000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, for 8 hours, with nausea and tenderness",68.4,92,109,98.4,36.7,Discharged
+354,254,14,2714,2025-01-19 05:08:46.281000+00:00,4,SYN-ICD10-J18.9,"Worsening dyspnea with fever, for 2 days, with pleuritic chest discomfort",80.3,86,145,98.9,38.1,Admitted to Ward
+355,3472,31,3081,2025-01-21 13:12:19.485000+00:00,2,SYN-ICD10-J18.9,"Persistent fever and productive cough, worsening over 24 hours, with pleuritic chest discomfort",25.0,98,104,95.6,39.2,Admitted to Ward
+356,2740,18,1418,2025-01-10 14:54:35.907000+00:00,2,SYN-ICD10-J96.0,"Labored breathing post-collapse, acute onset 20 min ago, with marked air hunger",12.1,115,113,83.2,36.5,Admitted to Ward
+357,933,24,3174,2025-01-22 03:34:38.390000+00:00,2,SYN-ICD10-N23,"Moderate right-flank colic pain, recurrent for 12 hours, with dysuria and urgency",11.5,121,123,96.7,36.4,Discharged
+358,4291,6,2156,2025-01-15 12:16:04.638000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, after minor household slip, with mild lateral swelling",83.0,80,122,99.5,36.9,Discharged
+359,4378,4,2354,2025-01-16 16:44:11.579000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, worsening over 24 hours, with pleuritic chest discomfort",59.9,98,114,97.8,38.2,Discharged
+360,330,35,835,2025-01-06 14:14:30.546000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, chronic maintenance course, normal baseline status",80.7,86,117,99.4,36.6,Discharged
+361,224,41,1241,2025-01-09 03:44:00.197000+00:00,4,SYN-ICD10-L03.9,"Expanding lower-leg erythema, since yesterday, with local erythema and warmth",73.7,83,139,97.5,37.4,Discharged
+362,1333,39,1289,2025-01-09 11:20:53.852000+00:00,4,SYN-ICD10-L03.9,"Warm tender skin swelling, started 3 days ago, with local erythema and warmth",78.2,109,115,97.4,37.8,Discharged
+363,368,9,3059,2025-01-21 15:28:57.961000+00:00,3,SYN-ICD10-S52.5,"Suspected closed wrist fracture, onset 3 hours ago, unable to flex wrist",68.5,115,118,98.4,36.7,Discharged
+364,161,30,180,2025-01-02 03:04:54.799000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with pleuritic chest discomfort",56.5,95,126,96.5,39.6,Discharged
+365,3102,21,3621,2025-01-25 05:24:45.062000+00:00,5,SYN-ICD10-S93.4,"Twisted lateral ankle pain, since this afternoon, ambulatory with mild limp",103.3,77,150,98.2,37.1,Discharged
+366,250,12,562,2025-01-04 20:26:02.200000+00:00,2,SYN-ICD10-A41.9,"Chills and acute confusion, started 6 hours ago, with generalized weakness",11.8,126,110,96.1,39.0,Admitted to ICU
+367,1657,7,1557,2025-01-11 10:15:35.760000+00:00,3,SYN-ICD10-N23,"Sharp unilateral flank pain, for 6 hours, with nausea",61.5,84,119,97.7,36.1,Admitted to Ward
+368,339,8,1558,2025-01-11 13:40:50.809000+00:00,4,SYN-ICD10-L23.9,"Itchy erythematous skin patch, since 3 days ago, without fever or dyspnea",80.3,93,164,97.9,36.9,Discharged
+369,266,6,56,2025-01-01 09:30:54.751000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, onset 3 hours ago, with localized wrist swelling",64.8,86,137,98.3,36.8,Left Without Being Seen
+370,267,47,2447,2025-01-17 06:01:55.712000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, worsening over 24 hours, with pleuritic chest discomfort",54.8,93,115,99.4,38.7,Discharged
+371,112,17,2067,2025-01-14 22:03:45.907000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, since this afternoon, with mild lateral swelling",80.3,94,123,98.7,37.4,Discharged
+372,2898,33,833,2025-01-06 14:22:44.002000+00:00,3,SYN-ICD10-L03.9,"Warm tender skin swelling, since yesterday, with local erythema and warmth",59.3,94,125,98.5,38.0,Discharged
+373,4647,33,1583,2025-01-11 13:30:10.899000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, onset 3 hours ago, unable to flex wrist",58.5,89,143,98.1,37.1,Admitted to Ward
+374,4435,9,1659,2025-01-12 06:35:09.593000+00:00,5,SYN-ICD10-J30.1,"Persistent nasal congestion, over the past week, with nasal congestion only",100.8,78,153,98.2,36.5,Discharged
+375,449,49,4099,2025-01-28 07:07:17.767000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, onset 3 hours ago, unable to flex wrist",66.3,97,127,98.2,37.0,Discharged
+376,439,2,702,2025-01-05 19:46:54.118000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, for 8 hours, without guarding",48.2,98,129,99.2,36.3,Discharged
+377,148,30,2130,2025-01-15 07:37:27.025000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, following sports fall, unable to flex wrist",55.1,100,148,97.1,36.7,Discharged
+378,4371,23,3323,2025-01-23 00:43:53.211000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, without guarding",55.7,75,105,99.2,36.6,Discharged
+379,4571,19,2969,2025-01-20 17:17:48.319000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, onset 1 hour ago, without active arterial bleeding",76.7,98,139,99.2,36.6,Discharged
+380,3974,33,683,2025-01-05 15:51:22.466000+00:00,5,SYN-ICD10-Z76.0,"Routine medication refill request, over the past week, normal baseline status",94.6,87,116,97.4,36.5,Discharged
+381,2272,37,337,2025-01-03 04:17:22.707000+00:00,3,SYN-ICD10-A41.9,"Chills and acute confusion, worsening over 4 hours, with generalized weakness",65.6,133,113,98.5,38.6,Discharged
+382,2257,18,3568,2025-01-24 17:58:15.877000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, after minor household slip, with mild lateral swelling",72.6,90,151,98.1,36.3,Discharged
+383,3927,32,1882,2025-01-13 12:51:43.147000+00:00,4,SYN-ICD10-L03.9,"Expanding lower-leg erythema, since yesterday, requiring antibiotic review",75.5,83,109,98.4,38.1,Discharged
+384,591,9,359,2025-01-03 08:10:45.748000+00:00,2,SYN-ICD10-I20.0,"Central chest tightness, onset 1 hour ago, with mild diaphoresis",25.0,93,114,95.3,36.7,Admitted to Ward
+385,3709,34,1084,2025-01-08 01:11:02.416000+00:00,3,SYN-ICD10-A41.9,"Suspected systemic sepsis, acute onset today, with generalized weakness",58.3,135,131,96.2,40.0,Transferred
+386,4504,44,2794,2025-01-19 10:25:44.448000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, recurrent for 12 hours, with dysuria and urgency",72.9,100,128,98.8,36.8,Discharged
+387,4514,47,3147,2025-01-21 21:34:41.241000+00:00,4,SYN-ICD10-S51.8,"Shallow forearm wound, onset 1 hour ago, requiring wound irrigation and sutures",90.9,74,109,98.1,37.2,Discharged
+388,4902,9,3109,2025-01-21 17:07:01.295000+00:00,3,SYN-ICD10-I20.0,"Central chest tightness, progressive over 2 hours, radiating to left shoulder",59.1,94,132,96.1,37.2,Discharged
+389,203,41,4091,2025-01-28 04:18:39.402000+00:00,4,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, over the past week, with nasal congestion only",98.9,95,139,99.5,37.0,Discharged
+390,857,45,1845,2025-01-13 02:47:09.991000+00:00,4,SYN-ICD10-S52.5,"Suspected closed wrist fracture, after slip on stairs 2 hours ago, with localized wrist swelling",93.4,90,127,99.4,36.7,Discharged
+391,1517,17,2817,2025-01-19 21:18:45.353000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, with nausea and tenderness",89.2,108,127,96.8,37.5,Discharged
+392,3113,10,2560,2025-01-18 04:20:59.558000+00:00,5,SYN-ICD10-Z76.0,"Routine medication refill request, stable for 5 days, ambulatory and comfortable",108.1,68,149,98.2,36.5,Discharged
+393,2026,36,4186,2025-01-28 17:26:30.053000+00:00,4,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, since 3 days ago, with nasal congestion only",72.5,89,118,98.4,36.7,Discharged
+394,1745,48,1548,2025-01-11 03:58:42.821000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, for 2 days, ambulatory with mild limp",63.7,88,134,98.4,37.3,Discharged
+395,4859,44,4344,2025-01-29 20:38:33.044000+00:00,4,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, since 3 days ago, with nasal congestion only",88.5,94,106,97.5,36.6,Discharged
+396,448,28,3828,2025-01-26 12:05:35.758000+00:00,4,SYN-ICD10-S51.8,"Shallow forearm wound, onset 1 hour ago, requiring wound irrigation and sutures",81.3,80,129,98.5,36.7,Discharged
+397,3103,8,258,2025-01-02 21:01:13.620000+00:00,4,SYN-ICD10-N23,"Acute renal colic symptoms, for 6 hours, with nausea",63.4,100,124,97.6,36.3,Discharged
+398,229,4,2804,2025-01-19 18:26:13.824000+00:00,2,SYN-ICD10-J18.9,"Suspected community pneumonia, since yesterday evening, with mild wheezing",9.0,92,128,95.9,38.0,Admitted to Ward
+399,1254,40,1640,2025-01-11 16:42:44.920000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, onset after meal, without guarding",78.0,89,137,97.0,36.6,Discharged
+400,425,31,1231,2025-01-09 05:09:14.630000+00:00,2,SYN-ICD10-J18.9,"Persistent fever and productive cough, since yesterday evening, with pleuritic chest discomfort",15.5,114,121,96.4,39.1,Admitted to ICU
+401,1182,46,3846,2025-01-26 11:52:31.585000+00:00,4,SYN-ICD10-S51.8,"Shallow forearm wound, onset 1 hour ago, without active arterial bleeding",71.9,94,141,99.6,37.1,Discharged
+402,498,33,2583,2025-01-18 04:39:27.036000+00:00,4,SYN-ICD10-J18.9,"Worsening dyspnea with fever, for 2 days, with pleuritic chest discomfort",71.7,102,134,98.7,38.8,Discharged
+403,84,41,941,2025-01-07 02:16:04.719000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, after minor household slip, with mild lateral swelling",80.0,78,122,97.3,36.9,Discharged
+404,4846,33,533,2025-01-04 12:38:46.153000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, recurrent for 12 hours, with dysuria and urgency",48.6,102,131,98.0,37.3,Discharged
+405,1484,25,825,2025-01-06 12:08:19.218000+00:00,3,SYN-ICD10-A41.9,"High-grade fever with rigors, acute onset today, with persistent chills",79.7,134,141,97.1,38.7,Discharged
+406,3674,37,1937,2025-01-13 21:05:45.398000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, onset 1 hour ago, without active arterial bleeding",71.9,92,133,98.5,36.7,Discharged
+407,3527,7,2957,2025-01-20 17:48:48.845000+00:00,4,SYN-ICD10-S51.8,"Shallow forearm wound, after kitchen cut today, without active arterial bleeding",79.7,72,128,98.9,37.0,Discharged
+408,2793,19,2869,2025-01-20 02:58:04.311000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, for 2 days, with mild lateral swelling",83.4,68,117,99.7,36.9,Discharged
+409,493,3,2703,2025-01-19 03:55:02.889000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, after kitchen cut today, requiring wound irrigation and sutures",69.3,96,120,98.7,37.3,Discharged
+410,1006,30,130,2025-01-01 18:01:28.305000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, after minor household slip, with mild lateral swelling",74.4,87,139,98.1,37.0,Discharged
+411,975,26,476,2025-01-04 04:27:47.993000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, after minor household slip, with mild lateral swelling",78.6,101,115,99.9,36.7,Discharged
+412,402,1,3901,2025-01-27 00:05:35.329000+00:00,5,SYN-ICD10-L23.9,"Minor allergic skin reaction, for 4 days, no acute distress",97.8,61,114,98.8,36.7,Discharged
+413,4954,24,1374,2025-01-10 02:33:00.783000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, onset 3 hours ago, with localized wrist swelling",107.8,98,139,96.9,37.1,Discharged
+414,2841,41,991,2025-01-07 13:29:57.137000+00:00,3,SYN-ICD10-S52.5,"Suspected closed wrist fracture, onset 3 hours ago, with localized wrist swelling",86.1,92,141,98.4,36.4,Discharged
+415,680,17,3167,2025-01-22 02:01:38+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, after kitchen cut today, requiring wound irrigation and sutures",85.4,83,115,98.3,37.0,Discharged
+416,259,30,1980,2025-01-14 00:45:30.222000+00:00,2,SYN-ICD10-J96.0,"Acute hypoxemic air hunger, worsening over 30 min, requiring immediate airway support",12.6,105,127,83.8,37.0,Admitted to ICU
+417,4613,36,2286,2025-01-16 04:58:00.814000+00:00,5,SYN-ICD10-L23.9,"Itchy erythematous skin patch, over the past week, no acute distress",96.4,81,116,97.6,37.0,Discharged
+418,1192,39,4089,2025-01-28 04:19:51.550000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, for 2 days, ambulatory with mild limp",96.3,89,138,97.7,37.3,Discharged
+419,3618,45,1295,2025-01-09 08:06:24.288000+00:00,4,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, worsening since noon, without guarding",73.6,92,102,97.2,37.2,Discharged
+420,3341,42,1092,2025-01-08 04:21:53.968000+00:00,3,SYN-ICD10-S51.8,"Minor clean skin cut on arm, for 2 hours, without active arterial bleeding",70.7,102,138,96.2,36.7,Admitted to Ward
+421,2130,24,2674,2025-01-18 18:33:00.385000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, worsening over 24 hours, with pleuritic chest discomfort",74.7,98,93,96.0,38.2,Discharged
+422,4150,37,4137,2025-01-28 11:18:42.105000+00:00,4,SYN-ICD10-S52.5,"Post-fall wrist deformity, onset 3 hours ago, unable to flex wrist",63.4,73,120,99.3,36.8,Discharged
+423,1893,33,2383,2025-01-16 19:15:59.991000+00:00,4,SYN-ICD10-J18.9,"Worsening dyspnea with fever, worsening over 24 hours, with mild wheezing",69.7,81,143,99.5,38.5,Discharged
+424,3547,24,274,2025-01-02 19:34:48.161000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, for 2 days, with mild lateral swelling",71.7,84,131,98.3,36.7,Discharged
+425,38,22,472,2025-01-04 04:22:00.813000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, chronic maintenance course, ambulatory and comfortable",86.2,72,124,98.0,36.3,Discharged
+426,1568,6,3756,2025-01-26 00:51:49.860000+00:00,4,SYN-ICD10-N23,"Moderate right-flank colic pain, recurrent for 12 hours, with nausea",76.4,82,123,96.8,36.8,Discharged
+427,147,48,1348,2025-01-09 18:46:49.230000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, after minor household slip, with mild lateral swelling",80.3,84,125,98.7,36.7,Discharged
+428,265,22,222,2025-01-02 15:42:08.990000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, worsening over 24 hours, with pleuritic chest discomfort",84.2,102,141,98.1,39.6,Discharged
+429,3087,16,2066,2025-01-14 20:18:13.615000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, over the past week, normal baseline status",92.4,68,126,98.4,37.1,Left Without Being Seen
+430,725,11,1361,2025-01-10 03:13:13.021000+00:00,2,SYN-ICD10-J96.0,"Labored breathing post-collapse, worsening over 30 min, with marked air hunger",23.7,97,115,77.9,37.0,Admitted to Ward
+431,2063,31,681,2025-01-05 13:10:41.632000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, for 2 days, with mild lateral swelling",77.0,81,144,98.1,37.0,Left Without Being Seen
+432,3364,9,1109,2025-01-08 10:44:26.444000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, after minor household slip, ambulatory with mild limp",84.5,86,92,98.9,36.4,Discharged
+433,299,12,812,2025-01-06 09:49:57.118000+00:00,1,SYN-ICD10-I20.0,"Exertional chest discomfort, onset 1 hour ago, radiating to left shoulder",3.9,101,120,94.7,36.5,Admitted to ICU
+434,46,24,1624,2025-01-11 21:04:44.166000+00:00,2,SYN-ICD10-I20.0,"Exertional chest discomfort, intermittent since last night, with mild diaphoresis",17.0,113,120,96.2,36.6,Admitted to ICU
+435,412,7,1257,2025-01-09 11:24:23.206000+00:00,2,SYN-ICD10-I20.0,"Central chest tightness, progressive over 2 hours, radiating to left shoulder",15.9,100,135,95.3,37.2,Admitted to Ward
+436,459,12,4362,2025-01-30 05:54:04.502000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, worsening over 24 hours, with mild wheezing",87.4,107,126,96.8,39.2,Admitted to Ward
+437,3176,12,3562,2025-01-24 16:59:51.652000+00:00,3,SYN-ICD10-L03.9,"Warm tender skin swelling, started 3 days ago, with local erythema and warmth",55.8,102,128,96.9,38.3,Discharged
+438,1112,24,374,2025-01-03 13:21:03.766000+00:00,3,SYN-ICD10-S51.8,"Shallow forearm wound, onset 1 hour ago, requiring wound irrigation and sutures",45.1,82,134,96.9,37.3,Discharged
+439,4966,6,3206,2025-01-22 10:39:07.998000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, without guarding",62.8,86,125,98.7,36.6,Discharged
+440,370,18,1818,2025-01-13 05:35:26.133000+00:00,2,SYN-ICD10-I21.9,"Acute crushing chest pain, acute onset at home, with cold sweats and pallor",12.3,137,73,96.7,36.6,Admitted to ICU
+441,125,14,1864,2025-01-13 09:35:14.366000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, for 2 days, with mild lateral swelling",96.1,73,127,98.0,36.8,Discharged
+442,445,24,2624,2025-01-18 14:32:20.347000+00:00,4,SYN-ICD10-L03.9,"Expanding lower-leg erythema, since yesterday, requiring antibiotic review",69.4,86,132,100.0,38.1,Discharged
+443,2261,39,239,2025-01-02 13:44:21.725000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, after minor household slip, ambulatory with mild limp",75.8,98,137,96.0,36.7,Discharged
+444,4425,1,1801,2025-01-13 07:12:19.632000+00:00,3,SYN-ICD10-A41.9,"Chills and acute confusion, worsening over 4 hours, with persistent chills",55.4,130,114,99.1,39.1,Admitted to Ward
+445,4703,18,2118,2025-01-15 04:17:37.894000+00:00,4,SYN-ICD10-L23.9,"Minor allergic skin reaction, for 4 days, without fever or dyspnea",79.5,86,137,98.1,37.0,Discharged
+446,568,34,1784,2025-01-12 20:09:13.076000+00:00,5,SYN-ICD10-S93.4,"Localized ankle sprain, for 2 days, ambulatory with mild limp",113.2,89,140,98.6,36.9,Discharged
+447,436,21,2521,2025-01-17 17:09:29.222000+00:00,3,SYN-ICD10-S52.5,"Suspected closed wrist fracture, onset 3 hours ago, unable to flex wrist",58.8,103,110,97.8,36.9,Left Without Being Seen
+448,3410,39,1539,2025-01-11 05:35:31.795000+00:00,4,SYN-ICD10-J18.9,"Worsening dyspnea with fever, worsening over 24 hours, with mild wheezing",105.4,85,139,98.9,39.1,Discharged
+449,2715,12,912,2025-01-07 06:32:02.373000+00:00,2,SYN-ICD10-A41.9,"Suspected systemic sepsis, worsening over 4 hours, with persistent chills",14.3,141,120,95.8,39.1,Admitted to ICU
+450,1323,41,2191,2025-01-15 15:59:32.306000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, over the past week, normal baseline status",80.8,81,119,97.1,36.5,Discharged
+451,2262,40,4440,2025-01-30 13:39:23.676000+00:00,3,SYN-ICD10-N23,"Sharp unilateral flank pain, recurrent for 12 hours, with nausea",74.2,87,125,97.9,37.2,Discharged
+452,2007,11,1911,2025-01-13 19:16:30.092000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with mild wheezing",92.9,107,108,98.1,38.8,Discharged
+453,223,50,4150,2025-01-28 12:57:00.997000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, onset 1 hour ago, without active arterial bleeding",76.7,82,138,100.0,36.8,Discharged
+454,5,6,1956,2025-01-14 04:10:52.252000+00:00,5,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, since 3 days ago, with nasal congestion only",109.0,88,130,98.1,37.2,Discharged
+455,33,19,1169,2025-01-08 16:38:59.916000+00:00,4,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, onset after meal, with nausea and tenderness",63.9,81,134,98.1,36.2,Discharged
+456,2558,23,1573,2025-01-11 08:43:52.200000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, after minor household slip, with mild lateral swelling",79.6,91,138,99.1,37.1,Discharged
+457,31,35,1335,2025-01-09 21:30:43.209000+00:00,1,SYN-ICD10-A41.9,"Suspected systemic sepsis, acute onset today, with persistent chills",0.8,128,134,93.9,38.4,Admitted to ICU
+458,2478,27,1977,2025-01-14 03:32:34.672000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, with nausea and tenderness",76.0,103,107,97.4,37.0,Discharged
+459,906,20,1520,2025-01-11 03:57:33.613000+00:00,4,SYN-ICD10-N23,"Sharp unilateral flank pain, recurrent for 12 hours, with nausea",68.2,96,152,99.2,36.4,Discharged
+460,2089,1,1901,2025-01-13 17:21:17.005000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, for 6 hours, with dysuria and urgency",78.9,92,136,97.5,37.0,Left Without Being Seen
+461,2331,23,4473,2025-01-30 18:55:57.670000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, for 8 hours, without guarding",56.9,102,129,97.5,37.0,Discharged
+462,1217,41,291,2025-01-02 19:35:49.556000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, stable for 5 days, ambulatory and comfortable",77.9,85,105,97.9,36.8,Discharged
+463,442,13,3213,2025-01-22 08:23:27.449000+00:00,4,SYN-ICD10-N23,"Acute renal colic symptoms, recurrent for 12 hours, with dysuria and urgency",84.3,77,113,98.2,37.0,Discharged
+464,40,16,1566,2025-01-11 09:12:26.337000+00:00,4,SYN-ICD10-J18.9,"Suspected community pneumonia, worsening over 24 hours, with pleuritic chest discomfort",75.8,84,126,97.8,39.6,Discharged
+465,2049,28,3428,2025-01-23 23:54:42.818000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, for 2 hours, requiring wound irrigation and sutures",73.1,92,108,98.7,36.8,Left Without Being Seen
+466,2760,40,4490,2025-01-30 23:26:11.726000+00:00,4,SYN-ICD10-L23.9,"Itchy erythematous skin patch, for 4 days, no acute distress",72.2,81,143,97.8,37.2,Discharged
+467,3866,36,2736,2025-01-19 03:01:00.869000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, for 2 days, with pleuritic chest discomfort",57.2,101,105,98.0,39.2,Discharged
+468,3421,42,142,2025-01-01 18:01:41.004000+00:00,4,SYN-ICD10-N23,"Sharp unilateral flank pain, for 6 hours, with dysuria and urgency",64.4,92,91,97.5,37.0,Discharged
+469,2338,25,2975,2025-01-20 22:13:20.506000+00:00,4,SYN-ICD10-S52.5,"Acute distal radius pain, after slip on stairs 2 hours ago, with localized wrist swelling",72.0,94,143,98.7,36.7,Discharged
+470,3215,14,2464,2025-01-17 12:26:37.918000+00:00,2,SYN-ICD10-I20.0,"Substernal chest pressure, intermittent since last night, radiating to left shoulder",25.0,87,116,96.3,35.9,Admitted to Ward
+471,575,50,700,2025-01-05 15:38:47.440000+00:00,4,SYN-ICD10-L03.9,"Warm tender skin swelling, worsening over 2 days, requiring antibiotic review",64.7,81,135,98.7,38.4,Discharged
+472,3012,8,708,2025-01-05 16:03:32.816000+00:00,2,SYN-ICD10-J96.0,"Severe respiratory distress, post-collapse in EMS, with marked air hunger",10.5,102,124,87.5,37.0,Admitted to ICU
+473,1850,39,1939,2025-01-13 22:50:34.111000+00:00,5,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, for 5 days, ambulatory and stable",88.5,89,129,98.1,36.5,Discharged
+474,2328,1,2151,2025-01-15 12:12:39.196000+00:00,3,SYN-ICD10-L03.9,"Expanding lower-leg erythema, worsening over 2 days, requiring antibiotic review",69.2,90,124,95.9,38.2,Discharged
+475,3312,17,3917,2025-01-27 02:36:01.188000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with pleuritic chest discomfort",123.2,91,107,96.7,38.4,Discharged
+476,2338,25,825,2025-01-06 15:37:51.665000+00:00,2,SYN-ICD10-J18.9,"Worsening dyspnea with fever, worsening over 24 hours, with pleuritic chest discomfort",11.5,111,108,93.9,38.4,Admitted to Ward
+477,168,3,1303,2025-01-09 20:16:21.375000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, since this afternoon, ambulatory with mild limp",73.1,75,123,99.0,37.0,Discharged
+478,2562,13,2613,2025-01-18 15:39:39.300000+00:00,3,SYN-ICD10-S51.8,"Superficial forearm laceration, for 2 hours, requiring wound irrigation and sutures",58.0,95,99,96.6,36.5,Discharged
+479,923,18,2818,2025-01-19 22:02:53.169000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, stable for 5 days, normal baseline status",89.0,73,114,96.8,36.5,Discharged
+480,4814,39,3089,2025-01-21 08:06:26.617000+00:00,4,SYN-ICD10-L23.9,"Minor allergic skin reaction, since 3 days ago, without fever or dyspnea",64.7,80,125,99.3,36.9,Discharged
+481,1899,33,2183,2025-01-15 10:49:33.560000+00:00,3,SYN-ICD10-S51.8,"Shallow forearm wound, after kitchen cut today, requiring wound irrigation and sutures",57.4,90,118,97.8,37.2,Discharged
+482,1193,19,869,2025-01-06 19:08:44.155000+00:00,2,SYN-ICD10-J18.9,"Worsening dyspnea with fever, worsening over 24 hours, with mild wheezing",17.3,93,114,95.9,39.5,Admitted to ICU
+483,884,21,2971,2025-01-20 21:51:57.937000+00:00,1,SYN-ICD10-I20.0,"Substernal chest pressure, onset 1 hour ago, radiating to left shoulder",4.3,113,95,94.8,37.3,Admitted to ICU
+484,25,49,399,2025-01-03 14:12:16.026000+00:00,4,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, over the past week, ambulatory and stable",75.0,79,125,98.8,36.8,Discharged
+485,9,43,4243,2025-01-29 06:13:03.400000+00:00,2,SYN-ICD10-J18.9,"Persistent fever and productive cough, since yesterday evening, with mild wheezing",18.6,100,102,96.4,38.8,Admitted to Ward
+486,2137,29,1829,2025-01-13 01:32:57.776000+00:00,2,SYN-ICD10-A41.9,"Chills and acute confusion, worsening over 4 hours, with persistent chills",12.3,139,122,97.0,39.5,Admitted to ICU
+487,3176,12,2162,2025-01-15 10:25:36.648000+00:00,4,SYN-ICD10-L03.9,"Localized skin cellulitis, worsening over 2 days, with local erythema and warmth",96.7,89,143,99.5,38.2,Discharged
+488,312,48,898,2025-01-06 22:03:30.204000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, recurrent for 12 hours, with nausea",56.0,104,121,98.4,37.1,Left Without Being Seen
+489,4513,49,2499,2025-01-17 15:46:19.079000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, following sports fall, unable to flex wrist",60.3,102,137,96.6,37.6,Discharged
+490,3848,34,1034,2025-01-07 16:50:26.633000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, without guarding",62.9,81,123,96.7,36.9,Discharged
+491,4078,3,2703,2025-01-19 06:42:38.247000+00:00,3,SYN-ICD10-S51.8,"Superficial forearm laceration, onset 1 hour ago, without active arterial bleeding",45.7,75,133,98.0,36.3,Admitted to Ward
+492,3935,16,1666,2025-01-12 03:46:06.509000+00:00,2,SYN-ICD10-J18.9,"Persistent fever and productive cough, since yesterday evening, with mild wheezing",22.4,106,111,96.1,39.4,Transferred
+493,282,43,2893,2025-01-20 05:40:57.461000+00:00,5,SYN-ICD10-J30.1,"Seasonal sneezing and rhinorrhea, for 5 days, with nasal congestion only",88.8,99,146,98.9,37.2,Discharged
+494,1807,13,2413,2025-01-17 02:18:27.341000+00:00,4,SYN-ICD10-L03.9,"Localized skin cellulitis, since yesterday, with local erythema and warmth",73.7,85,150,100.0,37.5,Discharged
+495,3894,8,108,2025-01-01 23:13:42.574000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, for 8 hours, without guarding",80.6,96,122,98.1,36.2,Transferred
+496,462,14,1564,2025-01-11 11:26:13.232000+00:00,3,SYN-ICD10-S51.8,"Shallow forearm wound, for 2 hours, without active arterial bleeding",46.6,99,110,97.1,36.7,Discharged
+497,476,32,3582,2025-01-24 23:38:14.126000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, since yesterday evening, with mild wheezing",41.6,97,133,97.5,38.8,Admitted to Ward
+498,129,41,1441,2025-01-10 11:05:12.097000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, for 8 hours, with nausea and tenderness",58.7,73,109,97.3,36.6,Discharged
+499,479,16,516,2025-01-04 09:53:29.079000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, after slip on stairs 2 hours ago, unable to flex wrist",50.5,96,125,97.9,36.9,Discharged
+500,39,47,4497,2025-01-30 20:11:06.243000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, since this afternoon, ambulatory with mild limp",63.9,78,144,98.0,36.4,Discharged
+501,61,3,1053,2025-01-08 07:52:10.537000+00:00,5,SYN-ICD10-J30.1,"Persistent nasal congestion, over the past week, ambulatory and stable",107.7,91,128,99.6,37.1,Discharged
+502,608,39,3239,2025-01-22 11:15:15.465000+00:00,2,SYN-ICD10-J18.9,"Suspected community pneumonia, worsening over 24 hours, with mild wheezing",17.7,102,109,94.9,38.6,Admitted to Ward
+503,4673,29,2429,2025-01-17 01:40:28.976000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, for 2 days, with mild lateral swelling",70.8,82,133,99.3,37.5,Discharged
+504,1147,50,2950,2025-01-20 15:39:21.028000+00:00,4,SYN-ICD10-J18.9,"Worsening dyspnea with fever, for 2 days, with mild wheezing",76.8,91,120,99.2,38.7,Discharged
+505,896,50,2150,2025-01-15 06:45:56.301000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, for 2 hours, without active arterial bleeding",73.8,91,126,99.7,36.5,Discharged
+506,50,18,18,2025-01-01 05:00:55.690000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, for 2 days, with mild wheezing",85.1,92,132,98.1,38.9,Discharged
+507,4987,34,1434,2025-01-10 10:24:28.486000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, onset 1 hour ago, requiring wound irrigation and sutures",77.9,54,132,97.0,36.5,Discharged
+508,418,6,3656,2025-01-25 09:57:15.788000+00:00,3,SYN-ICD10-L03.9,"Expanding lower-leg erythema, started 3 days ago, with local erythema and warmth",58.3,107,132,99.4,37.8,Discharged
+509,1492,37,487,2025-01-04 02:08:48.479000+00:00,2,SYN-ICD10-I20.0,"Substernal chest pressure, onset 1 hour ago, with mild diaphoresis",18.0,108,122,96.6,37.0,Admitted to Ward
+510,1844,13,2913,2025-01-20 11:07:54.510000+00:00,2,SYN-ICD10-A41.9,"High-grade fever with rigors, started 6 hours ago, with persistent chills",13.7,141,95,96.6,38.6,Transferred
+511,2440,47,4047,2025-01-27 18:04:12.501000+00:00,3,SYN-ICD10-S51.8,"Superficial forearm laceration, onset 1 hour ago, without active arterial bleeding",78.6,99,129,95.4,36.8,Discharged
+512,3926,7,907,2025-01-07 00:05:08.300000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, without guarding",73.5,95,97,96.6,36.6,Discharged
+513,1634,33,1383,2025-01-10 02:42:06.226000+00:00,4,SYN-ICD10-L03.9,"Localized skin cellulitis, since yesterday, with local erythema and warmth",63.6,84,133,99.2,38.2,Discharged
+514,1442,8,4108,2025-01-28 09:54:24.833000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, over the past week, ambulatory and comfortable",93.2,51,118,99.5,37.1,Discharged
+515,2876,21,21,2025-01-01 02:21:30.904000+00:00,2,SYN-ICD10-I20.0,"Exertional chest discomfort, onset 1 hour ago, radiating to left shoulder",8.5,119,114,95.2,36.4,Admitted to Ward
+516,3733,1,3551,2025-01-24 17:48:43.589000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, after kitchen cut today, requiring wound irrigation and sutures",65.1,99,128,98.8,37.2,Discharged
+517,4305,43,3043,2025-01-21 01:42:57.203000+00:00,2,SYN-ICD10-I20.0,"Substernal chest pressure, progressive over 2 hours, radiating to left shoulder",15.1,107,121,96.2,37.0,Admitted to ICU
+518,63,16,1466,2025-01-10 21:48:10.433000+00:00,4,SYN-ICD10-J30.1,"Persistent nasal congestion, since 3 days ago, with nasal congestion only",72.3,91,121,97.3,37.0,Discharged
+519,3807,7,157,2025-01-02 04:15:18.175000+00:00,3,SYN-ICD10-L03.9,"Localized skin cellulitis, since yesterday, requiring antibiotic review",53.6,85,106,98.0,38.4,Discharged
+520,1088,38,2738,2025-01-19 00:35:23.293000+00:00,3,SYN-ICD10-N23,"Sharp unilateral flank pain, since early morning, with nausea",58.5,85,125,96.7,37.0,Discharged
+521,2607,36,3786,2025-01-26 02:52:46.762000+00:00,5,SYN-ICD10-Z76.0,"Routine medication refill request, chronic maintenance course, normal baseline status",87.3,98,133,98.4,37.2,Discharged
+522,3876,2,2552,2025-01-18 06:10:55.263000+00:00,3,SYN-ICD10-I20.0,"Exertional chest discomfort, onset 1 hour ago, with mild diaphoresis",83.6,101,122,98.7,36.1,Discharged
+523,1963,31,3981,2025-01-27 08:34:31.768000+00:00,5,SYN-ICD10-L23.9,"Itchy erythematous skin patch, since 3 days ago, no acute distress",81.8,83,151,97.7,36.9,Discharged
+524,312,48,3098,2025-01-21 11:43:16.919000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, since early morning, with nausea",64.4,95,119,97.5,37.3,Discharged
+525,4308,45,95,2025-01-01 15:41:22.380000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, since early morning, with nausea",84.8,100,100,97.8,37.1,Discharged
+526,4016,50,1100,2025-01-08 00:16:35.490000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, after kitchen cut today, without active arterial bleeding",68.8,91,111,99.0,36.8,Discharged
+527,4280,36,3336,2025-01-23 06:24:43.170000+00:00,2,SYN-ICD10-I20.0,"Central chest tightness, progressive over 2 hours, with mild diaphoresis",10.5,110,95,95.5,36.8,Transferred
+528,245,37,2637,2025-01-18 13:52:19.959000+00:00,3,SYN-ICD10-I20.0,"Exertional chest discomfort, intermittent since last night, with mild diaphoresis",57.5,82,120,98.2,37.0,Discharged
+529,4257,28,2128,2025-01-15 06:34:44.783000+00:00,2,SYN-ICD10-I20.0,"Central chest tightness, intermittent since last night, radiating to left shoulder",14.0,116,117,95.6,36.8,Transferred
+530,4543,43,3293,2025-01-22 18:28:14.427000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with mild wheezing",77.4,105,110,97.5,38.9,Discharged
+531,100,36,4436,2025-01-30 13:43:28.983000+00:00,5,SYN-ICD10-Z76.0,"Chronic refill request at ED, over the past week, normal baseline status",67.7,77,133,98.8,37.2,Discharged
+532,4189,6,2056,2025-01-14 21:38:53.680000+00:00,5,SYN-ICD10-L23.9,"Mild localized contact rash, over the past week, no acute distress",78.3,90,135,98.6,36.3,Discharged
+533,2477,8,2708,2025-01-19 06:05:10.621000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, since early morning, with nausea",63.7,86,124,96.2,36.5,Discharged
+534,2328,1,2651,2025-01-18 17:53:50.773000+00:00,5,SYN-ICD10-Z76.0,"Chronic refill request at ED, stable for 5 days, normal baseline status",101.5,74,137,99.3,36.6,Discharged
+535,375,44,1594,2025-01-11 10:29:45.611000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, for 8 hours, with nausea and tenderness",96.9,95,118,98.2,37.1,Discharged
+536,4319,10,4460,2025-01-30 23:25:52.273000+00:00,5,SYN-ICD10-Z76.0,"Routine medication refill request, over the past week, ambulatory and comfortable",89.0,86,129,97.4,37.3,Discharged
+537,3619,40,1640,2025-01-11 16:29:01.680000+00:00,3,SYN-ICD10-L03.9,"Expanding lower-leg erythema, since yesterday, requiring antibiotic review",58.6,102,127,98.5,38.4,Discharged
+538,1609,31,1681,2025-01-12 04:42:31.309000+00:00,2,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, for 8 hours, with nausea and tenderness",12.0,96,102,95.2,36.2,Admitted to Ward
+539,67,5,4005,2025-01-27 23:51:25.596000+00:00,4,SYN-ICD10-L03.9,"Warm tender skin swelling, started 3 days ago, requiring antibiotic review",81.9,79,133,99.1,37.3,Discharged
+540,1857,14,264,2025-01-02 19:48:43.647000+00:00,4,SYN-ICD10-L03.9,"Warm tender skin swelling, since yesterday, requiring antibiotic review",107.6,77,120,97.7,37.9,Discharged
+541,476,32,4182,2025-01-28 19:40:35.193000+00:00,2,SYN-ICD10-A41.9,"Suspected systemic sepsis, acute onset today, with generalized weakness",11.2,117,123,95.7,38.8,Admitted to Ward
+542,134,49,349,2025-01-03 03:31:15.803000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, onset after meal, with nausea and tenderness",55.1,88,125,95.6,37.0,Discharged
+543,2509,40,4490,2025-01-30 16:10:38.317000+00:00,2,SYN-ICD10-I20.0,"Substernal chest pressure, intermittent since last night, with mild diaphoresis",12.3,83,130,94.6,37.2,Admitted to ICU
+544,2151,38,4438,2025-01-30 12:33:07.260000+00:00,2,SYN-ICD10-I63.9,"Acute aphasia and hemiparesis, onset 45 min ago, with slurred speech and weakness",14.0,108,146,96.9,36.9,Admitted to Ward
+545,1233,43,893,2025-01-06 19:56:29.184000+00:00,5,SYN-ICD10-J30.1,"Persistent nasal congestion, since 3 days ago, ambulatory and stable",89.4,79,142,98.7,36.9,Discharged
+546,367,40,240,2025-01-02 14:00:07.112000+00:00,4,SYN-ICD10-L03.9,"Warm tender skin swelling, started 3 days ago, with local erythema and warmth",68.0,85,116,98.7,38.4,Discharged
+547,1979,41,3991,2025-01-27 10:09:47.533000+00:00,5,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, over the past week, with nasal congestion only",86.3,89,135,99.1,36.7,Discharged
+548,1759,4,1204,2025-01-09 04:05:37.683000+00:00,3,SYN-ICD10-S51.8,"Superficial forearm laceration, onset 1 hour ago, without active arterial bleeding",58.3,103,135,98.0,37.0,Discharged
+549,374,16,1366,2025-01-10 05:53:33.224000+00:00,2,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, worsening since noon, with nausea and tenderness",9.2,123,128,97.7,37.0,Discharged
+550,1392,40,1790,2025-01-12 23:42:23.565000+00:00,3,SYN-ICD10-S51.8,"Minor clean skin cut on arm, for 2 hours, without active arterial bleeding",86.4,103,120,96.8,36.6,Discharged
+551,1433,21,2071,2025-01-14 17:34:00.798000+00:00,1,SYN-ICD10-I21.9,"Acute crushing chest pain, worsening rapidly, with cold sweats and pallor",1.8,146,80,94.9,37.2,Admitted to ICU
+552,1158,36,3236,2025-01-22 09:26:14.853000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, since early morning, with dysuria and urgency",61.1,85,127,96.7,37.0,Discharged
+553,455,26,676,2025-01-05 13:25:36.416000+00:00,2,SYN-ICD10-J18.9,"Persistent fever and productive cough, since yesterday evening, with mild wheezing",14.8,107,97,96.9,38.0,Admitted to Ward
+554,1773,9,509,2025-01-04 11:43:29.416000+00:00,2,SYN-ICD10-I20.0,"Central chest tightness, onset 1 hour ago, radiating to left shoulder",17.3,109,123,96.5,36.8,Admitted to ICU
+555,560,17,567,2025-01-04 19:14:21.532000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, onset after meal, without guarding",52.6,104,119,97.8,36.3,Admitted to Ward
+556,274,34,1634,2025-01-11 20:04:32.535000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, for 2 days, with mild lateral swelling",81.3,81,130,98.9,37.1,Discharged
+557,2426,20,370,2025-01-03 10:27:35.755000+00:00,4,SYN-ICD10-J18.9,"Suspected community pneumonia, worsening over 24 hours, with pleuritic chest discomfort",89.1,75,133,98.6,39.4,Discharged
+558,2412,10,2960,2025-01-20 21:43:13.500000+00:00,2,SYN-ICD10-I20.0,"Substernal chest pressure, onset 1 hour ago, with mild diaphoresis",14.2,111,117,96.6,37.2,Admitted to Ward
+559,163,48,848,2025-01-06 13:42:26.586000+00:00,3,SYN-ICD10-S51.8,"Minor clean skin cut on arm, onset 1 hour ago, without active arterial bleeding",102.7,97,94,97.5,36.6,Discharged
+560,278,19,2469,2025-01-17 15:02:46.255000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, worsening over 24 hours, with mild wheezing",52.9,98,117,94.0,39.1,Admitted to Ward
+561,85,42,1992,2025-01-14 07:08:16.708000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, without guarding",62.9,94,135,96.8,37.0,Discharged
+562,2402,48,2348,2025-01-16 15:49:32.011000+00:00,2,SYN-ICD10-A41.9,"Chills and acute confusion, acute onset today, with generalized weakness",12.1,109,137,97.0,39.0,Transferred
+563,2923,13,1813,2025-01-13 06:44:31.266000+00:00,5,SYN-ICD10-Z76.0,"Routine medication refill request, over the past week, normal baseline status",81.5,79,118,99.6,36.7,Discharged
+564,178,50,550,2025-01-04 10:05:20.720000+00:00,3,SYN-ICD10-N23,"Sharp unilateral flank pain, since early morning, with nausea",53.7,92,104,99.0,36.7,Discharged
+565,1691,26,2326,2025-01-16 14:41:30.430000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, for 2 hours, without active arterial bleeding",69.9,86,121,98.6,36.8,Discharged
+566,3523,43,593,2025-01-04 23:39:48.558000+00:00,5,SYN-ICD10-L23.9,"Minor allergic skin reaction, since 3 days ago, without fever or dyspnea",95.1,79,142,98.4,37.3,Discharged
+567,344,17,2117,2025-01-15 06:48:12.137000+00:00,1,SYN-ICD10-I20.0,"Central chest tightness, progressive over 2 hours, with mild diaphoresis",0.8,95,123,94.6,37.2,Admitted to ICU
+568,1148,2,3952,2025-01-27 10:16:38.027000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, for 2 days, with mild wheezing",110.2,102,125,95.8,38.4,Discharged
+569,1785,38,1038,2025-01-07 20:16:11.730000+00:00,3,SYN-ICD10-L03.9,"Expanding lower-leg erythema, worsening over 2 days, with local erythema and warmth",55.1,109,119,97.9,38.2,Discharged
+570,263,32,2982,2025-01-20 19:01:28.556000+00:00,4,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, for 5 days, with nasal congestion only",96.2,84,135,98.5,36.6,Discharged
+571,3244,13,2563,2025-01-18 06:24:13.970000+00:00,4,SYN-ICD10-S51.8,"Shallow forearm wound, after kitchen cut today, without active arterial bleeding",69.6,68,127,98.7,37.0,Discharged
+572,2275,16,716,2025-01-05 16:29:30.401000+00:00,5,SYN-ICD10-L23.9,"Mild localized contact rash, for 4 days, without fever or dyspnea",107.4,73,131,98.6,36.7,Discharged
+573,3623,41,191,2025-01-02 00:33:33.266000+00:00,5,SYN-ICD10-Z76.0,"Chronic refill request at ED, chronic maintenance course, ambulatory and comfortable",72.6,87,140,97.5,37.2,Discharged
+574,3561,5,2405,2025-01-17 04:32:15.913000+00:00,3,SYN-ICD10-S51.8,"Superficial forearm laceration, for 2 hours, without active arterial bleeding",64.4,81,123,96.6,36.4,Discharged
+575,816,44,2394,2025-01-16 21:48:47.871000+00:00,2,SYN-ICD10-A41.9,"Chills and acute confusion, acute onset today, with persistent chills",11.3,118,118,97.1,38.7,Transferred
+576,66,24,3924,2025-01-27 05:50:49.334000+00:00,3,SYN-ICD10-S51.8,"Minor clean skin cut on arm, onset 1 hour ago, requiring wound irrigation and sutures",61.2,82,136,97.6,37.2,Discharged
+577,3904,24,2724,2025-01-19 04:11:06.788000+00:00,4,SYN-ICD10-L03.9,"Localized skin cellulitis, worsening over 2 days, requiring antibiotic review",70.8,92,131,99.0,38.3,Discharged
+578,3896,26,4476,2025-01-30 18:54:18.520000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, for 2 days, with mild wheezing",79.2,109,124,96.4,38.0,Discharged
+579,118,43,2893,2025-01-20 02:18:14.950000+00:00,2,SYN-ICD10-A41.9,"Chills and acute confusion, acute onset today, with generalized weakness",20.5,125,120,95.6,38.6,Admitted to ICU
+580,255,4,2404,2025-01-17 00:24:06.703000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, onset after meal, without guarding",123.6,86,128,98.0,36.4,Discharged
+581,478,16,1716,2025-01-12 10:20:10.259000+00:00,2,SYN-ICD10-J96.0,"Severe respiratory distress, post-collapse in EMS, requiring immediate airway support",16.4,101,119,86.7,37.0,Admitted to Ward
+582,2181,26,1476,2025-01-10 20:34:46.086000+00:00,2,SYN-ICD10-I20.0,"Central chest tightness, onset 1 hour ago, radiating to left shoulder",15.4,99,134,96.3,37.1,Admitted to Ward
+583,2266,31,1281,2025-01-09 10:58:03.081000+00:00,3,SYN-ICD10-S51.8,"Minor clean skin cut on arm, after kitchen cut today, without active arterial bleeding",66.1,89,124,98.7,36.5,Discharged
+584,3377,36,886,2025-01-06 23:26:54.201000+00:00,5,SYN-ICD10-J30.1,"Seasonal sneezing and rhinorrhea, over the past week, ambulatory and stable",88.1,93,150,98.2,37.1,Discharged
+585,529,33,3283,2025-01-22 16:12:03.134000+00:00,2,SYN-ICD10-N23,"Sharp unilateral flank pain, for 6 hours, with nausea",14.4,102,133,96.4,37.2,Admitted to Ward
+586,1203,1,3301,2025-01-23 06:26:48.250000+00:00,4,SYN-ICD10-N23,"Acute renal colic symptoms, for 6 hours, with dysuria and urgency",60.7,104,142,97.9,36.7,Discharged
+587,3830,21,371,2025-01-03 15:34:34.550000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, for 8 hours, with nausea and tenderness",43.3,91,132,97.5,36.9,Discharged
+588,540,46,2296,2025-01-16 00:48:37.705000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, after slip on stairs 2 hours ago, with localized wrist swelling",53.3,91,132,97.6,37.0,Discharged
+589,4030,28,2628,2025-01-18 14:05:18.691000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, for 2 days, with mild wheezing",66.7,92,128,97.8,38.1,Discharged
+590,4824,1,651,2025-01-05 11:51:50.900000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, after minor household slip, with mild lateral swelling",87.2,89,137,97.2,36.6,Discharged
+591,499,24,4374,2025-01-30 00:57:18.003000+00:00,3,SYN-ICD10-S51.8,"Shallow forearm wound, after kitchen cut today, requiring wound irrigation and sutures",67.8,84,118,99.1,36.3,Discharged
+592,193,49,2049,2025-01-14 12:21:21.636000+00:00,4,SYN-ICD10-J30.1,"Seasonal sneezing and rhinorrhea, since 3 days ago, with nasal congestion only",74.8,73,105,100.0,36.7,Discharged
+593,686,42,3042,2025-01-21 02:10:57.869000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, after minor household slip, ambulatory with mild limp",74.0,74,143,97.8,36.6,Discharged
+594,4494,43,993,2025-01-07 09:18:19.245000+00:00,3,SYN-ICD10-L03.9,"Localized skin cellulitis, since yesterday, requiring antibiotic review",61.9,92,116,95.6,38.4,Discharged
+595,3289,33,433,2025-01-03 22:09:54.227000+00:00,4,SYN-ICD10-S51.8,"Shallow forearm wound, for 2 hours, requiring wound irrigation and sutures",60.2,70,146,98.6,37.3,Discharged
+596,364,7,2757,2025-01-19 13:28:14.587000+00:00,5,SYN-ICD10-S93.4,"Localized ankle sprain, for 2 days, with mild lateral swelling",99.8,94,123,97.4,37.0,Discharged
+597,4075,21,2521,2025-01-17 17:04:04.203000+00:00,3,SYN-ICD10-L03.9,"Expanding lower-leg erythema, started 3 days ago, requiring antibiotic review",60.2,102,106,97.2,37.8,Discharged
+598,63,16,1416,2025-01-10 12:19:54.328000+00:00,3,SYN-ICD10-S51.8,"Shallow forearm wound, for 2 hours, without active arterial bleeding",65.5,92,120,96.4,36.8,Discharged
+599,2064,6,1606,2025-01-11 17:22:35.645000+00:00,3,SYN-ICD10-I20.0,"Central chest tightness, intermittent since last night, with mild diaphoresis",59.8,94,123,94.6,36.7,Discharged
+600,4896,7,1007,2025-01-07 16:13:15.161000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, after kitchen cut today, without active arterial bleeding",74.9,85,128,97.6,37.1,Discharged
+601,4682,34,4084,2025-01-28 02:54:09.202000+00:00,2,SYN-ICD10-I63.9,"Acute focal neurological deficit, onset 45 min ago, with slurred speech and weakness",16.4,108,144,96.1,37.0,Admitted to Ward
+602,4947,23,3273,2025-01-22 20:01:18.885000+00:00,4,SYN-ICD10-L03.9,"Localized skin cellulitis, worsening over 2 days, requiring antibiotic review",66.3,100,132,99.2,37.5,Discharged
+603,78,49,2699,2025-01-18 20:19:19.785000+00:00,2,SYN-ICD10-J96.0,"Severe respiratory distress, worsening over 30 min, requiring immediate airway support",13.9,119,139,87.8,36.5,Admitted to Ward
+604,26,32,1332,2025-01-09 21:54:47.535000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, for 8 hours, without guarding",56.9,93,135,98.8,36.4,Admitted to Ward
+605,2135,17,1917,2025-01-13 16:02:09.618000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, onset 3 hours ago, with localized wrist swelling",78.7,83,141,96.4,36.8,Discharged
+606,4112,18,3618,2025-01-25 05:10:23.387000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, onset 1 hour ago, requiring wound irrigation and sutures",64.2,79,130,98.3,36.5,Discharged
+607,4553,41,4291,2025-01-29 12:11:50.318000+00:00,4,SYN-ICD10-J18.9,"Suspected community pneumonia, since yesterday evening, with pleuritic chest discomfort",97.0,101,127,98.7,39.1,Discharged
+608,437,24,774,2025-01-06 00:53:44.483000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, over the past week, normal baseline status",93.2,83,123,98.5,36.6,Discharged
+609,176,43,1593,2025-01-11 14:18:42.379000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, for 2 days, ambulatory with mild limp",97.3,85,132,98.6,36.7,Discharged
+610,81,28,3928,2025-01-27 06:18:18.907000+00:00,1,SYN-ICD10-A41.9,"Chills and acute confusion, started 6 hours ago, with persistent chills",2.4,133,114,95.9,40.0,Admitted to ICU
+611,68,3,2753,2025-01-19 12:42:47.110000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, for 2 days, with mild wheezing",57.3,117,124,96.1,38.8,Discharged
+612,4141,16,3866,2025-01-26 20:17:36.247000+00:00,1,SYN-ICD10-J96.0,"Labored breathing post-collapse, worsening over 30 min, with marked air hunger",4.8,104,102,76.6,36.8,Transferred
+613,405,21,3871,2025-01-26 16:03:47.749000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, for 2 days, with mild wheezing",69.5,97,135,97.9,38.6,Discharged
+614,2092,29,3129,2025-01-21 16:09:28.805000+00:00,3,SYN-ICD10-A41.9,"Chills and acute confusion, worsening over 4 hours, with persistent chills",63.0,140,130,97.9,39.8,Left Without Being Seen
+615,3397,35,585,2025-01-04 19:29:20.943000+00:00,4,SYN-ICD10-L03.9,"Warm tender skin swelling, started 3 days ago, with local erythema and warmth",81.2,88,137,97.8,38.2,Discharged
+616,4754,32,882,2025-01-06 23:31:08.490000+00:00,5,SYN-ICD10-Z76.0,"Routine medication refill request, stable for 5 days, normal baseline status",115.2,86,114,98.8,37.0,Discharged
+617,2866,47,4247,2025-01-29 05:19:52.802000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, following sports fall, unable to flex wrist",57.4,89,106,97.1,37.0,Discharged
+618,187,25,1975,2025-01-14 07:27:39.486000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, over the past week, normal baseline status",83.2,87,133,97.4,36.7,Discharged
+619,326,39,3489,2025-01-24 00:21:12.229000+00:00,4,SYN-ICD10-L03.9,"Expanding lower-leg erythema, since yesterday, with local erythema and warmth",84.6,83,116,96.0,37.9,Discharged
+620,2508,9,2009,2025-01-14 09:21:12.418000+00:00,3,SYN-ICD10-L03.9,"Warm tender skin swelling, worsening over 2 days, requiring antibiotic review",62.2,81,130,96.8,37.5,Discharged
+621,3341,42,3592,2025-01-24 21:29:47.057000+00:00,2,SYN-ICD10-I63.9,"Sudden facial droop and weakness, onset 45 min ago, with slurred speech and weakness",17.3,103,173,96.0,36.9,Admitted to ICU
+622,2068,7,207,2025-01-02 08:19:28.953000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, for 2 days, with mild wheezing",51.1,90,137,98.4,38.7,Discharged
+623,4445,15,2465,2025-01-17 09:33:46.003000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, for 2 days, with pleuritic chest discomfort",73.8,98,102,98.3,38.9,Discharged
+624,312,48,2748,2025-01-19 04:46:10.128000+00:00,5,SYN-ICD10-Z76.0,"Routine medication refill request, over the past week, normal baseline status",84.6,88,155,98.4,36.6,Discharged
+625,4444,46,3846,2025-01-26 08:04:43.719000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, worsening since noon, with nausea and tenderness",66.6,92,119,98.3,37.0,Discharged
+626,4304,48,2448,2025-01-17 03:21:43.116000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, onset 1 hour ago, requiring wound irrigation and sutures",99.0,91,149,97.8,36.9,Discharged
+627,1609,31,1131,2025-01-08 10:07:49.782000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, since this afternoon, ambulatory with mild limp",76.6,76,137,99.3,36.0,Discharged
+628,307,40,540,2025-01-04 13:41:46.033000+00:00,5,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, for 5 days, ambulatory and stable",101.2,64,139,97.6,36.3,Discharged
+629,313,31,531,2025-01-04 08:06:10.297000+00:00,4,SYN-ICD10-L23.9,"Minor allergic skin reaction, for 4 days, without fever or dyspnea",92.9,82,121,97.3,36.2,Discharged
+630,4457,10,3060,2025-01-21 12:39:37.860000+00:00,2,SYN-ICD10-I20.0,"Central chest tightness, progressive over 2 hours, with mild diaphoresis",15.3,100,115,95.6,36.4,Admitted to Ward
+631,4056,19,3519,2025-01-24 08:38:34.364000+00:00,1,SYN-ICD10-J96.0,"Labored breathing post-collapse, worsening over 30 min, with marked air hunger",3.1,108,109,76.4,36.7,Admitted to ICU
+632,4549,13,3763,2025-01-26 06:24:20.640000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with mild wheezing",67.2,103,106,97.2,38.9,Admitted to Ward
+633,876,7,2607,2025-01-18 11:27:25.920000+00:00,2,SYN-ICD10-I63.9,"Acute focal neurological deficit, started 90 min ago, with slurred speech and weakness",18.2,98,188,96.3,36.7,Admitted to ICU
+634,387,27,1977,2025-01-14 02:24:13.757000+00:00,4,SYN-ICD10-J18.9,"Worsening dyspnea with fever, for 2 days, with pleuritic chest discomfort",82.4,92,129,97.6,39.6,Discharged
+635,1024,34,2234,2025-01-15 19:45:43.973000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, for 2 days, with mild lateral swelling",67.1,98,118,99.7,36.8,Discharged
+636,4977,2,2402,2025-01-17 07:12:22.457000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, chronic maintenance course, ambulatory and comfortable",90.6,79,127,98.2,36.8,Discharged
+637,199,49,3049,2025-01-21 04:11:17.066000+00:00,3,SYN-ICD10-A41.9,"Chills and acute confusion, started 6 hours ago, with persistent chills",54.3,128,138,98.0,39.6,Discharged
+638,2445,9,2109,2025-01-15 00:09:47.920000+00:00,2,SYN-ICD10-A41.9,"Chills and acute confusion, started 6 hours ago, with persistent chills",11.2,141,131,95.5,38.5,Admitted to Ward
+639,399,16,2566,2025-01-18 02:17:28.240000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, for 8 hours, with nausea and tenderness",62.8,103,109,98.1,36.8,Admitted to Ward
+640,311,49,3599,2025-01-24 22:31:50.236000+00:00,4,SYN-ICD10-N23,"Moderate right-flank colic pain, recurrent for 12 hours, with dysuria and urgency",84.1,93,116,97.1,36.9,Discharged
+641,3971,27,677,2025-01-05 10:21:35.725000+00:00,5,SYN-ICD10-J30.1,"Seasonal sneezing and rhinorrhea, since 3 days ago, with nasal congestion only",73.1,82,110,99.0,36.8,Discharged
+642,451,4,2904,2025-01-20 08:14:12.352000+00:00,2,SYN-ICD10-I21.9,"Acute crushing chest pain, worsening rapidly, with severe shortness of breath",12.5,119,92,96.9,36.7,Admitted to ICU
+643,4349,13,2663,2025-01-18 21:13:55.229000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, worsening over 24 hours, with pleuritic chest discomfort",49.7,97,136,95.8,38.3,Discharged
+644,2755,26,2226,2025-01-15 20:18:18.487000+00:00,4,SYN-ICD10-S52.5,"Post-fall wrist deformity, after slip on stairs 2 hours ago, with localized wrist swelling",73.4,96,125,99.5,37.0,Discharged
+645,138,33,33,2025-01-01 04:20:50.222000+00:00,5,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, since 3 days ago, ambulatory and stable",74.9,86,128,97.9,37.0,Discharged
+646,4589,40,1790,2025-01-12 21:42:31.582000+00:00,5,SYN-ICD10-J30.1,"Persistent nasal congestion, since 3 days ago, ambulatory and stable",98.0,72,141,98.8,36.7,Discharged
+647,396,33,3633,2025-01-25 02:07:28.407000+00:00,1,SYN-ICD10-J96.0,"Labored breathing post-collapse, acute onset 20 min ago, requiring immediate airway support",2.2,108,101,80.6,36.9,Admitted to ICU
+648,92,39,2289,2025-01-16 04:47:29.738000+00:00,5,SYN-ICD10-S93.4,"Twisted lateral ankle pain, for 2 days, ambulatory with mild limp",85.0,72,120,99.3,36.5,Discharged
+649,1,36,1836,2025-01-13 07:39:24.014000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, chronic maintenance course, ambulatory and comfortable",87.2,89,141,98.3,36.3,Discharged
+650,2818,10,1810,2025-01-13 02:10:36.015000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, since early morning, with dysuria and urgency",65.4,85,139,97.8,37.2,Discharged
+651,98,29,2279,2025-01-16 03:21:57.164000+00:00,4,SYN-ICD10-L03.9,"Expanding lower-leg erythema, since yesterday, requiring antibiotic review",62.3,86,137,98.2,37.5,Discharged
+652,68,36,3486,2025-01-24 04:32:15.395000+00:00,3,SYN-ICD10-L03.9,"Localized skin cellulitis, started 3 days ago, requiring antibiotic review",51.8,100,101,97.5,37.9,Discharged
+653,3736,32,532,2025-01-04 11:19:46.731000+00:00,5,SYN-ICD10-Z76.0,"Routine medication refill request, chronic maintenance course, normal baseline status",99.7,71,136,97.1,36.8,Discharged
+654,53,10,1210,2025-01-09 00:59:59.225000+00:00,3,SYN-ICD10-L03.9,"Localized skin cellulitis, worsening over 2 days, requiring antibiotic review",45.6,96,116,97.3,37.8,Discharged
+655,2229,48,498,2025-01-04 01:26:41.194000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, after kitchen cut today, requiring wound irrigation and sutures",68.8,80,119,99.3,36.9,Discharged
+656,147,48,1948,2025-01-13 23:41:54.574000+00:00,3,SYN-ICD10-A41.9,"High-grade fever with rigors, worsening over 4 hours, with persistent chills",68.5,141,130,96.9,38.6,Admitted to Ward
+657,2202,44,3144,2025-01-21 23:02:31.516000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, for 2 days, with mild lateral swelling",80.2,82,129,98.0,36.5,Discharged
+658,1156,16,1966,2025-01-14 00:11:12.890000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, for 2 days, with mild lateral swelling",88.6,98,103,99.5,36.7,Discharged
+659,469,9,2509,2025-01-17 21:49:33.548000+00:00,2,SYN-ICD10-J18.9,"Persistent fever and productive cough, since yesterday evening, with mild wheezing",15.3,103,121,95.8,39.4,Admitted to Ward
+660,2807,28,2228,2025-01-15 20:46:55.444000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, following sports fall, unable to flex wrist",63.4,106,118,96.3,36.5,Discharged
+661,908,39,4489,2025-01-30 21:46:25.764000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, after kitchen cut today, requiring wound irrigation and sutures",96.4,95,127,97.0,36.5,Discharged
+662,231,48,698,2025-01-05 08:33:25.635000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, onset after meal, without guarding",62.2,99,115,97.9,36.9,Discharged
+663,242,41,1541,2025-01-11 04:22:28.398000+00:00,5,SYN-ICD10-L23.9,"Itchy erythematous skin patch, over the past week, no acute distress",91.2,71,123,98.4,36.4,Discharged
+664,1275,35,3085,2025-01-21 13:17:23.154000+00:00,4,SYN-ICD10-J18.9,"Worsening dyspnea with fever, worsening over 24 hours, with pleuritic chest discomfort",74.6,97,101,99.2,38.0,Discharged
+665,3700,14,914,2025-01-07 05:06:39.118000+00:00,2,SYN-ICD10-I20.0,"Central chest tightness, progressive over 2 hours, radiating to left shoulder",25.0,108,95,95.8,36.5,Admitted to ICU
+666,2058,29,1479,2025-01-10 21:24:24.018000+00:00,4,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with pleuritic chest discomfort",116.0,90,117,98.9,38.7,Discharged
+667,1785,38,188,2025-01-02 02:18:11.825000+00:00,4,SYN-ICD10-L03.9,"Localized skin cellulitis, started 3 days ago, requiring antibiotic review",73.1,90,139,98.8,38.2,Discharged
+668,57,35,2935,2025-01-20 14:45:47.446000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, since yesterday evening, with mild wheezing",83.3,,111,97.3,39.2,Discharged
+669,609,7,2857,2025-01-20 02:11:15.033000+00:00,4,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, worsening since noon, with nausea and tenderness",78.8,62,132,97.5,36.6,Discharged
+670,3690,33,1583,2025-01-11 10:27:10.689000+00:00,5,SYN-ICD10-Z76.0,"Routine medication refill request, stable for 5 days, normal baseline status",73.9,65,149,98.5,36.8,Discharged
+671,2111,41,2091,2025-01-14 19:26:04.608000+00:00,2,SYN-ICD10-N23,"Sharp unilateral flank pain, since early morning, with dysuria and urgency",13.1,96,151,97.1,37.0,Discharged
+672,2750,48,1048,2025-01-07 19:15:57.479000+00:00,3,SYN-ICD10-L03.9,"Expanding lower-leg erythema, started 3 days ago, with local erythema and warmth",47.5,77,145,98.1,37.5,Discharged
+673,437,24,4124,2025-01-28 15:39:31.859000+00:00,4,SYN-ICD10-S52.5,"Suspected closed wrist fracture, onset 3 hours ago, unable to flex wrist",107.8,90,139,99.6,36.9,Discharged
+674,681,4,904,2025-01-07 03:42:56.241000+00:00,2,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, worsening since noon, without guarding",12.5,99,123,94.0,37.0,Admitted to Ward
+675,2450,16,4316,2025-01-29 23:18:47.753000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, since yesterday evening, with mild wheezing",75.3,100,124,97.4,38.4,Admitted to Ward
+676,1089,15,1115,2025-01-08 11:23:35.662000+00:00,5,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, since 3 days ago, with nasal congestion only",82.6,79,138,99.4,36.9,Discharged
+677,203,41,2491,2025-01-17 11:56:18.763000+00:00,2,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, onset after meal, with nausea and tenderness",13.9,93,116,97.8,36.5,Discharged
+678,377,2,3252,2025-01-22 23:25:59.381000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, over the past week, ambulatory and comfortable",90.0,80,153,98.0,36.5,Discharged
+679,4453,2,2,2025-01-01 04:49:10.779000+00:00,4,SYN-ICD10-L03.9,"Expanding lower-leg erythema, worsening over 2 days, with local erythema and warmth",72.3,95,148,98.5,38.2,Discharged
+680,136,33,3183,2025-01-22 02:40:44.383000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, over the past week, normal baseline status",109.4,76,133,99.0,36.5,Discharged
+681,2527,24,174,2025-01-02 00:29:40.058000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, following sports fall, with localized wrist swelling",51.1,93,107,97.9,36.6,Discharged
+682,4310,11,2561,2025-01-18 00:48:41.740000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, since this afternoon, ambulatory with mild limp",86.9,76,117,97.7,37.0,Discharged
+683,1944,2,1152,2025-01-08 22:13:03.655000+00:00,1,SYN-ICD10-I20.0,"Exertional chest discomfort, onset 1 hour ago, with mild diaphoresis",1.4,87,111,94.6,37.3,Transferred
+684,4769,31,3181,2025-01-22 01:31:13.926000+00:00,5,SYN-ICD10-Z76.0,"Chronic refill request at ED, over the past week, normal baseline status",76.9,70,157,97.9,36.7,Discharged
+685,3091,10,2960,2025-01-20 18:28:25.298000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, since this afternoon, with mild lateral swelling",75.3,97,133,97.7,36.9,Discharged
+686,2879,22,1522,2025-01-11 03:12:18.850000+00:00,1,SYN-ICD10-A41.9,"High-grade fever with rigors, acute onset today, with generalized weakness",4.4,137,117,94.0,39.2,Transferred
+687,286,40,4290,2025-01-29 14:09:59.739000+00:00,5,SYN-ICD10-S93.4,"Twisted lateral ankle pain, after minor household slip, with mild lateral swelling",88.2,78,152,97.2,36.1,Discharged
+688,982,2,2702,2025-01-19 06:32:54.216000+00:00,3,SYN-ICD10-L03.9,"Expanding lower-leg erythema, worsening over 2 days, with local erythema and warmth",63.9,106,116,97.1,37.8,Discharged
+689,4995,30,4180,2025-01-28 19:14:51.976000+00:00,2,SYN-ICD10-A41.9,"Chills and acute confusion, worsening over 4 hours, with generalized weakness",14.4,125,138,96.8,38.2,Admitted to ICU
+690,495,4,1004,2025-01-07 20:30:50.782000+00:00,3,SYN-ICD10-L03.9,"Warm tender skin swelling, worsening over 2 days, requiring antibiotic review",62.4,104,95,97.4,37.5,Discharged
+691,3787,28,28,2025-01-01 03:53:32.898000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, after minor household slip, ambulatory with mild limp",57.8,95,135,100.0,36.4,Discharged
+692,138,50,3600,2025-01-24 19:40:26.833000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, following sports fall, unable to flex wrist",71.6,81,114,99.0,36.4,Discharged
+693,2907,13,1513,2025-01-11 03:35:32.052000+00:00,5,SYN-ICD10-L23.9,"Mild localized contact rash, over the past week, no acute distress",87.4,88,128,99.8,36.9,Discharged
+694,2494,14,3864,2025-01-26 19:37:00.978000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, worsening since noon, without guarding",58.6,88,116,97.5,37.1,Discharged
+695,4923,34,3384,2025-01-23 11:40:29.163000+00:00,2,SYN-ICD10-J18.9,"Persistent fever and productive cough, worsening over 24 hours, with mild wheezing",10.8,103,115,95.8,39.0,Admitted to Ward
+696,178,30,3930,2025-01-27 05:09:50.349000+00:00,4,SYN-ICD10-S51.8,"Shallow forearm wound, for 2 hours, requiring wound irrigation and sutures",68.5,102,150,97.7,36.5,Discharged
+697,2073,22,1972,2025-01-14 02:39:30.701000+00:00,4,SYN-ICD10-L23.9,"Mild localized contact rash, over the past week, no acute distress",75.0,79,119,98.9,36.5,Discharged
+698,4270,46,4446,2025-01-30 08:25:44.663000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, onset 3 hours ago, unable to flex wrist",53.1,105,113,95.9,37.1,Admitted to Ward
+699,2222,6,1456,2025-01-10 16:42:33.901000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, for 2 days, with pleuritic chest discomfort",59.4,90,118,96.1,37.9,Discharged
+700,3415,29,3879,2025-01-26 23:34:19.554000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with pleuritic chest discomfort",71.4,124,124,96.8,38.9,Discharged
+701,3076,37,2587,2025-01-18 00:47:41.402000+00:00,4,SYN-ICD10-L03.9,"Expanding lower-leg erythema, since yesterday, requiring antibiotic review",88.1,88,141,98.0,37.7,Discharged
+702,4684,37,1087,2025-01-08 00:38:42.198000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, after minor household slip, ambulatory with mild limp",74.8,114,136,97.5,36.6,Discharged
+703,2060,13,2613,2025-01-18 15:19:40.296000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, recurrent for 12 hours, with dysuria and urgency",57.7,82,123,97.5,36.2,Admitted to Ward
+704,182,44,694,2025-01-05 12:47:48.200000+00:00,3,SYN-ICD10-L03.9,"Localized skin cellulitis, since yesterday, requiring antibiotic review",48.4,107,103,97.2,37.5,Discharged
+705,847,34,2434,2025-01-17 05:02:45.711000+00:00,4,SYN-ICD10-S51.8,"Shallow forearm wound, for 2 hours, without active arterial bleeding",135.0,87,139,99.6,36.5,Discharged
+706,4463,10,1560,2025-01-11 08:12:25.873000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, for 8 hours, without guarding",60.5,97,130,98.4,36.6,Discharged
+707,4677,28,1678,2025-01-12 04:48:24.099000+00:00,4,SYN-ICD10-L03.9,"Expanding lower-leg erythema, started 3 days ago, requiring antibiotic review",95.1,75,141,99.5,37.4,Discharged
+708,3839,26,3226,2025-01-22 15:47:24.548000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, for 8 hours, without guarding",63.8,106,127,97.0,36.5,Discharged
+709,3657,28,4128,2025-01-28 15:00:45.767000+00:00,1,SYN-ICD10-I20.0,"Exertional chest discomfort, intermittent since last night, radiating to left shoulder",1.7,106,119,93.9,36.8,Admitted to ICU
+710,315,45,4345,2025-01-29 22:09:17.582000+00:00,3,SYN-ICD10-L03.9,"Expanding lower-leg erythema, worsening over 2 days, requiring antibiotic review",49.9,94,118,98.1,37.5,Discharged
+711,779,19,2119,2025-01-15 07:15:48.487000+00:00,4,SYN-ICD10-L03.9,"Warm tender skin swelling, since yesterday, requiring antibiotic review",80.8,88,121,100.0,37.6,Discharged
+712,4671,17,3567,2025-01-24 20:36:22.460000+00:00,3,SYN-ICD10-S51.8,"Superficial forearm laceration, onset 1 hour ago, requiring wound irrigation and sutures",53.9,100,119,97.2,37.5,Discharged
+713,505,20,170,2025-01-02 07:52:14.070000+00:00,4,SYN-ICD10-S52.5,"Acute distal radius pain, after slip on stairs 2 hours ago, unable to flex wrist",83.3,84,145,98.4,37.0,Discharged
+714,3510,34,3734,2025-01-25 17:49:20.377000+00:00,1,SYN-ICD10-J96.0,"Severe respiratory distress, post-collapse in EMS, requiring immediate airway support",0.7,96,114,79.9,37.1,Transferred
+715,1336,47,1047,2025-01-07 16:43:18.434000+00:00,4,SYN-ICD10-S52.5,"Post-fall wrist deformity, after slip on stairs 2 hours ago, unable to flex wrist",74.3,90,144,98.2,36.7,Discharged
+716,1090,20,3820,2025-01-26 14:30:47.134000+00:00,5,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, for 5 days, with nasal congestion only",99.9,77,136,99.7,36.7,Discharged
+717,727,9,2309,2025-01-16 11:03:56.149000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, worsening over 24 hours, with pleuritic chest discomfort",79.9,95,96,97.6,38.7,Admitted to Ward
+718,4804,6,3456,2025-01-24 01:23:53.503000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, onset 1 hour ago, without active arterial bleeding",78.9,86,110,98.2,37.5,Discharged
+719,3160,38,2888,2025-01-20 04:03:30.821000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, after minor household slip, ambulatory with mild limp",125.7,76,137,98.1,37.0,Discharged
+720,392,9,2359,2025-01-16 16:36:29.681000+00:00,4,SYN-ICD10-J18.9,"Worsening dyspnea with fever, for 2 days, with pleuritic chest discomfort",80.9,85,118,99.0,39.3,Discharged
+721,2213,6,2606,2025-01-18 12:37:02.276000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, for 2 days, with mild lateral swelling",75.1,101,118,98.7,37.0,Discharged
+722,49,3,1203,2025-01-09 07:43:14.429000+00:00,1,SYN-ICD10-A41.9,"Chills and acute confusion, acute onset today, with generalized weakness",4.1,125,118,95.0,38.7,Transferred
+723,1269,41,1941,2025-01-13 16:17:45.028000+00:00,2,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, onset after meal, without guarding",16.6,114,148,97.5,36.8,Admitted to ICU
+724,1869,44,1044,2025-01-07 21:54:31.385000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with pleuritic chest discomfort",74.1,96,115,97.7,39.4,Left Without Being Seen
+725,716,30,1430,2025-01-10 14:12:29.165000+00:00,2,SYN-ICD10-I20.0,"Substernal chest pressure, progressive over 2 hours, with mild diaphoresis",21.3,111,145,96.1,37.0,Transferred
+726,2978,41,491,2025-01-04 04:09:57.109000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with pleuritic chest discomfort",68.6,105,122,96.7,39.3,Discharged
+727,2473,21,1621,2025-01-11 18:46:16.494000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, following sports fall, with localized wrist swelling",66.0,97,107,97.5,36.5,Discharged
+728,72,42,2292,2025-01-16 00:54:12.544000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, for 6 hours, with dysuria and urgency",84.0,103,103,98.5,36.5,Discharged
+729,567,47,1147,2025-01-08 12:21:40.346000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, onset 3 hours ago, unable to flex wrist",70.4,95,128,97.6,37.1,Discharged
+730,994,21,1821,2025-01-13 01:15:23.775000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, worsening since noon, with nausea and tenderness",76.5,84,118,97.3,37.0,Transferred
+731,30,6,3506,2025-01-24 15:37:47.115000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, with nausea and tenderness",72.7,94,121,98.1,36.9,Discharged
+732,1872,11,2411,2025-01-17 04:19:21.965000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, onset 1 hour ago, requiring wound irrigation and sutures",74.1,95,119,98.1,36.5,Discharged
+733,3112,13,1963,2025-01-14 00:34:16.573000+00:00,4,SYN-ICD10-L23.9,"Itchy erythematous skin patch, over the past week, without fever or dyspnea",86.1,95,120,98.6,36.8,Discharged
+734,369,49,4249,2025-01-29 00:39:39.616000+00:00,1,SYN-ICD10-I20.0,"Exertional chest discomfort, onset 1 hour ago, radiating to left shoulder",0.9,117,102,95.4,36.8,Admitted to ICU
+735,303,27,877,2025-01-06 22:03:46.045000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, for 6 hours, with dysuria and urgency",67.8,77,133,97.6,36.3,Discharged
+736,3242,49,3849,2025-01-26 09:37:35.101000+00:00,1,SYN-ICD10-I21.9,"Acute crushing chest pain, acute onset at home, with cold sweats and pallor",2.6,119,84,95.3,36.8,Admitted to ICU
+737,153,27,4227,2025-01-29 02:38:14.732000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, since yesterday evening, with pleuritic chest discomfort",67.7,93,120,97.8,39.4,Admitted to Ward
+738,119,2,3352,2025-01-23 10:54:50.786000+00:00,1,SYN-ICD10-A41.9,"Chills and acute confusion, acute onset today, with generalized weakness",0.8,142,128,95.7,39.6,Transferred
+739,2397,24,124,2025-01-01 21:55:42.321000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, for 8 hours, with nausea and tenderness",52.8,97,110,97.3,36.6,Discharged
+740,2223,5,3905,2025-01-27 04:18:04.324000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, since yesterday evening, with mild wheezing",79.4,88,112,97.5,39.4,Discharged
+741,4714,9,3509,2025-01-24 11:47:45.553000+00:00,4,SYN-ICD10-L03.9,"Localized skin cellulitis, worsening over 2 days, with local erythema and warmth",78.4,79,122,98.2,38.1,Discharged
+742,4348,13,313,2025-01-03 02:49:50.742000+00:00,4,SYN-ICD10-L23.9,"Minor allergic skin reaction, over the past week, no acute distress",66.2,73,107,98.9,36.7,Discharged
+743,293,10,210,2025-01-02 15:32:22.964000+00:00,4,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with pleuritic chest discomfort",55.3,77,146,99.5,38.6,Discharged
+744,3049,7,1107,2025-01-08 13:59:24.843000+00:00,1,SYN-ICD10-I21.9,"Acute crushing chest pain, worsening rapidly, with cold sweats and pallor",2.8,121,84,93.7,36.7,Admitted to ICU
+745,4917,15,415,2025-01-03 18:41:24.833000+00:00,2,SYN-ICD10-J18.9,"Suspected community pneumonia, for 2 days, with mild wheezing",8.0,107,124,96.1,38.8,Discharged
+746,385,13,2763,2025-01-19 08:51:56.432000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, onset after meal, without guarding",63.0,103,110,96.8,36.7,Discharged
+747,4660,19,2169,2025-01-15 13:03:11.947000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, after kitchen cut today, requiring wound irrigation and sutures",66.2,90,124,97.5,37.1,Discharged
+748,2343,1,801,2025-01-06 12:05:42.218000+00:00,5,SYN-ICD10-S93.4,"Twisted lateral ankle pain, since this afternoon, with mild lateral swelling",80.6,97,128,97.9,36.6,Discharged
+749,330,35,1235,2025-01-09 00:34:49.600000+00:00,5,SYN-ICD10-L23.9,"Minor allergic skin reaction, since 3 days ago, without fever or dyspnea",90.1,79,137,97.2,36.6,Discharged
+750,1352,42,1792,2025-01-12 19:01:08.924000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, onset after meal, without guarding",58.7,85,126,96.3,37.3,Discharged
+751,2872,42,1142,2025-01-08 14:52:52.769000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, for 8 hours, with nausea and tenderness",60.4,86,132,98.3,36.7,Discharged
+752,1097,41,2941,2025-01-20 08:09:47.832000+00:00,4,SYN-ICD10-S52.5,"Suspected closed wrist fracture, after slip on stairs 2 hours ago, unable to flex wrist",69.6,69,110,99.3,36.8,Discharged
+753,157,24,1624,2025-01-11 16:57:41.783000+00:00,2,SYN-ICD10-A41.9,"Chills and acute confusion, acute onset today, with generalized weakness",25.0,142,123,96.0,39.6,Admitted to Ward
+754,1077,18,768,2025-01-06 01:30:50.515000+00:00,4,SYN-ICD10-J18.9,"Suspected community pneumonia, since yesterday evening, with pleuritic chest discomfort",110.0,90,142,98.2,39.2,Discharged
+755,131,9,1709,2025-01-12 11:33:19.363000+00:00,2,SYN-ICD10-I21.9,"Severe retrosternal pain, acute onset at home, with cold sweats and pallor",11.4,122,85,96.2,37.8,Admitted to ICU
+756,980,45,3895,2025-01-26 23:32:44.370000+00:00,2,SYN-ICD10-I20.0,"Exertional chest discomfort, progressive over 2 hours, with mild diaphoresis",8.6,105,137,97.4,37.3,Admitted to ICU
+757,71,10,3910,2025-01-27 06:36:34.544000+00:00,5,SYN-ICD10-L23.9,"Minor allergic skin reaction, over the past week, no acute distress",84.4,88,117,99.4,37.5,Discharged
+758,4945,24,224,2025-01-02 09:54:59.067000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, for 2 days, with mild lateral swelling",60.2,79,104,99.7,37.1,Discharged
+759,1046,13,763,2025-01-06 01:12:58.731000+00:00,3,SYN-ICD10-L03.9,"Localized skin cellulitis, started 3 days ago, with local erythema and warmth",62.6,98,120,98.2,37.7,Discharged
+760,2566,7,807,2025-01-06 14:41:50.569000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, since early morning, with nausea",56.7,82,133,96.9,36.6,Discharged
+761,93,32,2832,2025-01-19 20:12:55.015000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, for 8 hours, with nausea and tenderness",64.9,98,122,97.1,36.0,Discharged
+762,661,36,3836,2025-01-26 11:49:55.376000+00:00,3,SYN-ICD10-L03.9,"Warm tender skin swelling, since yesterday, with local erythema and warmth",59.7,92,124,98.3,37.6,Discharged
+763,3369,39,1689,2025-01-12 07:52:20.609000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, onset after meal, with nausea and tenderness",67.7,92,120,99.0,36.9,Discharged
+764,187,25,2475,2025-01-17 12:40:23.315000+00:00,5,SYN-ICD10-Z76.0,"Chronic refill request at ED, over the past week, ambulatory and comfortable",98.2,91,122,98.1,36.4,Discharged
+765,196,31,3981,2025-01-27 10:28:30.538000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, since yesterday evening, with pleuritic chest discomfort",74.5,85,129,98.1,38.5,Discharged
+766,2581,4,2454,2025-01-17 11:11:36.865000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, since this afternoon, with mild lateral swelling",86.7,102,110,98.8,37.0,Discharged
+767,3142,21,2871,2025-01-20 06:41:34.908000+00:00,2,SYN-ICD10-J96.0,"Severe respiratory distress, post-collapse in EMS, with marked air hunger",13.3,116,112,78.3,36.6,Admitted to Ward
+768,4787,31,2631,2025-01-18 13:11:24.399000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, for 2 days, ambulatory with mild limp",90.3,101,125,97.9,36.4,Discharged
+769,2182,19,2119,2025-01-15 00:01:21.066000+00:00,4,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, over the past week, with nasal congestion only",58.9,80,119,98.8,37.6,Discharged
+770,4738,13,2813,2025-01-19 23:32:41.425000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, since early morning, with dysuria and urgency",51.3,104,128,99.2,36.9,Discharged
+771,462,14,3814,2025-01-26 10:51:14.884000+00:00,3,SYN-ICD10-L03.9,"Warm tender skin swelling, started 3 days ago, requiring antibiotic review",77.6,81,122,97.3,38.4,Discharged
+772,1319,49,1999,2025-01-14 00:17:05.941000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, onset after meal, with nausea and tenderness",60.2,77,111,97.9,36.6,Discharged
+773,1227,17,2967,2025-01-20 20:06:02.064000+00:00,5,SYN-ICD10-Z76.0,"Routine medication refill request, over the past week, ambulatory and comfortable",86.8,72,137,97.6,36.1,Discharged
+774,4704,41,4441,2025-01-30 09:20:05.033000+00:00,3,SYN-ICD10-N23,"Sharp unilateral flank pain, for 6 hours, with dysuria and urgency",45.9,113,109,96.3,36.6,Discharged
+775,1814,3,3903,2025-01-27 06:50:51.715000+00:00,3,SYN-ICD10-A41.9,"High-grade fever with rigors, started 6 hours ago, with persistent chills",61.4,115,152,99.1,39.7,Discharged
+776,2156,11,3511,2025-01-24 10:00:35.777000+00:00,4,SYN-ICD10-L23.9,"Mild localized contact rash, over the past week, no acute distress",81.3,90,117,99.3,36.6,Discharged
+777,649,40,2690,2025-01-18 23:12:28.841000+00:00,4,SYN-ICD10-S52.5,"Post-fall wrist deformity, onset 3 hours ago, unable to flex wrist",75.1,96,100,97.9,36.9,Discharged
+778,380,34,1784,2025-01-12 17:56:03.639000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, for 2 days, with pleuritic chest discomfort",66.0,100,108,97.5,39.6,Admitted to Ward
+779,1466,45,3245,2025-01-22 12:33:24.904000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, after minor household slip, ambulatory with mild limp",71.2,71,123,99.0,36.5,Discharged
+780,859,35,3985,2025-01-27 15:12:35.769000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, onset 1 hour ago, requiring wound irrigation and sutures",76.4,91,128,97.5,36.7,Discharged
+781,52,25,2975,2025-01-20 17:42:00.772000+00:00,3,SYN-ICD10-A41.9,"Suspected systemic sepsis, worsening over 4 hours, with generalized weakness",62.7,125,120,98.5,39.8,Discharged
+782,3602,26,1226,2025-01-09 00:00:55.246000+00:00,3,SYN-ICD10-I20.0,"Central chest tightness, onset 1 hour ago, with mild diaphoresis",60.1,93,140,100.0,36.8,Discharged
+783,924,39,939,2025-01-07 00:43:52.797000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, after kitchen cut today, requiring wound irrigation and sutures",76.7,81,146,98.2,36.8,Discharged
+784,613,40,2090,2025-01-14 22:11:02.802000+00:00,5,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, since 3 days ago, ambulatory and stable",106.2,70,137,98.0,37.0,Discharged
+785,4897,17,1317,2025-01-09 18:57:35.958000+00:00,3,SYN-ICD10-S52.5,"Suspected closed wrist fracture, onset 3 hours ago, unable to flex wrist",83.4,86,131,98.1,36.9,Discharged
+786,565,30,4180,2025-01-28 21:25:36.226000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, recurrent for 12 hours, with nausea",78.8,85,106,97.2,36.6,Discharged
+787,1442,22,572,2025-01-04 21:35:59.583000+00:00,5,SYN-ICD10-J30.1,"Persistent nasal congestion, over the past week, ambulatory and stable",86.1,77,136,99.9,36.9,Discharged
+788,523,4,304,2025-01-03 03:33:40.314000+00:00,3,SYN-ICD10-I20.0,"Exertional chest discomfort, intermittent since last night, radiating to left shoulder",56.3,83,130,97.5,36.5,Discharged
+789,4488,43,2943,2025-01-20 11:11:16.409000+00:00,4,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, for 8 hours, with nausea and tenderness",75.8,71,110,97.3,37.0,Left Without Being Seen
+790,853,39,2239,2025-01-15 18:38:08.152000+00:00,2,SYN-ICD10-A41.9,"Chills and acute confusion, acute onset today, with generalized weakness",13.1,143,122,95.5,39.3,Admitted to ICU
+791,4353,27,1377,2025-01-10 02:28:32.808000+00:00,1,SYN-ICD10-J96.0,"Acute hypoxemic air hunger, worsening over 30 min, with marked air hunger",3.7,114,135,79.0,37.0,Admitted to ICU
+792,2125,28,2428,2025-01-17 07:32:46.931000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, chronic maintenance course, normal baseline status",97.1,73,140,98.1,37.0,Discharged
+793,802,46,2296,2025-01-16 04:49:19.352000+00:00,4,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, onset after meal, without guarding",73.7,86,109,96.9,36.7,Discharged
+794,4222,42,1592,2025-01-11 08:28:15.290000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, since this afternoon, ambulatory with mild limp",61.6,84,134,98.9,36.7,Discharged
+795,4252,14,2764,2025-01-19 11:54:57.772000+00:00,3,SYN-ICD10-A41.9,"Chills and acute confusion, worsening over 4 hours, with persistent chills",46.0,135,141,99.4,39.7,Discharged
+796,4631,3,1903,2025-01-13 17:31:38.612000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, since this afternoon, with mild lateral swelling",64.3,87,132,98.3,37.5,Discharged
+797,3999,33,3583,2025-01-24 22:45:29.404000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, after kitchen cut today, without active arterial bleeding",78.5,73,131,98.9,37.3,Discharged
+798,3236,22,1772,2025-01-12 19:38:50.934000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, since this afternoon, ambulatory with mild limp",77.3,81,125,97.7,36.8,Discharged
+799,423,8,4258,2025-01-29 15:24:03.907000+00:00,4,SYN-ICD10-S93.4,"Acute ankle ligament strain, after minor household slip, ambulatory with mild limp",76.3,75,134,98.5,36.6,Discharged
+800,3520,21,4121,2025-01-28 10:48:12.704000+00:00,4,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, onset after meal, with nausea and tenderness",68.9,75,122,98.0,36.8,Discharged
+801,283,15,1265,2025-01-09 11:33:30.213000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, for 2 days, with mild lateral swelling",70.0,99,134,97.3,36.7,Discharged
+802,62,41,1641,2025-01-11 20:37:37.543000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, recurrent for 12 hours, with nausea",70.4,90,154,95.7,36.9,Left Without Being Seen
+803,1194,7,1957,2025-01-14 06:16:58.989000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, worsening over 24 hours, with mild wheezing",55.6,97,109,96.6,38.1,Discharged
+804,1661,27,2677,2025-01-18 20:01:54.884000+00:00,2,SYN-ICD10-J18.9,"Persistent fever and productive cough, for 2 days, with mild wheezing",14.6,90,125,97.1,39.4,Discharged
+805,4657,6,1256,2025-01-09 09:51:11.885000+00:00,3,SYN-ICD10-I20.0,"Substernal chest pressure, intermittent since last night, with mild diaphoresis",49.3,113,124,97.0,37.0,Admitted to Ward
+806,2643,15,815,2025-01-06 10:29:08.393000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, onset 3 hours ago, unable to flex wrist",59.4,87,158,96.1,36.7,Discharged
+807,4058,43,4143,2025-01-28 10:56:31.075000+00:00,5,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, for 5 days, ambulatory and stable",88.0,76,139,97.8,37.0,Discharged
+808,3155,15,1415,2025-01-10 12:28:16.070000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, since yesterday evening, with mild wheezing",63.6,87,116,96.1,38.6,Discharged
+809,271,15,1315,2025-01-09 21:46:21.193000+00:00,2,SYN-ICD10-A41.9,"High-grade fever with rigors, started 6 hours ago, with persistent chills",13.2,140,111,97.5,39.5,Admitted to ICU
+810,4176,16,1966,2025-01-14 07:14:24.889000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, onset after meal, with nausea and tenderness",73.3,90,131,97.5,37.0,Left Without Being Seen
+811,905,22,1572,2025-01-11 11:39:05.868000+00:00,4,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, onset after meal, with nausea and tenderness",97.4,81,132,98.1,36.4,Discharged
+812,2447,6,256,2025-01-02 17:45:27.781000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with pleuritic chest discomfort",68.2,78,130,96.7,38.0,Discharged
+813,468,5,105,2025-01-01 22:21:39.765000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, after kitchen cut today, without active arterial bleeding",105.0,100,133,97.9,37.0,Discharged
+814,3881,36,3086,2025-01-21 13:50:40.898000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, worsening over 24 hours, with pleuritic chest discomfort",51.5,94,146,97.4,38.5,Discharged
+815,2566,20,2470,2025-01-17 10:02:08.860000+00:00,2,SYN-ICD10-A41.9,"High-grade fever with rigors, acute onset today, with persistent chills",16.8,123,123,96.9,39.9,Admitted to ICU
+816,3324,40,1940,2025-01-13 21:10:32.629000+00:00,4,SYN-ICD10-J18.9,"Suspected community pneumonia, since yesterday evening, with pleuritic chest discomfort",75.7,75,144,97.4,38.9,Discharged
+817,2207,36,1336,2025-01-09 16:05:00.064000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, for 6 hours, with dysuria and urgency",80.3,89,120,97.4,36.9,Discharged
+818,4446,49,3749,2025-01-25 20:48:08.435000+00:00,3,SYN-ICD10-S51.8,"Superficial forearm laceration, for 2 hours, requiring wound irrigation and sutures",90.7,97,116,97.3,37.0,Discharged
+819,409,24,2424,2025-01-17 02:18:04.301000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, since this afternoon, with mild lateral swelling",71.1,102,134,98.4,36.6,Discharged
+820,2403,18,1568,2025-01-11 09:29:27.493000+00:00,1,SYN-ICD10-J96.0,"Labored breathing post-collapse, worsening over 30 min, with marked air hunger",1.3,107,127,82.5,36.7,Admitted to ICU
+821,4157,28,2128,2025-01-15 03:48:03.731000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, over the past week, normal baseline status",92.3,76,123,98.1,36.5,Discharged
+822,442,13,1613,2025-01-11 20:53:47.806000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, after slip on stairs 2 hours ago, with localized wrist swelling",51.6,88,119,96.4,36.6,Discharged
+823,3579,29,1679,2025-01-12 05:06:28.468000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, since early morning, with dysuria and urgency",74.3,103,136,97.1,36.9,Left Without Being Seen
+824,281,33,3783,2025-01-26 00:40:20.132000+00:00,4,SYN-ICD10-L03.9,"Warm tender skin swelling, since yesterday, requiring antibiotic review",59.7,59,138,97.9,37.9,Discharged
+825,1545,34,2784,2025-01-19 10:48:33.664000+00:00,2,SYN-ICD10-J18.9,"Worsening dyspnea with fever, for 2 days, with mild wheezing",14.2,82,105,95.8,38.4,Admitted to ICU
+826,1950,35,935,2025-01-07 00:47:18.706000+00:00,4,SYN-ICD10-N23,"Acute renal colic symptoms, for 6 hours, with nausea",70.1,75,145,98.5,36.8,Discharged
+827,2111,41,3041,2025-01-21 07:59:37.434000+00:00,5,SYN-ICD10-Z76.0,"Routine medication refill request, over the past week, normal baseline status",86.8,94,116,98.5,36.8,Discharged
+828,464,32,2682,2025-01-18 21:13:36.079000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, worsening since noon, with nausea and tenderness",67.9,99,121,97.3,36.8,Discharged
+829,324,7,2507,2025-01-17 20:51:04.898000+00:00,3,SYN-ICD10-A41.9,"Chills and acute confusion, started 6 hours ago, with persistent chills",114.3,122,142,97.9,39.0,Discharged
+830,3047,43,543,2025-01-04 10:28:49.749000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, for 2 days, with mild wheezing",56.4,104,111,99.6,38.6,Admitted to Ward
+831,3126,36,3486,2025-01-24 06:52:07.552000+00:00,4,SYN-ICD10-S52.5,"Suspected closed wrist fracture, onset 3 hours ago, unable to flex wrist",72.9,88,126,96.0,36.5,Discharged
+832,1357,22,1422,2025-01-10 15:02:15.710000+00:00,5,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, for 5 days, with nasal congestion only",128.5,73,131,96.3,36.8,Discharged
+833,3882,40,1240,2025-01-09 04:28:21.875000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, since early morning, with dysuria and urgency",70.2,98,140,97.4,36.8,Discharged
+834,1245,4,3454,2025-01-24 05:11:26.133000+00:00,4,SYN-ICD10-J18.9,"Suspected community pneumonia, since yesterday evening, with mild wheezing",69.7,80,133,97.3,38.5,Discharged
+835,384,41,4041,2025-01-27 16:04:14.702000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, since yesterday evening, with pleuritic chest discomfort",75.5,101,132,96.8,39.1,Discharged
+836,2439,25,2725,2025-01-19 04:32:54.158000+00:00,5,SYN-ICD10-L23.9,"Itchy erythematous skin patch, since 3 days ago, without fever or dyspnea",87.9,69,118,98.1,36.3,Left Without Being Seen
+837,1731,3,2553,2025-01-18 04:34:26.041000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, worsening since noon, without guarding",61.5,97,124,96.8,37.2,Discharged
+838,2638,15,2815,2025-01-19 22:24:36.049000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, onset 3 hours ago, unable to flex wrist",63.4,100,138,97.6,36.7,Discharged
+839,2170,10,2760,2025-01-19 13:56:34.603000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, for 8 hours, without guarding",69.5,75,130,96.8,37.1,Admitted to Ward
+840,3560,10,1910,2025-01-13 16:55:51.557000+00:00,5,SYN-ICD10-Z76.0,"Chronic refill request at ED, stable for 5 days, ambulatory and comfortable",94.1,65,118,98.2,36.5,Discharged
+841,312,48,3398,2025-01-23 14:25:00.595000+00:00,5,SYN-ICD10-S93.4,"Acute ankle ligament strain, for 2 days, ambulatory with mild limp",94.3,74,116,97.8,37.3,Discharged
+842,347,37,4137,2025-01-28 12:28:39.289000+00:00,2,SYN-ICD10-J96.0,"Acute hypoxemic air hunger, acute onset 20 min ago, with marked air hunger",9.5,92,117,77.9,37.6,Admitted to ICU
+843,4898,43,493,2025-01-04 00:54:49.290000+00:00,3,SYN-ICD10-N23,"Sharp unilateral flank pain, for 6 hours, with dysuria and urgency",62.8,92,116,97.5,37.6,Left Without Being Seen
+844,198,42,3742,2025-01-25 16:22:23.906000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, since this afternoon, ambulatory with mild limp",63.5,89,128,98.6,36.9,Discharged
+845,4506,46,2846,2025-01-19 20:41:40.263000+00:00,5,SYN-ICD10-L23.9,"Mild localized contact rash, since 3 days ago, no acute distress",97.5,85,140,99.1,37.3,Discharged
+846,154,3,3253,2025-01-22 23:02:38.068000+00:00,2,SYN-ICD10-A41.9,"Suspected systemic sepsis, worsening over 4 hours, with generalized weakness",24.2,141,129,95.1,38.4,Admitted to ICU
+847,2934,7,1307,2025-01-09 16:34:01.284000+00:00,5,SYN-ICD10-J30.1,"Persistent nasal congestion, since 3 days ago, with nasal congestion only",87.6,59,134,98.3,36.9,Discharged
+848,1665,38,1488,2025-01-10 17:32:40.906000+00:00,3,SYN-ICD10-L03.9,"Expanding lower-leg erythema, since yesterday, with local erythema and warmth",62.7,104,123,98.5,37.5,Discharged
+849,4982,31,1931,2025-01-13 22:50:18.945000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, for 2 hours, requiring wound irrigation and sutures",91.3,106,143,96.9,36.8,Left Without Being Seen
+850,934,7,3657,2025-01-25 11:29:12.082000+00:00,5,SYN-ICD10-L23.9,"Minor allergic skin reaction, since 3 days ago, no acute distress",88.2,82,152,100.0,36.7,Discharged
+851,2342,13,3613,2025-01-25 04:52:40.579000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, worsening over 24 hours, with mild wheezing",80.5,120,122,98.1,39.2,Discharged
+852,2898,33,233,2025-01-02 13:38:34.167000+00:00,4,SYN-ICD10-L03.9,"Localized skin cellulitis, since yesterday, with local erythema and warmth",62.4,84,143,99.5,38.3,Discharged
+853,4820,28,2878,2025-01-20 06:10:49.343000+00:00,2,SYN-ICD10-A41.9,"Chills and acute confusion, acute onset today, with generalized weakness",16.0,127,81,93.6,39.6,Admitted to Ward
+854,7,24,1874,2025-01-13 13:19:15.452000+00:00,4,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, over the past week, ambulatory and stable",66.4,92,134,98.0,37.1,Discharged
+855,998,42,1192,2025-01-08 20:10:28.663000+00:00,3,SYN-ICD10-S51.8,"Shallow forearm wound, after kitchen cut today, without active arterial bleeding",71.0,80,117,97.7,37.0,Discharged
+856,52,25,125,2025-01-01 20:39:18.977000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, worsening over 24 hours, with mild wheezing",70.5,93,117,95.9,39.5,Discharged
+857,235,47,147,2025-01-01 21:45:53.971000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, since yesterday evening, with pleuritic chest discomfort",43.5,112,124,97.9,38.5,Admitted to Ward
+858,273,35,2535,2025-01-17 21:32:24.465000+00:00,2,SYN-ICD10-A41.9,"Suspected systemic sepsis, acute onset today, with persistent chills",11.8,133,106,94.7,38.8,Admitted to ICU
+859,1383,19,2769,2025-01-19 14:11:51.533000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, recurrent for 12 hours, with dysuria and urgency",71.6,102,126,98.4,37.2,Admitted to Ward
+860,2210,32,4132,2025-01-28 09:23:03.741000+00:00,2,SYN-ICD10-A41.9,"High-grade fever with rigors, worsening over 4 hours, with generalized weakness",11.2,122,110,96.5,38.3,Admitted to Ward
+861,3253,48,4148,2025-01-28 11:34:47.672000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, for 2 days, with pleuritic chest discomfort",70.4,105,142,97.8,38.8,Transferred
+862,1263,41,3791,2025-01-26 04:55:36.052000+00:00,5,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, for 5 days, ambulatory and stable",109.3,71,148,97.7,37.0,Discharged
+863,3452,33,2983,2025-01-20 21:31:33.269000+00:00,3,SYN-ICD10-S51.8,"Superficial forearm laceration, after kitchen cut today, requiring wound irrigation and sutures",52.5,92,133,97.6,36.8,Discharged
+864,410,46,3096,2025-01-21 14:59:42.472000+00:00,1,SYN-ICD10-A41.9,"Chills and acute confusion, worsening over 4 hours, with persistent chills",3.9,117,102,94.9,38.8,Admitted to ICU
+865,61,3,603,2025-01-05 00:25:08.321000+00:00,2,SYN-ICD10-A41.9,"Suspected systemic sepsis, acute onset today, with generalized weakness",19.4,122,125,96.1,38.8,Admitted to ICU
+866,3258,43,643,2025-01-05 05:15:01.750000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, after slip on stairs 2 hours ago, unable to flex wrist",77.1,101,129,96.8,36.8,Discharged
+867,288,27,327,2025-01-03 00:39:48.962000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, after kitchen cut today, requiring wound irrigation and sutures",75.9,100,120,98.3,37.0,Discharged
+868,448,47,3647,2025-01-25 05:09:20.809000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, worsening over 24 hours, with pleuritic chest discomfort",63.6,92,116,97.8,38.2,Discharged
+869,1517,17,1367,2025-01-10 02:46:48.250000+00:00,2,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, for 8 hours, without guarding",17.1,102,101,97.2,36.9,Discharged
+870,3847,35,1285,2025-01-09 09:02:28.509000+00:00,5,SYN-ICD10-L23.9,"Minor allergic skin reaction, for 4 days, without fever or dyspnea",93.4,77,139,98.5,36.6,Discharged
+871,1689,17,2967,2025-01-20 18:46:46.772000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, for 8 hours, without guarding",54.2,96,99,99.1,37.2,Discharged
+872,4130,15,2065,2025-01-14 21:32:28.725000+00:00,4,SYN-ICD10-S52.5,"Post-fall wrist deformity, onset 3 hours ago, with localized wrist swelling",73.7,92,143,99.4,37.2,Discharged
+873,4479,36,386,2025-01-03 09:15:22.935000+00:00,2,SYN-ICD10-I20.0,"Substernal chest pressure, onset 1 hour ago, radiating to left shoulder",12.4,110,110,96.9,36.6,Transferred
+874,52,25,3725,2025-01-25 17:41:26.095000+00:00,4,SYN-ICD10-L03.9,"Expanding lower-leg erythema, started 3 days ago, with local erythema and warmth",108.2,,130,97.2,37.4,Discharged
+875,110,47,197,2025-01-02 00:27:40.295000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, since this afternoon, with mild lateral swelling",70.5,93,102,97.2,37.4,Discharged
+876,682,16,16,2025-01-01 02:26:49.928000+00:00,4,SYN-ICD10-N23,"Moderate right-flank colic pain, for 6 hours, with dysuria and urgency",49.2,95,135,97.7,36.5,Discharged
+877,477,35,35,2025-01-01 06:59:38.807000+00:00,4,SYN-ICD10-L03.9,"Expanding lower-leg erythema, worsening over 2 days, requiring antibiotic review",70.9,75,153,98.0,37.9,Discharged
+878,94,1,3551,2025-01-24 17:12:56.272000+00:00,3,SYN-ICD10-L03.9,"Warm tender skin swelling, since yesterday, with local erythema and warmth",56.1,91,109,97.5,37.8,Admitted to Ward
+879,2270,45,545,2025-01-04 11:06:24.715000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, after kitchen cut today, without active arterial bleeding",68.2,81,114,99.1,36.3,Discharged
+880,109,40,3390,2025-01-23 13:40:15.640000+00:00,4,SYN-ICD10-J18.9,"Persistent fever and productive cough, for 2 days, with mild wheezing",71.1,80,122,95.9,38.4,Discharged
+881,276,39,2739,2025-01-19 04:30:27.860000+00:00,4,SYN-ICD10-S52.5,"Acute distal radius pain, following sports fall, with localized wrist swelling",82.7,85,114,96.5,36.7,Discharged
+882,134,49,3599,2025-01-24 16:13:42.734000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, after kitchen cut today, requiring wound irrigation and sutures",110.1,81,156,97.8,37.0,Discharged
+883,450,44,2594,2025-01-18 00:50:33.564000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, for 8 hours, without guarding",56.2,104,129,97.6,37.0,Discharged
+884,216,33,733,2025-01-05 18:53:47.802000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, since early morning, with dysuria and urgency",50.9,93,115,96.8,36.9,Discharged
+885,951,30,3380,2025-01-23 09:02:21.462000+00:00,1,SYN-ICD10-J96.0,"Severe respiratory distress, post-collapse in EMS, with marked air hunger",3.1,103,116,80.8,37.0,Admitted to ICU
+886,4437,32,32,2025-01-01 07:45:09.027000+00:00,3,SYN-ICD10-S52.5,"Suspected closed wrist fracture, following sports fall, unable to flex wrist",42.6,101,126,96.1,36.8,Discharged
+887,1630,16,1366,2025-01-10 04:50:44.927000+00:00,4,SYN-ICD10-S51.8,"Shallow forearm wound, onset 1 hour ago, requiring wound irrigation and sutures",64.6,75,135,97.8,37.0,Left Without Being Seen
+888,713,22,3072,2025-01-21 11:31:12.746000+00:00,4,SYN-ICD10-S52.5,"Suspected closed wrist fracture, after slip on stairs 2 hours ago, with localized wrist swelling",92.8,86,123,98.2,36.5,Discharged
+889,359,15,2715,2025-01-19 00:14:25.666000+00:00,3,SYN-ICD10-L03.9,"Localized skin cellulitis, started 3 days ago, with local erythema and warmth",60.5,95,111,97.1,38.3,Discharged
+890,1389,36,3086,2025-01-21 15:56:07.838000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, worsening since noon, without guarding",73.8,89,146,97.8,37.3,Discharged
+891,2152,20,2120,2025-01-15 06:16:29.911000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, for 8 hours, with nausea and tenderness",59.2,121,138,98.2,36.7,Discharged
+892,133,30,980,2025-01-07 10:25:54.756000+00:00,2,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, worsening since noon, with nausea and tenderness",13.7,104,121,96.6,36.6,Discharged
+893,520,49,2099,2025-01-14 23:20:09.377000+00:00,2,SYN-ICD10-I20.0,"Substernal chest pressure, intermittent since last night, radiating to left shoulder",14.8,107,124,97.2,37.6,Admitted to Ward
+894,34,21,2821,2025-01-19 22:01:06.178000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, for 6 hours, with dysuria and urgency",68.2,96,96,97.9,36.8,Discharged
+895,1774,10,2710,2025-01-19 01:08:47.232000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, since this afternoon, with mild lateral swelling",97.8,76,130,98.3,37.3,Discharged
+896,2145,8,4158,2025-01-28 22:31:58.702000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, onset 3 hours ago, with localized wrist swelling",100.4,95,97,98.5,36.3,Discharged
+897,3639,5,455,2025-01-04 05:05:46.191000+00:00,2,SYN-ICD10-J18.9,"Suspected community pneumonia, for 2 days, with pleuritic chest discomfort",15.7,105,134,95.9,39.4,Admitted to Ward
+898,310,40,3640,2025-01-25 07:11:43.913000+00:00,1,SYN-ICD10-A41.9,"High-grade fever with rigors, acute onset today, with generalized weakness",4.4,131,102,95.6,38.5,Admitted to ICU
+899,2974,49,3999,2025-01-27 09:03:56.257000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, onset 1 hour ago, without active arterial bleeding",68.5,78,151,97.7,36.6,Discharged
+900,3744,34,1734,2025-01-12 10:37:44.208000+00:00,5,SYN-ICD10-L23.9,"Itchy erythematous skin patch, for 4 days, no acute distress",91.0,76,139,97.2,37.0,Discharged
+901,2939,5,805,2025-01-06 11:25:04.243000+00:00,3,SYN-ICD10-L03.9,"Warm tender skin swelling, since yesterday, requiring antibiotic review",71.8,107,128,97.7,37.6,Discharged
+902,1541,11,2061,2025-01-14 21:30:37.919000+00:00,4,SYN-ICD10-N23,"Moderate right-flank colic pain, for 6 hours, with nausea",88.0,100,124,98.4,36.6,Discharged
+903,395,22,1122,2025-01-08 13:19:57.194000+00:00,3,SYN-ICD10-J18.9,"Suspected community pneumonia, for 2 days, with mild wheezing",66.4,105,108,98.9,38.2,Discharged
+904,3125,9,1659,2025-01-12 02:09:50.729000+00:00,5,SYN-ICD10-L23.9,"Itchy erythematous skin patch, since 3 days ago, without fever or dyspnea",91.9,84,124,98.3,36.7,Discharged
+905,329,45,2795,2025-01-19 08:30:02.926000+00:00,3,SYN-ICD10-S51.8,"Shallow forearm wound, for 2 hours, requiring wound irrigation and sutures",71.5,100,111,99.1,37.5,Discharged
+906,1581,2,3102,2025-01-21 19:35:25.693000+00:00,4,SYN-ICD10-J30.1,"Persistent nasal congestion, since 3 days ago, ambulatory and stable",73.2,99,139,97.6,37.0,Discharged
+907,327,46,3846,2025-01-26 08:13:45.312000+00:00,4,SYN-ICD10-L03.9,"Expanding lower-leg erythema, started 3 days ago, requiring antibiotic review",71.8,106,118,98.4,38.2,Discharged
+908,4496,29,2279,2025-01-16 03:21:47.245000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, worsening since noon, without guarding",60.8,104,101,97.6,37.2,Discharged
+909,4708,8,958,2025-01-07 11:21:56.494000+00:00,2,SYN-ICD10-I20.0,"Substernal chest pressure, intermittent since last night, with mild diaphoresis",8.4,98,90,96.0,37.2,Transferred
+910,35,17,1667,2025-01-12 04:36:53.666000+00:00,4,SYN-ICD10-N23,"Acute renal colic symptoms, recurrent for 12 hours, with dysuria and urgency",74.1,80,123,97.8,36.6,Discharged
+911,2556,22,622,2025-01-05 00:49:47.257000+00:00,3,SYN-ICD10-N23,"Sharp unilateral flank pain, recurrent for 12 hours, with nausea",64.7,105,116,98.8,36.9,Admitted to Ward
+912,141,7,357,2025-01-03 10:22:56.718000+00:00,5,SYN-ICD10-Z76.0,"Chronic refill request at ED, stable for 5 days, ambulatory and comfortable",120.3,78,141,98.2,37.0,Discharged
+913,304,39,3639,2025-01-25 02:35:41.943000+00:00,2,SYN-ICD10-N23,"Moderate right-flank colic pain, since early morning, with nausea",15.3,96,117,96.9,36.2,Discharged
+914,4730,24,624,2025-01-05 00:06:21.584000+00:00,2,SYN-ICD10-J96.0,"Labored breathing post-collapse, acute onset 20 min ago, with marked air hunger",12.3,106,137,76.8,36.5,Admitted to Ward
+915,887,38,1738,2025-01-12 10:32:10.653000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, for 2 days, ambulatory with mild limp",87.0,91,145,98.6,36.8,Discharged
+916,3856,8,808,2025-01-06 15:14:54.461000+00:00,3,SYN-ICD10-N23,"Moderate right-flank colic pain, for 6 hours, with nausea",48.0,99,128,98.0,36.9,Discharged
+917,1594,1,3201,2025-01-22 09:55:41.047000+00:00,2,SYN-ICD10-I63.9,"Acute aphasia and hemiparesis, sudden onset this morning, with slurred speech and weakness",17.1,112,169,96.6,36.9,Admitted to ICU
+918,637,29,2879,2025-01-20 05:48:14.901000+00:00,3,SYN-ICD10-J18.9,"Persistent fever and productive cough, worsening over 24 hours, with mild wheezing",63.1,82,119,98.6,38.9,Discharged
+919,336,44,4344,2025-01-29 20:37:01.582000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, worsening since noon, without guarding",62.1,92,131,96.3,36.7,Discharged
+920,307,40,190,2025-01-02 03:45:13.088000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, worsening over 24 hours, with mild wheezing",63.9,98,120,97.0,38.8,Admitted to Ward
+921,616,38,3288,2025-01-22 19:23:58.144000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, since this afternoon, with mild lateral swelling",92.7,88,111,100.0,36.8,Discharged
+922,3669,4,2954,2025-01-20 22:58:06.057000+00:00,2,SYN-ICD10-J18.9,"Persistent fever and productive cough, worsening over 24 hours, with pleuritic chest discomfort",10.4,,120,96.6,38.8,Admitted to Ward
+923,3406,49,4049,2025-01-27 21:40:26.868000+00:00,5,SYN-ICD10-Z76.0,"Chronic refill request at ED, stable for 5 days, ambulatory and comfortable",82.7,75,142,98.5,36.7,Left Without Being Seen
+924,3592,44,4194,2025-01-28 23:40:31.471000+00:00,2,SYN-ICD10-J18.9,"Worsening dyspnea with fever, worsening over 24 hours, with pleuritic chest discomfort",14.6,98,116,98.2,37.9,Admitted to Ward
+925,873,32,332,2025-01-03 06:10:53.103000+00:00,4,SYN-ICD10-L03.9,"Localized skin cellulitis, started 3 days ago, requiring antibiotic review",68.0,82,140,97.7,37.3,Left Without Being Seen
+926,362,27,2627,2025-01-18 15:03:03.131000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, after slip on stairs 2 hours ago, with localized wrist swelling",74.0,111,138,97.1,37.0,Discharged
+927,4537,46,3046,2025-01-21 05:10:22.960000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, for 2 days, with mild lateral swelling",103.7,82,127,96.8,36.6,Discharged
+928,1070,12,2262,2025-01-16 06:51:21.359000+00:00,2,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, worsening since noon, with nausea and tenderness",21.5,104,120,95.9,36.9,Discharged
+929,937,19,969,2025-01-07 14:46:41.969000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, after slip on stairs 2 hours ago, with localized wrist swelling",66.1,71,119,96.5,37.2,Discharged
+930,4103,10,2860,2025-01-20 01:33:13.562000+00:00,4,SYN-ICD10-N23,"Acute renal colic symptoms, recurrent for 12 hours, with dysuria and urgency",104.8,96,127,98.0,36.4,Discharged
+931,610,19,3919,2025-01-27 03:34:13.331000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, since this afternoon, with mild lateral swelling",59.2,95,138,99.2,36.5,Discharged
+932,1365,19,3019,2025-01-21 04:28:55.527000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, for 6 hours, with dysuria and urgency",94.3,93,116,98.2,36.8,Discharged
+933,3511,48,4198,2025-01-28 21:19:35.494000+00:00,2,SYN-ICD10-J18.9,"Persistent fever and productive cough, worsening over 24 hours, with pleuritic chest discomfort",10.7,112,111,94.2,38.8,Admitted to Ward
+934,1077,18,3168,2025-01-22 07:06:09.598000+00:00,3,SYN-ICD10-S51.8,"Shallow forearm wound, for 2 hours, without active arterial bleeding",85.5,90,165,96.3,36.5,Discharged
+935,451,4,1154,2025-01-08 20:43:55.919000+00:00,5,SYN-ICD10-J30.1,"Seasonal sneezing and rhinorrhea, since 3 days ago, with nasal congestion only",79.6,83,157,100.0,36.9,Discharged
+936,3518,15,2565,2025-01-18 03:16:38.195000+00:00,5,SYN-ICD10-S93.4,"Localized ankle sprain, for 2 days, ambulatory with mild limp",85.9,83,154,99.5,36.3,Discharged
+937,437,24,224,2025-01-02 15:39:23.088000+00:00,3,SYN-ICD10-A41.9,"Suspected systemic sepsis, worsening over 4 hours, with generalized weakness",53.9,108,124,97.7,40.1,Discharged
+938,479,16,3416,2025-01-23 23:24:58.774000+00:00,4,SYN-ICD10-L03.9,"Warm tender skin swelling, started 3 days ago, requiring antibiotic review",85.8,74,122,98.4,37.6,Left Without Being Seen
+939,3907,25,2025,2025-01-14 15:56:23.690000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, after slip on stairs 2 hours ago, unable to flex wrist",56.7,102,126,97.8,37.1,Discharged
+940,1874,25,1425,2025-01-10 08:18:50.875000+00:00,3,SYN-ICD10-S52.5,"Acute distal radius pain, after slip on stairs 2 hours ago, unable to flex wrist",67.3,94,139,97.8,37.1,Discharged
+941,1046,22,3822,2025-01-26 11:14:36.462000+00:00,4,SYN-ICD10-L23.9,"Minor allergic skin reaction, since 3 days ago, without fever or dyspnea",64.4,87,132,98.1,36.9,Discharged
+942,461,48,3848,2025-01-26 09:17:02.840000+00:00,3,SYN-ICD10-R10.9,"Acute epigastric abdominal pain, for 8 hours, without guarding",65.0,99,128,97.5,36.8,Discharged
+943,1244,15,3465,2025-01-24 01:58:01.427000+00:00,3,SYN-ICD10-N23,"Acute renal colic symptoms, recurrent for 12 hours, with nausea",60.1,78,142,99.0,36.6,Discharged
+944,151,46,3146,2025-01-21 17:59:00.687000+00:00,1,SYN-ICD10-I20.0,"Central chest tightness, onset 1 hour ago, with mild diaphoresis",0.8,109,93,93.5,36.9,Admitted to ICU
+945,3522,42,2942,2025-01-20 08:45:18.120000+00:00,3,SYN-ICD10-N23,"Sharp unilateral flank pain, since early morning, with nausea",63.6,97,107,98.0,36.6,Discharged
+946,354,1,1101,2025-01-08 09:50:23.768000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, with nausea and tenderness",57.8,95,120,97.1,36.5,Discharged
+947,4918,14,1364,2025-01-10 00:12:46.446000+00:00,3,SYN-ICD10-A41.9,"High-grade fever with rigors, acute onset today, with generalized weakness",58.9,143,135,98.0,39.9,Admitted to Ward
+948,4311,26,1576,2025-01-11 14:41:41.967000+00:00,4,SYN-ICD10-L03.9,"Warm tender skin swelling, since yesterday, with local erythema and warmth",88.3,73,136,98.3,38.1,Discharged
+949,3060,27,777,2025-01-06 06:00:45.689000+00:00,2,SYN-ICD10-J96.0,"Acute hypoxemic air hunger, acute onset 20 min ago, with marked air hunger",17.7,100,103,76.1,37.2,Admitted to ICU
+950,156,10,1610,2025-01-11 23:01:09.492000+00:00,5,SYN-ICD10-L23.9,"Mild localized contact rash, since 3 days ago, without fever or dyspnea",81.9,77,126,98.3,36.7,Discharged
+951,3723,25,1925,2025-01-13 17:25:32.303000+00:00,5,SYN-ICD10-Z76.0,"Expired maintenance prescription, stable for 5 days, normal baseline status",78.5,69,135,99.8,36.0,Discharged
+952,443,48,648,2025-01-05 04:20:18.878000+00:00,4,SYN-ICD10-J18.9,"Suspected community pneumonia, since yesterday evening, with pleuritic chest discomfort",77.7,88,115,99.4,38.6,Discharged
+953,1531,6,1756,2025-01-12 18:29:57.986000+00:00,2,SYN-ICD10-A41.9,"High-grade fever with rigors, started 6 hours ago, with persistent chills",15.6,109,125,95.7,40.0,Admitted to ICU
+954,2518,16,1766,2025-01-12 20:46:23.343000+00:00,3,SYN-ICD10-I20.0,"Exertional chest discomfort, progressive over 2 hours, with mild diaphoresis",91.8,89,132,96.8,37.3,Admitted to Ward
+955,56,20,3670,2025-01-25 10:10:20.634000+00:00,5,SYN-ICD10-L23.9,"Minor allergic skin reaction, for 4 days, without fever or dyspnea",86.8,95,133,97.3,36.7,Discharged
+956,3672,41,4041,2025-01-27 20:25:55.070000+00:00,4,SYN-ICD10-L03.9,"Warm tender skin swelling, worsening over 2 days, with local erythema and warmth",88.8,63,149,98.6,38.0,Discharged
+957,3894,8,3058,2025-01-21 08:51:23.934000+00:00,4,SYN-ICD10-S93.4,"Localized ankle sprain, for 2 days, ambulatory with mild limp",95.7,99,113,96.7,36.3,Discharged
+958,4106,30,1880,2025-01-13 15:34:35.290000+00:00,5,SYN-ICD10-Z76.0,"Routine medication refill request, stable for 5 days, ambulatory and comfortable",125.0,79,128,99.3,36.4,Discharged
+959,4307,18,518,2025-01-04 08:42:24.801000+00:00,2,SYN-ICD10-J18.9,"Persistent fever and productive cough, for 2 days, with mild wheezing",12.4,100,102,96.5,39.0,Admitted to Ward
+960,1175,43,1493,2025-01-10 17:48:36.775000+00:00,4,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, worsening since noon, with nausea and tenderness",65.8,93,145,98.4,37.2,Discharged
+961,3406,49,3749,2025-01-25 20:28:15.180000+00:00,4,SYN-ICD10-J30.1,"Persistent nasal congestion, for 5 days, ambulatory and stable",75.1,102,122,98.0,36.5,Discharged
+962,3353,17,2917,2025-01-20 12:38:11.280000+00:00,4,SYN-ICD10-L03.9,"Expanding lower-leg erythema, started 3 days ago, with local erythema and warmth",72.7,97,127,98.0,38.2,Discharged
+963,4538,37,787,2025-01-06 00:57:32.986000+00:00,4,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, onset after meal, with nausea and tenderness",95.3,92,119,98.8,37.0,Discharged
+964,432,7,4207,2025-01-29 01:17:03.969000+00:00,3,SYN-ICD10-L03.9,"Warm tender skin swelling, since yesterday, with local erythema and warmth",79.6,96,104,95.9,37.3,Discharged
+965,460,49,2799,2025-01-19 10:20:52.042000+00:00,3,SYN-ICD10-N23,"Sharp unilateral flank pain, recurrent for 12 hours, with nausea",81.2,99,120,98.4,36.9,Discharged
+966,436,21,721,2025-01-05 19:40:24.678000+00:00,5,SYN-ICD10-J30.1,"Mild seasonal allergic rhinitis, for 5 days, with nasal congestion only",87.4,79,142,99.3,36.8,Discharged
+967,445,27,1977,2025-01-14 05:27:07.279000+00:00,2,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with pleuritic chest discomfort",18.0,122,124,96.7,39.2,Admitted to Ward
+968,1258,16,1616,2025-01-11 18:09:58.522000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, worsening since noon, without guarding",77.5,103,117,99.2,37.0,Discharged
+969,216,33,583,2025-01-04 23:00:35.228000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with mild wheezing",53.9,107,136,97.3,39.1,Discharged
+970,4259,3,2703,2025-01-19 05:09:28.412000+00:00,3,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, for 8 hours, without guarding",49.4,72,122,98.2,36.7,Admitted to Ward
+971,1886,27,4027,2025-01-27 21:44:08.774000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, after slip on stairs 2 hours ago, unable to flex wrist",85.3,123,120,98.2,36.2,Discharged
+972,1027,17,317,2025-01-03 01:40:39.162000+00:00,5,SYN-ICD10-S93.4,"Localized ankle sprain, since this afternoon, ambulatory with mild limp",80.3,80,147,97.4,36.7,Discharged
+973,3978,41,941,2025-01-07 00:50:07.166000+00:00,4,SYN-ICD10-L23.9,"Mild localized contact rash, for 4 days, without fever or dyspnea",72.2,77,127,98.8,37.3,Discharged
+974,1493,42,1992,2025-01-14 07:47:21.060000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, worsening since noon, without guarding",74.1,99,147,98.8,36.6,Discharged
+975,698,13,263,2025-01-02 17:43:21.917000+00:00,1,SYN-ICD10-I20.0,"Substernal chest pressure, onset 1 hour ago, with mild diaphoresis",4.6,122,118,94.5,36.8,Transferred
+976,2343,29,879,2025-01-06 22:29:51.428000+00:00,5,SYN-ICD10-Z76.0,"Chronic refill request at ED, stable for 5 days, ambulatory and comfortable",84.3,102,142,98.7,37.0,Discharged
+977,1433,21,371,2025-01-03 11:01:36.343000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, for 2 days, ambulatory with mild limp",63.8,82,146,97.0,36.5,Discharged
+978,387,27,1527,2025-01-11 07:23:46.205000+00:00,4,SYN-ICD10-N23,"Moderate right-flank colic pain, recurrent for 12 hours, with nausea",102.9,104,136,99.1,36.6,Discharged
+979,4956,44,744,2025-01-05 19:00:23.912000+00:00,2,SYN-ICD10-R10.9,"Periumbilical abdominal tenderness, onset after meal, with nausea and tenderness",13.0,111,110,96.8,36.7,Discharged
+980,764,1,1101,2025-01-08 10:01:02.724000+00:00,2,SYN-ICD10-I20.0,"Substernal chest pressure, onset 1 hour ago, radiating to left shoulder",7.6,103,132,96.2,36.8,Admitted to ICU
+981,2075,32,1632,2025-01-11 17:41:48.001000+00:00,4,SYN-ICD10-S51.8,"Shallow forearm wound, onset 1 hour ago, requiring wound irrigation and sutures",73.4,87,124,98.0,37.0,Discharged
+982,4582,20,4170,2025-01-28 23:16:57.690000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, onset 1 hour ago, without active arterial bleeding",67.1,82,129,98.9,36.5,Discharged
+983,2241,45,4495,2025-01-30 16:59:28.786000+00:00,3,SYN-ICD10-A41.9,"High-grade fever with rigors, acute onset today, with persistent chills",61.1,110,120,98.5,38.6,Admitted to Ward
+984,129,41,3341,2025-01-23 04:30:50.677000+00:00,3,SYN-ICD10-R10.9,"Sudden upper abdominal cramps, onset after meal, without guarding",64.8,97,135,97.7,36.7,Discharged
+985,17,12,162,2025-01-02 00:07:27.352000+00:00,5,SYN-ICD10-S93.4,"Localized ankle sprain, after minor household slip, with mild lateral swelling",80.8,81,115,99.5,36.9,Discharged
+986,3790,25,3325,2025-01-23 03:28:31+00:00,5,SYN-ICD10-Z76.0,"Routine medication refill request, chronic maintenance course, ambulatory and comfortable",87.9,75,120,97.5,37.1,Discharged
+987,556,32,2532,2025-01-17 21:09:14.232000+00:00,4,SYN-ICD10-L03.9,"Localized skin cellulitis, started 3 days ago, requiring antibiotic review",74.8,104,124,98.6,37.4,Discharged
+988,1749,28,1378,2025-01-10 01:22:16.074000+00:00,3,SYN-ICD10-A41.9,"High-grade fever with rigors, acute onset today, with generalized weakness",65.2,110,125,96.4,39.7,Discharged
+989,271,15,4365,2025-01-30 02:33:38.281000+00:00,4,SYN-ICD10-S51.8,"Minor clean skin cut on arm, after kitchen cut today, requiring wound irrigation and sutures",76.9,90,134,96.6,37.1,Discharged
+990,919,40,3890,2025-01-26 21:41:46.417000+00:00,4,SYN-ICD10-S51.8,"Shallow forearm wound, for 2 hours, requiring wound irrigation and sutures",83.9,104,114,98.6,36.4,Discharged
+991,249,49,4199,2025-01-28 18:21:24.117000+00:00,3,SYN-ICD10-S52.5,"Post-fall wrist deformity, following sports fall, unable to flex wrist",67.0,68,130,99.9,36.8,Discharged
+992,464,32,1882,2025-01-13 08:52:45.320000+00:00,3,SYN-ICD10-J18.9,"Worsening dyspnea with fever, since yesterday evening, with pleuritic chest discomfort",57.6,94,130,97.8,38.6,Admitted to Ward
+993,249,49,3999,2025-01-27 08:38:10.244000+00:00,2,SYN-ICD10-A41.9,"Suspected systemic sepsis, acute onset today, with persistent chills",11.3,138,120,95.8,39.7,Admitted to Ward
+994,2950,19,2219,2025-01-15 16:33:55.368000+00:00,3,SYN-ICD10-S51.8,"Minor clean skin cut on arm, for 2 hours, requiring wound irrigation and sutures",42.8,94,127,99.4,36.4,Discharged
+995,1973,49,1399,2025-01-10 03:21:52.557000+00:00,2,SYN-ICD10-A41.9,"Suspected systemic sepsis, acute onset today, with persistent chills",14.8,109,98,94.9,39.9,Admitted to ICU
+996,759,33,3733,2025-01-25 17:45:43.046000+00:00,4,SYN-ICD10-S51.8,"Superficial forearm laceration, for 2 hours, requiring wound irrigation and sutures",92.8,80,120,99.6,37.1,Discharged
+997,1605,9,2509,2025-01-17 21:09:45.838000+00:00,4,SYN-ICD10-S93.4,"Twisted lateral ankle pain, after minor household slip, with mild lateral swelling",114.6,102,125,99.4,36.9,Discharged
+998,4991,7,2057,2025-01-14 22:45:58.819000+00:00,5,SYN-ICD10-Z76.0,"Chronic refill request at ED, chronic maintenance course, ambulatory and comfortable",86.4,77,164,98.3,37.3,Discharged
+999,4838,43,793,2025-01-06 01:08:52.090000+00:00,5,SYN-ICD10-J30.1,"Seasonal sneezing and rhinorrhea, since 3 days ago, ambulatory and stable",84.6,91,142,98.0,36.4,Discharged
+1000,3467,31,1131,2025-01-08 12:03:43.963000+00:00,5,SYN-ICD10-L23.9,"Mild localized contact rash, over the past week, no acute distress",115.2,78,135,98.8,37.4,Discharged

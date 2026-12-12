@@ -1,0 +1,68 @@
+COMMERCIAL & SAMPLE DATASET LICENSE AGREEMENT
+Hospital Triage, ER Flow & Claims Twin (Synthetic Benchmark Edition)
+
+1. DEFINITIONS
+"Dataset" refers to the synthetic 6-table relational dataset (hospitals, patients,
+staff_shifts, er_encounters, lab_med_events, claims_billing) along with its
+accompanying schema documentation, checksums, and ground_truth.json files.
+"Sample Pack" refers to the free 99,550-row evaluation edition.
+"Full Commercial Pack" refers to the paid 18,274,000-row edition.
+
+2. SAMPLE PACK LICENSE (FREE EVALUATION & BENCHMARKING)
+The Sample Pack is licensed for free evaluation, academic research, portfolio
+demonstrations, and non-commercial benchmarking. Attribution to the dataset
+repository/author is appreciated.
+
+3. FULL COMMERCIAL PACK LICENSE (PAID EDITION)
+Upon valid purchase, the Licensor grants the Licensee (individual or single
+organization/company) a non-exclusive, worldwide, perpetual, royalty-free
+license to:
+  a) Store, copy, query, transform, and ingest the Dataset into internal data
+     warehouses, BI dashboards, CI/CD pipelines, and ML/AI training workflows.
+  b) Use the Dataset in commercial software demos, customer-facing analytics
+     sandboxes, and internal QA/performance testing.
+  c) Train and evaluate proprietary or commercial machine learning models on the
+     Dataset and distribute those trained models.
+
+4. RESTRICTIONS
+The Licensee may NOT:
+  a) Resell, redistribute, sublicense, or publicly republish the raw Full
+     Commercial Pack (or substantial portions of it) as a standalone dataset or
+     competing data product.
+  b) Represent the synthetic records as real patient health records (PHI/EHR).
+
+5. SYNTHETIC DATA & NO-PHI WARRANTY
+All records, identifiers, facility names, and synthetic codes (SYN-ICD10-*,
+SYN-CPT-*) are 100% algorithmically synthesized. Any resemblance to real
+persons or specific clinical events is purely coincidental.
+
+6. DISCLAIMER OF WARRANTIES ("AS IS")
+THE DATASET IS PROVIDED STRICTLY "AS IS" AND "AS AVAILABLE", WITH ALL FAULTS AND
+WITHOUT WARRANTY OF ANY KIND, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING BUT NOT
+LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE,
+ACCURACY, COMPLETENESS, NON-INFRINGEMENT, OR SUITABILITY FOR CLINICAL, MEDICAL,
+DIAGNOSTIC, FINANCIAL, OR PRODUCTION DECISION-MAKING. THE LICENSEE ACKNOWLEDGES
+THAT THEY HAVE HAD THE OPPORTUNITY TO EVALUATE THE FREE SAMPLE PACK PRIOR TO
+PURCHASE AND ASSUMES ALL RISK ARISING FROM USE OF THE DATASET.
+
+7. NO ONGOING SUPPORT, UPDATES, OR POST-PURCHASE OBLIGATIONS
+Upon delivery/download of the Dataset files, the Licensor has fulfilled all
+obligations under this Agreement. The Licensor assumes no ongoing responsibility
+after purchase and is under no obligation to provide technical support, bug
+fixes, schema updates, custom regeneration, or maintenance unless separately
+agreed in writing. Due to the digital nature of the product, all sales are
+final after delivery.
+
+8. LIMITATION OF LIABILITY & INDEMNIFICATION
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE LICENSOR
+BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, EXEMPLARY,
+OR PUNITIVE DAMAGES, INCLUDING LOSS OF PROFITS, REVENUE, DATA, GOODWILL, OR
+BUSINESS INTERRUPTION, OR ANY CLAIMS ARISING FROM MODELS, SOFTWARE, OR DECISIONS
+DERIVED FROM THE DATASET, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+THE LICENSEE AGREES TO INDEMNIFY AND HOLD HARMLESS THE LICENSOR FROM ANY THIRD-PARTY
+CLAIMS ARISING OUT OF THE LICENSEE'S USE OR MISUSE OF THE DATASET.
+
+9. LICENSOR & CONTACT INFORMATION
+Author / Licensor: Mohammad Taisir
+Email:             oracleapix@gmail.com
+WhatsApp / Phone:  00962777437216
