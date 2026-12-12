@@ -24,9 +24,17 @@ Each language/locale edition is generated cleanly into its own subfolder (`outpu
 
 | Pack Size | Total Rows | Format | Availability |
 | :--- | :--- | :--- | :--- |
-| **Free 100K Sample (`sample`)** | **99,550 rows** | Parquet (ZSTD) + `ground_truth.json` + `csv_preview_1000/` | Free on Hugging Face / Kaggle |
-| **Full Commercial Pack (`full`)** | **18,274,000 rows** | Parquet (ZSTD) + `ground_truth.json` + `sha256sums.txt` | Available via Polar.sh |
+| **Free 100K Sample (`sample`)** | **99,550 rows** | Parquet (ZSTD) + `ground_truth.json` + `csv_preview_1000/` | [Hugging Face](https://huggingface.co/datasets/MohammadTaisir/hospital-triage-er-claims-sample) / Kaggle |
+| **Full Commercial Pack (`full`)** | **18,274,000 rows** | Parquet (ZSTD) + `ground_truth.json` + `sha256sums.txt` | **Polar.sh ($49 / $99)** — links below |
 | **Custom Schema Twin** | Custom (10M–100M+) | Parquet / CSV / SQL | Custom B2B Order |
+
+### Full Commercial Pack — Instant Download (Polar.sh)
+* **All-5 Languages Bundle (~91.3M total rows, $99):** https://buy.polar.sh/polar_cl_nDjg3bHBIn5ueqYljc9rUcvsPGOyQSr0CbVRu28Jqce
+* **English (`en`, 18.27M rows, $49):** https://buy.polar.sh/polar_cl_HAMTLnRyIAQk2ALWHUfDTXZtsUUwOGTrm4rWB0V7DOZ
+* **Arabic (`ar`, 18.27M rows, $49):** https://buy.polar.sh/polar_cl_efanYx9NS3So1lSh96vxPK6fGTsQrFD1XYTkz2ntWgJ
+* **German (`de`, 18.27M rows, $49):** https://buy.polar.sh/polar_cl_jbxWMznmb9GRNeV0NBtGEdV7VzEFmq5vzMKP30zhHSb
+* **Spanish (`es`, 18.27M rows, $49):** https://buy.polar.sh/polar_cl_plDdGGwdzQM9Rfq2WqOW2VyE7WSLkJeIqrBuL43GTxP
+* **Multi UTF-8 (`multi`, 18.27M rows, $49):** https://buy.polar.sh/polar_cl_ALbbhxdvJChlvg0LKcON8NzIpTAL0avHc86bm0nS82U
 
 ---
 
