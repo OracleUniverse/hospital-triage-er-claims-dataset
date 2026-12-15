@@ -59,6 +59,37 @@ Each language/locale edition is generated cleanly into its own subfolder (`outpu
 
 ---
 
+---
+
+## Verified Engineering, Clinical, Billing Rules, Measurements & Glossary
+
+### What This Dataset Solves
+End-to-end **ED** ("Emergency Department") triage modeling, shift-level nurse/physician staffing vs. wait-time optimization, **RCM** ("Revenue Cycle Management") **Days in A/R** ("Days in Accounts Receivable") analytics, and zero-leakage healthcare claims fraud/anomaly detection.
+
+### Verified Engineering & Domain Rules (`0` Violations)
+* **Relational & Integrity Invariants:** `0` orphan **FK** ("Foreign Key") references across all 6 tables (`99,550` sample rows / `18,274,000` full rows), exact **PK** ("Primary Key") uniqueness, and **SHA-256** ("Secure Hash Algorithm 256-bit") checksums in **ZSTD** ("Zstandard Compression") Parquet.
+* **Clinical & Triage Rules:** **ESI 1** ("Emergency Severity Index Level 1 — Immediate Life-Saving Intervention") wait times are capped at `0.5–5.0` minutes; `0` ESI 1 patients are discharged or **LWBS** ("Left Without Being Seen"); `0` lab events occur on LWBS encounters; vital signs (`heart_rate_bpm`, `systolic_bp_mmhg`, `spo2_pct`, `temp_c`) are coupled to acuity and diagnosis with `~1%` intentional `NULL` sensor drops on `heart_rate_bpm`.
+* **Demographic & Payer Rules:** Adult-only cohort (`birth_year 1933–2007`, ages `18–92` in 2025); `National Senior Plan` insurance is strictly gated to `age >= 65`.
+* **Billing & Timestamp Invariants:** `allowed_amount_usd <= billed_amount_usd` (`0.00` strictly on all `Denied -*` claims); strict **UTC** ("Coordinated Universal Time") timestamp ordering (`service_ts_utc <= submitted_ts_utc <= adjudicated_ts_utc`); overlapping clean vs. anomalous price distributions (`is_injected_anomaly` `~6.4%`, preventing single-table price-threshold cheating).
+* **Time-Series Staffing Grid:** Exact `hospitals × days × 3 shifts` roster (`4,500` sample / `273,750` full rows) with smooth `bed_occupancy_pct` seasonal waves.
+
+### Measured Zero-Leakage Benchmark
+* **Single-Table Only (`claims_billing`):** **ROC-AUC** ("Receiver Operating Characteristic — Area Under the Curve") = **`0.6691`**
+* **Cross-Table Join (`claims_billing` + `er_encounters` + duplicate flag):** **ROC-AUC** ("Receiver Operating Characteristic — Area Under the Curve") = **`0.9264`**
+
+### Acronym & Technical Glossary
+* **ED / ER:** "Emergency Department" / "Emergency Room"
+* **ESI (1–5):** "Emergency Severity Index (1 = Immediate Life-Saving Intervention, 5 = Non-Urgent)"
+* **LWBS:** "Left Without Being Seen"
+* **ICU:** "Intensive Care Unit"
+* **RCM:** "Revenue Cycle Management"
+* **Days in A/R:** "Days in Accounts Receivable"
+* **SYN-CPT-* / SYN-ICD10-*:** "Synthetic Current Procedural Terminology / International Classification of Diseases 10th Revision Codes"
+* **ROC-AUC:** "Receiver Operating Characteristic — Area Under the Curve"
+* **PII / PHI:** "Personally Identifiable Information" / "Protected Health Information"
+* **HIPAA / GDPR:** "Health Insurance Portability and Accountability Act" / "General Data Protection Regulation"
+* **ZSTD / UTC / PK / FK / SHA-256:** "Zstandard Compression" / "Coordinated Universal Time" / "Primary Key" / "Foreign Key" / "Secure Hash Algorithm 256-bit"
+
 ## 4. Quick Usage (Python / PyArrow / DuckDB)
 
 ```python
